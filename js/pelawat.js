@@ -1,7 +1,7 @@
 // Kiraan pelawat dan perkataan carian (Google Sheet pengurus melalui pelayan/Code.gs).
 // Tiada nama, e-mel atau pengecam pembaca dihantar. Laman berfungsi seperti biasa jika perkhidmatan ini gagal.
 {
-const PENGIRA = ''; // URL Web app daripada Apps Script, berakhir dengan /exec
+const PENGIRA = 'https://script.google.com/macros/s/AKfycbzaME2llAqFMiU6hSVYPNQnJp7clFZU40ejlMSSdTTJ38R_ZR6NPOFhJLUsBEUrGRl-/exec'; // Web app Apps Script pengurus
 const el = id => document.getElementById(id);
 const aktif = PENGIRA && location.origin + location.pathname === 'https://cikguizzat.github.io/dashboard-spi/'; // salinan lain dan ujian tidak dikira
 const hubungi = async isi => {
