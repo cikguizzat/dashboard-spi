@@ -1,11 +1,10 @@
-:root{color-scheme:light dark;
-/* Pastel ungu dan hijau; teks kekal gelap supaya kontras cukup */
---bg:light-dark(#fdfcff,#17141f);--ink:light-dark(#2d2540,#eeeaf6);--lembut:light-dark(#615877,#b9b0cc);
---garis:light-dark(#e3dcef,#3a3350);--medan:light-dark(#fff,#211c2d);--sempadan:light-dark(#8071a6,#8478a3);
---ungu:light-dark(#e6ddf5,#2a2340);--ungu-muda:light-dark(#f3eefb,#231e33);--ungu-tua:light-dark(#65499c,#cbb8f0);
---hijau:light-dark(#d5ebdc,#22392e);--hijau-muda:light-dark(#ebf6ee,#1c2b24);--hijau-tua:light-dark(#2f6549,#a9dcbd);
---serlah:light-dark(#bfe3cb,#3b6650);--atas-tua:light-dark(#fff,#1b1626)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:only light;
+/* Pastel ungu dan hijau; sentiasa cerah walaupun peranti dalam mod gelap */
+--bg:#fdfcff;--ink:#463d5c;--lembut:#6b6282;
+--garis:#ebe5f5;--medan:#fff;--sempadan:#8f82b0;
+--ungu:#eee8fa;--ungu-muda:#f7f3fd;--ungu-sedang:#dacff0;--ungu-tua:#6c589b;
+--hijau:#e1f2e7;--hijau-muda:#f1f9f4;--hijau-sedang:#bfe3cc;--hijau-tua:#3d6f55;
+--serlah:#cdead6}
 *{box-sizing:border-box;min-width:0}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
@@ -32,7 +31,7 @@ input{font-size:18px;min-height:56px}
 .cip{display:flex;flex-wrap:wrap;gap:8px}
 button{font:inherit;cursor:pointer}
 .cip button{min-height:44px;border:1px solid transparent;border-radius:22px;background:var(--hijau);color:var(--ink);padding:0 14px;font-size:15px}
-.cip button[aria-pressed=true]{background:var(--hijau-tua);color:var(--atas-tua);font-weight:600}
+.cip button[aria-pressed=true]{background:var(--hijau-sedang);border-color:var(--hijau-tua);font-weight:600}
 
 .kira{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:60px;color:var(--lembut)}
 .kira button,.balik{background:none;border:0;color:var(--ungu-tua);text-decoration:underline;text-underline-offset:3px;min-height:44px;padding:0}
@@ -61,8 +60,8 @@ mark{background:var(--serlah);color:var(--ink);border-radius:2px;padding-inline:
 dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px 28px;margin:0 0 24px;padding-block:18px;border-block:1px solid var(--garis)}
 dt{font-size:14px;color:var(--lembut)}dd{margin:0;font-weight:600;overflow-wrap:break-word}
 .pdf{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:12px}
-.pdf a{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:8px;border:2px solid var(--ungu-tua);font-weight:600;text-decoration:none}
-.pdf a.utama{background:var(--ungu-tua);color:var(--atas-tua)}
+.pdf a{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:8px;border:1.5px solid var(--ungu-sedang);font-weight:600;text-decoration:none}
+.pdf a.utama{background:var(--ungu-sedang);color:var(--ink)}
 .kecil{font-size:14px;color:var(--lembut);max-width:68ch}
 .buat{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px;margin-block:28px}
 .buat section{background:var(--ungu-muda);border-radius:10px;padding:20px}.buat section+section{background:var(--hijau-muda)}.buat section+section h2{color:var(--hijau-tua)}.buat section+section li::marker{color:var(--hijau-tua)}.buat h2{color:var(--ungu-tua)}

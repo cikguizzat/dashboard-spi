@@ -35,6 +35,7 @@ assert.equal(jumlah('spi-7-2026', 1, 1, m => !/Moral|Arab|tambahan/.test(m)), 48
     await p.route(/fonts\.g/, r => r.abort());
     p.on('pageerror', e => ralat.push(e.message));
     await p.goto(url); await p.waitForSelector('#senarai-spi li a');
+    assert.equal(await p.evaluate(() => { document.documentElement.dataset.theme = matchMedia('(prefers-color-scheme:dark)').matches ? 'dark' : 'light'; return getComputedStyle(document.body).backgroundColor; }), 'rgb(253, 252, 255)', 'tema mesti kekal cerah');
     const n = () => p.locator('#senarai-spi li a').count();
     const muat = async m => assert(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `${nama} ${m}: terlebih lebar`);
     assert.equal(await n(), data.length); await muat('senarai');
