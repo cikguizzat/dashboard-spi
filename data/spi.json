@@ -7891,9 +7891,16 @@
     ]
    },
    {
+    "t": "Kurikulum",
+    "b": [
+     "Sekolah perlu menggunakan Sukatan Pelajaran dan Huraian Sukatan Pelajaran Sains Sukan yang disediakan Kementerian."
+    ]
+   },
+   {
     "t": "Peperiksaan",
     "b": [
-     "Mata pelajaran SPM, mengikut siaran Lembaga Peperiksaan bertarikh 11 November 2000."
+     "Mata pelajaran SPM, mengikut siaran Lembaga Peperiksaan bertarikh 11 November 2000.",
+     "Sekolah dikehendaki mematuhi peraturan pendaftaran peperiksaan SPM untuk mengemukakan calon."
     ]
    }
   ],
@@ -7903,7 +7910,8 @@
   ],
   "sekolah": [
    "Dapatkan kelulusan Pengarah Pendidikan Negeri sebelum menawarkan mata pelajaran ini.",
-   "Pastikan semua syarat dipenuhi."
+   "Pastikan semua syarat dipenuhi.",
+   "Patuhi peraturan pendaftaran SPM semasa mengemukakan calon."
   ],
   "kuatkuasa": "Sesi persekolahan 2002",
   "batal": null,
