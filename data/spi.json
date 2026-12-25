@@ -771,7 +771,7 @@
    "Semak fakta daripada AI dengan sekurang-kurangnya dua sumber yang sahih.",
    "Bina arahan (prompt) dengan konteks, peranan, tugas dan format.",
    "Gunakan AI sebagai rakan sumbang saran, bukan jawapan akhir.",
-   "Ubah tugasan esei kepada projek yang menilai proses, bukan hasil akhir sahaja."
+   "Contoh dalam panduan untuk menangani plagiarisme: tukar tugasan esei kepada projek yang menilai proses pemikiran."
   ],
   "sekolah": [
    "Tetapkan dasar penggunaan AI peringkat sekolah dan maklumkan kepada semua.",
@@ -840,7 +840,7 @@
      "Daripada waktu Aktiviti Pembelajaran: maksimum 40% (220 minit) jika bahasa pengantar bahasa Melayu.",
      "Maksimum 50% (275 minit) jika bahasa pengantar bukan bahasa Melayu.",
      "Maksimum 70% (420 minit) bagi Pendidikan Khas.",
-     "Waktu ini dikurangkan secara beransur-ansur apabila murid menguasai kemahiran."
+     "Waktu ini boleh dikurangkan secara beransur-ansur mengikut tahap penguasaan dan perkembangan murid."
     ]
    },
    {
@@ -907,7 +907,7 @@
    "Susun jadual mingguan mengikut peruntukan minit.",
    "Bawa murid beraktiviti di luar bilik darjah 30 minit setiap hari.",
    "Jalankan Baca Bersama sekali seminggu.",
-   "Kurangkan waktu kemahiran asas apabila murid telah menguasainya."
+   "Waktu kemahiran asas boleh dikurangkan secara beransur-ansur mengikut penguasaan murid."
   ],
   "sekolah": [
    "Wujudkan pusat pembelajaran dan sudut membaca yang kondusif.",
@@ -1768,10 +1768,10 @@
     ]
    },
    {
-    "t": "Bilangan guru bagi Khatam al-Quran dan Tasmik",
+    "t": "Bilangan guru bagi Khatam al-Quran, Tasmik dan Amali Solat",
     "b": [
      "1–14 murid Islam sekelas: 1 guru. 15–29 murid: 2 guru. 30–49 murid: 3 guru.",
-     "Sekolah pendidikan khas dan PPKI: 1–3 murid 1 guru, 4–7 murid 2 guru."
+     "Sekolah pendidikan khas dan PPKI, bagi Khatam al-Quran dan Amali Solat: 1–3 murid 1 guru, 4–7 murid 2 guru."
     ]
    }
   ],
@@ -2887,6 +2887,12 @@
   ],
   "ringkasan": "PBS diperkasakan selepas UPSR dan PT3 dimansuhkan, dengan penambahbaikan PBD, PAJSK dan Pentaksiran Psikometrik (PPsi).",
   "isi": [
+   {
+    "t": "Skop",
+    "b": [
+     "Terpakai juga kepada sekolah swasta yang berdaftar dengan KPM dan melaksanakan kurikulum kebangsaan."
+    ]
+   },
    {
     "t": "Pentaksiran Bilik Darjah (PBD)",
     "b": [
@@ -4866,7 +4872,7 @@
   "jadual": [],
   "guru": [
    "Terapkan enam komponen dalam PdP dan rekod perkembangan dalam RPI.",
-   "Iringi MBK melapor diri di industri dan sahkan kehadiran setiap minggu."
+   "Iringi MBK melapor diri di industri dan sahkan kehadiran setiap minggu atau pada bila-bila masa."
   ],
   "sekolah": [
    "Lantik jawatankuasa, dapatkan kebenaran bertulis, uruskan insurans dan hantar laporan kepada BPKhas/JPN/PPD."
@@ -6302,7 +6308,7 @@
     "b": [
      "Sekolah memilih Pakej A, B atau C mengikut sosioekonomi setempat, dengan pandangan guru dan persetujuan PIBG.",
      "Permohonan dibuat kepada Pendaftar Negeri melalui PPD sebelum atau pada 30 September setiap tahun.",
-     "Yuran atau bayaran lain tidak boleh dipungut."
+     "Yuran atau bayaran lain tidak boleh dipungut kecuali dengan kebenaran bertulis Menteri Pelajaran."
     ]
    },
    {
@@ -6846,7 +6852,15 @@
      "Murid perempuan tidak boleh dirotan.",
      "Murid lelaki: rotan ringan pada tapak tangan, atau punggung yang berlapik pakaian.",
      "Rotan di khalayak, di perhimpunan atau dalam kelas yang sedang berjalan adalah dilarang.",
-     "Bukan atas rasa marah atau dendam, tetapi sebagai pengajaran."
+     "Bukan atas rasa marah atau dendam, tetapi sebagai pengajaran.",
+     "Rotan diharapkan hanya digunakan sebagai langkah terakhir (contoh surat di Lampiran A)."
+    ]
+   },
+   {
+    "t": "Rekod hukuman",
+    "b": [
+     "Setiap hukuman direkodkan dan rekodnya disimpan secara sulit.",
+     "Rekod menyatakan jenis salah laku, bilangan sebatan, bahagian anggota yang dirotan, serta nama dan tandatangan perotan dan saksi."
     ]
    },
    {
@@ -6886,10 +6900,12 @@
    }
   ],
   "guru": [
-   "Jangan merotan tanpa surat penurunan kuasa."
+   "Jangan merotan tanpa surat penurunan kuasa.",
+   "Tandatangani rekod hukuman sebagai perotan atau saksi."
   ],
   "sekolah": [
-   "Keluarkan surat penurunan kuasa dan pastikan syarat dipatuhi."
+   "Keluarkan surat penurunan kuasa dan pastikan syarat dipatuhi.",
+   "Rekodkan setiap hukuman rotan dan simpan rekod secara sulit."
   ],
   "kuatkuasa": "Tidak dinyatakan",
   "batal": null,
@@ -8161,7 +8177,10 @@
    "Didik murid tentang kesan negatif aktiviti tersebut."
   ],
   "sekolah": [
-   "Ambil langkah pencegahan dan mantapkan kokurikulum."
+   "Terangkan kandungan pekeliling ini kepada semua murid.",
+   "Dapatkan kerjasama PIBG, pengendali premis dan pihak berkuasa tempatan untuk memantau kegiatan murid di premis tersebut.",
+   "Ambil tindakan disiplin yang sesuai terhadap murid yang terlibat dalam kegiatan negatif tersebut.",
+   "Pertingkatkan aktiviti kokurikulum dan rekreasi yang menarik minat murid."
   ],
   "kuatkuasa": "Tidak dinyatakan",
   "batal": null,
@@ -9389,10 +9408,11 @@
   ],
   "jadual": [],
   "guru": [
-   "Tawarkan kepakaran untuk mengendalikan program motivasi."
+   "Tiada tindakan khusus untuk guru dinyatakan."
   ],
   "sekolah": [
-   "Dapatkan kelulusan PPD/JPN sebelum program."
+   "Utamakan kepakaran guru sekolah sendiri, guru sekolah lain atau Pegawai Perkhidmatan Pendidikan.",
+   "Jika menggunakan pakar luar, maklumkan PPD dan JPN serta dapatkan kelulusan terlebih dahulu."
   ],
   "kuatkuasa": "Tidak dinyatakan",
   "batal": null,
@@ -10396,20 +10416,21 @@
    "Kurikulum",
    "Pendidikan Islam"
   ],
-  "ringkasan": "Menambah Bahasa Arab (Komunikasi) dan kumpulan elektif Pengajian Islam dalam KBSM.",
+  "ringkasan": "Menawarkan Bahasa Arab (Komunikasi) sebagai mata pelajaran tambahan dari Tingkatan I hingga V, serta kumpulan elektif Pengajian Islam dan Bahasa Arab Tambahan di menengah atas.",
   "isi": [
    {
     "t": "Mata pelajaran baharu",
     "b": [
-     "Bahasa Arab (Komunikasi): 6 waktu seminggu, Tingkatan I hingga III.",
+     "Bahasa Arab (Komunikasi): mata pelajaran tambahan, 6 waktu seminggu, Tingkatan I hingga III dan juga Tingkatan IV dan V.",
      "Elektif Pengajian Islam, 4 waktu setiap satu: Pendidikan Al-Quran dan As-Sunnah, Pendidikan Syariah Islamiah, Tasawwur Islam.",
-     "Bahasa Arab Tambahan: 4 waktu."
+     "Bahasa Arab Tambahan: 4 waktu, dalam kumpulan elektif Kemanusiaan."
     ]
    },
    {
     "t": "Syarat",
     "b": [
-     "Pelajar yang mengambil Al-Quran dan As-Sunnah serta Syariah Islamiah tidak mengambil teras Pendidikan Islam, dan boleh mengambil lima elektif.",
+     "Bahasa Arab (Komunikasi) terbuka kepada semua pelajar, tertakluk kepada kemudahan, terutamanya guru yang berkelayakan, dan sekurang-kurangnya 15 pelajar. Jadual waktu biasa tidak boleh terjejas.",
+     "Pelajar yang mengambil Al-Quran dan As-Sunnah serta Syariah Islamiah, atau ketiga-tiga elektif Pengajian Islam, tidak dibenarkan mengambil teras Pendidikan Islam. Mereka boleh mengambil lima elektif.",
      "Pilihan perlu merangkumi mata pelajaran Kumpulan II (vokasional) atau III (sains)."
     ]
    }
@@ -10458,9 +10479,9 @@
     ]
    },
    {
-    "t": "Pilihan jadual",
+    "t": "Pilihan bagi sekolah yang tidak dapat melaksanakannya dalam masa kokurikulum",
     "b": [
-     "Masukkan 2 waktu ke dalam jadual biasa dengan memendekkan 5 minit daripada 16 waktu selama 2 hari.",
+     "Boleh memasukkan 2 waktu ke dalam jadual biasa dengan memendekkan 5 minit daripada 16 waktu selama 2 hari.",
      "Sekolah boleh mengubah suai jadual mengikut kemudahan. Cara lain perlu kelulusan Pengarah Pendidikan Negeri."
     ]
    }
@@ -10470,7 +10491,7 @@
    "Ajar Kemahiran Hidup dua waktu seminggu."
   ],
   "sekolah": [
-   "Susun jadual waktu mengikut contoh yang dilampirkan."
+   "Laksanakan Kemahiran Hidup dalam masa kokurikulum. Jika tidak dapat, guna salah satu pilihan jadual dalam surat ini."
   ],
   "kuatkuasa": "Minggu pertama penggal kedua persekolahan 1991, selewat-lewatnya",
   "batal": null,
