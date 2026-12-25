@@ -16,6 +16,9 @@ for (const s of data) {
   for (const k of [...s.kaitan, ...(s.dibatalkan || [])]) assert(data.some(x => x.id === k), k);
   for (const j of s.jadual || []) for (const b of j.baris) assert.equal(b.length, j.lajur.length, `${s.id} ${j.tajuk}`);
 }
+// SPI yang ada dalam senarai dan disebut dibatalkan mesti bertanda
+for (const [lama, baharu] of [['spi-5-2002','spi-9-2023'], ['spi-1-2000','spi-3-2022'], ['spi-6-1992','spi-3-2018']]) assert(data.find(s => s.id === lama).dibatalkan?.includes(baharu), lama + ' perlu tanda dibatalkan');
+assert(!data.find(s => s.id === 'spi-2-2018').dibatalkan, 'yang dibatalkan ialah Pekeliling Kewangan 2/2018, bukan SPI');
 const jumlah = (id, n, l, tapis = () => true) => data.find(s => s.id === id).jadual[n].baris.filter(b => b[0] !== 'Jumlah' && tapis(b[0])).reduce((a, b) => a + (parseFloat(b[l]) || 0), 0);
 assert.equal(jumlah('spi-1-2026', 0, 1), 1200); assert.equal(jumlah('spi-1-2026', 0, 2), 1200);
 assert.equal(jumlah('spi-7-2026', 0, 1), 46.5); assert.equal(jumlah('spi-7-2026', 0, 2, m => !/Tasmik/.test(m)), 48.5);

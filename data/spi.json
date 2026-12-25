@@ -916,28 +916,79 @@
   "id": "spi-6-2025",
   "bil": 6,
   "tahun": 2025,
-  "tajuk": "Garis Panduan Dual Language Programme Sekolah Swasta",
-  "tarikh": null,
+  "tajuk": "Garis Panduan Pelaksanaan Dual Language Programme Sekolah Swasta Berdaftar Bawah Kementerian Pendidikan",
+  "tarikh": "2025-11-10",
   "tarikhPortal": "2025-11-13",
-  "ruj": null,
-  "status": "belum",
-  "halaman": null,
-  "nota": "PDF belum dapat dimuat turun: portal KPM menyekat permintaan automatik (ralat 403) pada kedua-dua percubaan.",
+  "ruj": "KPM.100-1/3/1 Jld.10(62)",
+  "status": "penuh",
+  "halaman": 28,
   "topik": [
    "Bahasa",
    "Sekolah swasta"
   ],
-  "ringkasan": null,
-  "isi": [],
-  "guru": [],
-  "sekolah": [],
-  "kuatkuasa": "Belum disemak",
-  "batal": "Belum disemak",
-  "kaitan": [],
+  "ringkasan": "Syarat dan tatacara bagi sekolah swasta berdaftar yang melaksanakan Kurikulum Kebangsaan untuk mengajar Sains dan Matematik dalam bahasa Inggeris (DLP).",
+  "isi": [
+   {
+    "t": "Empat syarat",
+    "b": [
+     "Guru, bahan dan rujukan yang mencukupi.",
+     "Perancangan jangka pendek dan jangka panjang.",
+     "Persetujuan bertulis ibu bapa atau penjaga (Lampiran 1).",
+     "Program pengukuhan bahasa Melayu yang berterusan."
+    ]
+   },
+   {
+    "t": "Permohonan",
+    "b": [
+     "Sekolah menghantar surat dan Borang Lampiran 3 kepada Unit Pendidikan Swasta JPN selewat-lewatnya tiga bulan sebelum kalendar akademik bermula.",
+     "Kelas hanya boleh dibuka selepas kelulusan rasmi KPM."
+    ]
+   },
+   {
+    "t": "Mata pelajaran",
+    "b": [
+     "Sekolah rendah dan menengah rendah: Sains dan Matematik.",
+     "Menengah atas: Sains, Sains Tambahan, Fizik, Kimia, Biologi, Matematik dan Matematik Tambahan."
+    ]
+   },
+   {
+    "t": "Penutupan kelas",
+    "b": [
+     "Tidak boleh ditutup pada pertengahan sesi.",
+     "Maklumkan ibu bapa sekurang-kurangnya tiga bulan sebelum sesi tamat dan beritahu JPN.",
+     "Pembukaan semula memerlukan permohonan baharu."
+    ]
+   },
+   {
+    "t": "Murid",
+    "b": [
+     "Buat saringan jika permintaan melebihi tempat.",
+     "Pindah ke sekolah DLP lain tertakluk kepada kekosongan. Pindah ke sekolah tanpa DLP perlu persetujuan bertulis ibu bapa."
+    ]
+   }
+  ],
+  "jadual": [],
+  "guru": [
+   "Sediakan RPT dan RPH Sains dan Matematik dalam bahasa Inggeris berdasarkan DSKP.",
+   "Ajar dalam bahasa Inggeris; pentaksiran dalam bahasa Inggeris atau dwibahasa.",
+   "Buat intervensi jika perlu."
+  ],
+  "sekolah": [
+   "Beri taklimat berkala kepada ibu bapa, guru dan murid.",
+   "Edar dan proses Borang Penyertaan Murid serta surat penempatan.",
+   "Cerap PdP kelas DLP dan sediakan latihan guru.",
+   "Simpan rekod dan lapor data DLP kepada JPN."
+  ],
+  "kuatkuasa": "Serta-merta mulai tarikh SPI dikeluarkan",
+  "batal": null,
+  "kaitan": [
+   "spi-5-2024"
+  ],
+  "nota": "Untuk sekolah swasta berdaftar sahaja. Sekolah kerajaan dan bantuan kerajaan merujuk SPI Bil. 5/2024.",
   "portal": "https://www.moe.gov.my/surat-pekeliling-ikhtisas-bil6-tahun-2025-garis-pa",
   "pdf": [
    {
-    "nama": "PDF SPI 6/2025",
+    "nama": "PDF asal KPM",
     "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/ikhtisas/2025/SPI%20KPM%20Bil.%206%20Tahun%202025%20-%20GP%20Pelaksanaan%20DLP%20Sekolah%20Swasta.PDF"
    }
   ]
@@ -946,28 +997,77 @@
   "id": "spi-5-2025",
   "bil": 5,
   "tahun": 2025,
-  "tajuk": "Garis Panduan Pelaksanaan Ujian Penguasaan Bahasa Melayu Guru Dalam Kalangan Pegawai Perkhidmatan Pendidikan Laluan Pengajaran dan Pembelajaran di Institusi Pendidikan Bawah Kementerian Pendidikan",
-  "tarikh": null,
+  "tajuk": "Garis Panduan Pelaksanaan Ujian Penguasaan Bahasa Melayu Guru dalam Kalangan Pegawai Perkhidmatan Pendidikan Laluan Pengajaran dan Pembelajaran di Institusi Pendidikan Bawah Kementerian Pendidikan",
+  "tarikh": "2025-08-29",
   "tarikhPortal": "2025-09-17",
-  "ruj": null,
-  "status": "belum",
-  "halaman": null,
-  "nota": "PDF belum dapat dimuat turun: portal KPM menyekat permintaan automatik (ralat 403) pada kedua-dua percubaan.",
+  "ruj": "KPM.100-1/3/1 Jld.10(55)",
+  "status": "penuh",
+  "halaman": 15,
   "topik": [
    "Bahasa",
    "Pembangunan guru"
   ],
-  "ringkasan": null,
-  "isi": [],
-  "guru": [],
-  "sekolah": [],
-  "kuatkuasa": "Belum disemak",
-  "batal": "Belum disemak",
-  "kaitan": [],
+  "ringkasan": "Guru bukan opsyen yang mengajar Bahasa Melayu wajib menduduki UPBMG dan mencapai sekurang-kurangnya Tahap 4. Bagi guru opsyen BM, tahap minimum ialah Tahap 5.",
+  "isi": [
+   {
+    "t": "Siapa terlibat",
+    "b": [
+     "Wajib bagi guru bukan opsyen BM yang mengajar BM; terbuka kepada guru opsyen BM.",
+     "Telah disahkan pelantikan, berkhidmat sekurang-kurangnya setahun dan masih berbaki tiga tahun sebelum bersara.",
+     "Sekolah rendah, sekolah menengah, sekolah pendidikan khas, kolej tingkatan enam, kolej vokasional dan IPG."
+    ]
+   },
+   {
+    "t": "Yuran",
+    "b": [
+     "Bukan opsyen BM: KPM menanggung yuran kali pertama. Ulangan dengan perbelanjaan sendiri.",
+     "Opsyen BM: perbelanjaan sendiri."
+    ]
+   },
+   {
+    "t": "Ujian",
+    "b": [
+     "Dikendalikan Majlis Peperiksaan Malaysia (MPM), dengan skala Tahap 1 hingga 6.",
+     "Hari pertama: mendengar, membaca dan menulis. Hari kedua: bertutur.",
+     "Calon berkeperluan khas memohon kemahiran yang diuji melalui borang khas MPM.",
+     "Takwim dan pendaftaran melalui portal MPM."
+    ]
+   },
+   {
+    "t": "Tarik diri atau tidak hadir (yuran KPM)",
+    "b": [
+     "Tidak dibenarkan menarik diri atau menangguh selepas mendaftar, kecuali dengan justifikasi kukuh dan kelulusan IPGM.",
+     "Tidak hadir boleh dikenakan tindakan tatatertib dan dicatat dalam Buku Rekod Perkhidmatan."
+    ]
+   },
+   {
+    "t": "Kelebihan Tahap 5",
+    "b": [
+     "Keutamaan sebagai penggubal atau penilai kurikulum, pembina item, pemeriksa kertas BM dan penyemak buku teks.",
+     "Keutamaan bagi Hadiah Latihan Persekutuan bidang BM dan nilai tambah dalam rekod SPLKPM, SGMy dan e-Operasi."
+    ]
+   }
+  ],
+  "jadual": [],
+  "guru": [
+   "Guru bukan opsyen BM yang mengajar BM: duduki UPBMG dan capai Tahap 4. Ulang jika belum mencapainya.",
+   "Hadir ujian selepas mendaftar.",
+   "Serahkan salinan slip keputusan kepada ketua jabatan."
+  ],
+  "sekolah": [
+   "Sahkan dan rekod keputusan dalam SPLKPM, SGMy dan e-Operasi.",
+   "Utamakan guru bukan opsyen yang mencapai Tahap 4 semasa memilih guru BM."
+  ],
+  "kuatkuasa": "Serta-merta mulai tarikh SPI dikeluarkan",
+  "batal": null,
+  "kaitan": [
+   "spi-5-2022"
+  ],
+  "nota": null,
   "portal": "https://www.moe.gov.my/garis-panduan-pelaksanaan-ujian-penguasaan-bahasa-",
   "pdf": [
    {
-    "nama": "PDF SPI 5/2025",
+    "nama": "PDF asal KPM",
     "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/SURAT%20PEKELILING%20IKHTISAS%20KEMENTERIAN%20PENDIDIKAN%20BILANGAN%205%20TAHUN%202025.pdf"
    }
   ]
@@ -976,23 +1076,207 @@
   "id": "spi-4-2025",
   "bil": 4,
   "tahun": 2025,
-  "tajuk": "Garis Panduan SiPKPM Dalam Mengurus Murid Berisiko dan Murid Cicir di Sekolah Bawah Kementerian Pendidikan",
-  "tarikh": null,
+  "tajuk": "Garis Panduan Sistem Pengesanan Kementerian Pendidikan Malaysia (SiPKPM) dalam Mengurus Murid Berisiko Cicir dan Murid Cicir di Sekolah Bawah Kementerian Pendidikan Malaysia",
+  "tarikh": "2025-03-24",
   "tarikhPortal": "2026-07-16",
-  "ruj": null,
-  "status": "belum",
-  "halaman": null,
-  "nota": "Halaman portal dan PDF belum dapat dibuka: portal KPM menyekat permintaan automatik (ralat 403) pada kedua-dua percubaan.",
+  "ruj": "KPM.100-1/3/1 Jld.10(39)",
+  "status": "penuh",
+  "halaman": 44,
   "topik": [
-   "Murid berisiko & cicir"
+   "Murid berisiko & cicir",
+   "Kesihatan & kaunseling"
   ],
-  "ringkasan": null,
-  "isi": [],
-  "guru": [],
-  "sekolah": [],
-  "kuatkuasa": "Belum disemak",
-  "batal": "Belum disemak",
+  "ringkasan": "Sekolah menggunakan SiPKPM untuk mengesan murid berisiko cicir dan murid cicir, menjalankan intervensi dan melaporkannya.",
+  "isi": [
+   {
+    "t": "Maksud",
+    "b": [
+     "Murid berisiko cicir: warganegara yang masih bersekolah tetapi berkemungkinan tinggi keluar sebelum tamat tempoh pendidikan.",
+     "Murid cicir: warganegara di sekolah KPM yang keluar sebelum tamat, tidak termasuk kes meninggal dunia, sakit kritikal, terapi rehabilitasi atau intervensi, pindah ke luar negara atau dikecualikan Menteri."
+    ]
+   },
+   {
+    "t": "Aliran kerja di sekolah: murid berisiko cicir",
+    "b": [
+     "Pengetua atau Guru Besar memuat turun senarai daripada SiPKPM.",
+     "GPK HEM menerangkan kepada guru dan PIBG.",
+     "Guru kelas mengesahkan dan mengemas kini maklumat murid.",
+     "GBK menjalankan Program Intervensi dan melaporkannya dalam SiPKPM."
+    ]
+   },
+   {
+    "t": "Aliran kerja di sekolah: murid cicir",
+    "b": [
+     "Pengetua atau Guru Besar memuat turun senarai dan menyerahkannya kepada GPK HEM.",
+     "Intervensi dijalankan bersama PIBG, PIBKS dan agensi luar, termasuk ziarah cakna.",
+     "GPK HEM menerima dan mendaftar semula murid yang kembali.",
+     "JPN dan PPD mengurus kelulusan bersekolah semula dalam 14 hari bekerja."
+    ]
+   },
+   {
+    "t": "Skop",
+    "b": [
+     "Sekolah kerajaan dan sekolah bantuan kerajaan."
+    ]
+   }
+  ],
+  "jadual": [
+   {
+    "tajuk": "Rubrik murid berisiko cicir (Lampiran E)",
+    "lajur": [
+     "Faktor",
+     "Skor",
+     "Keadaan"
+    ],
+    "baris": [
+     [
+      "Tidak hadir",
+      "1",
+      "3 hari berturut-turut selepas amaran pertama, atau 20 hari tidak berturut-turut"
+     ],
+     [
+      "Tidak hadir",
+      "2",
+      "7 hari berturut-turut selepas amaran kedua, atau 40 hari tidak berturut-turut"
+     ],
+     [
+      "Tidak hadir",
+      "3",
+      "31 hari berturut-turut selepas amaran ketiga, atau 60 hari tidak berturut-turut"
+     ],
+     [
+      "Tidak hadir",
+      "4",
+      "Lebih 31 hari berturut-turut selepas amaran ketiga, atau lebih 60 hari tidak berturut-turut"
+     ],
+     [
+      "Akademik",
+      "1",
+      "Semua subjek capai minimum TP3"
+     ],
+     [
+      "Akademik",
+      "2",
+      "Tiga subjek capai minimum TP3"
+     ],
+     [
+      "Akademik",
+      "3",
+      "Satu atau dua subjek capai minimum TP3"
+     ],
+     [
+      "Akademik",
+      "4",
+      "Semua subjek tidak capai minimum TP3"
+     ],
+     [
+      "Salah laku disiplin",
+      "1",
+      "Tiada"
+     ],
+     [
+      "Salah laku disiplin",
+      "2",
+      "Ringan"
+     ],
+     [
+      "Salah laku disiplin",
+      "3",
+      "Sederhana"
+     ],
+     [
+      "Salah laku disiplin",
+      "4",
+      "Berat"
+     ],
+     [
+      "Jarak rumah dari sekolah",
+      "1",
+      "Kurang 2 km"
+     ],
+     [
+      "Jarak rumah dari sekolah",
+      "2",
+      "3–5 km"
+     ],
+     [
+      "Jarak rumah dari sekolah",
+      "3",
+      "6–10 km"
+     ],
+     [
+      "Jarak rumah dari sekolah",
+      "4",
+      "Lebih 10 km"
+     ],
+     [
+      "Pendapatan isi rumah sebulan",
+      "1",
+      "Melebihi RM8,000"
+     ],
+     [
+      "Pendapatan isi rumah sebulan",
+      "2",
+      "RM3,001–RM8,000"
+     ],
+     [
+      "Pendapatan isi rumah sebulan",
+      "3",
+      "RM1,501–RM3,000"
+     ],
+     [
+      "Pendapatan isi rumah sebulan",
+      "4",
+      "Kurang RM1,500"
+     ],
+     [
+      "Ibu bapa atau penjaga",
+      "1",
+      "Berkahwin"
+     ],
+     [
+      "Ibu bapa atau penjaga",
+      "2",
+      "Ibu atau bapa/penjaga meninggal dunia"
+     ],
+     [
+      "Ibu bapa atau penjaga",
+      "3",
+      "Ibu bapa/penjaga meninggal dunia (yatim piatu)"
+     ],
+     [
+      "Ibu bapa atau penjaga",
+      "4",
+      "Bercerai"
+     ],
+     [
+      "OKU",
+      "1",
+      "Tidak"
+     ],
+     [
+      "OKU",
+      "4",
+      "Ya"
+     ]
+    ]
+   }
+  ],
+  "guru": [
+   "Guru kelas: kemas kini dan sahkan maklumat murid berisiko cicir.",
+   "Penyelaras tahun atau tingkatan: semak profil dan pantau kehadiran.",
+   "GBK: rancang, laksana, rekod dan lapor program intervensi.",
+   "GPK HEM: terangkan garis panduan dalam mesyuarat guru dan pastikan ia dipatuhi."
+  ],
+  "sekolah": [
+   "Jadikan isu murid berisiko cicir dan murid cicir agenda tetap mesyuarat pengurusan dan guru, serta mesyuarat PIBG.",
+   "Pastikan laporan intervensi dikemas kini dalam SiPKPM.",
+   "Libatkan PIBG, komuniti dan agensi luar."
+  ],
+  "kuatkuasa": "Serta-merta mulai tarikh SPI dikeluarkan",
+  "batal": "SPI Bil. 4/2018: Garis Panduan Mengurus Murid Berisiko Cicir di Sekolah (31 Mei 2018) dibatalkan.",
   "kaitan": [],
+  "nota": "Diringkaskan daripada PDF yang dimuat turun terus dari portal KPM. Hari pada tarikh surat ditulis tangan dan kurang jelas; dibaca sebagai 24 Mac 2025.",
   "portal": "https://www.moe.gov.my/surat-pekeliling-ikhtisas-kpm-bil4-tahun-2025",
   "pdf": []
  },
@@ -1358,7 +1642,8 @@
   "batal": "SPI Bil. 3/2020: Penambahbaikan Garis Panduan Pelaksanaan Dual Language Programme Tahun 2021 (26 November 2020) dibatalkan.",
   "kaitan": [
    "spi-3-2020",
-   "spi-7-2019"
+   "spi-7-2019",
+   "spi-6-2025"
   ],
   "nota": null,
   "portal": "https://www.moe.gov.my/spi-kpm-bil-5-tahun-2024-garis-panduan-pelaksanaan",
@@ -2125,23 +2410,128 @@
   "bil": 9,
   "tahun": 2023,
   "tajuk": "Garis Panduan Lawatan Murid Sekolah Bawah Kementerian Pendidikan Malaysia Mulai Tahun 2023",
-  "tarikh": null,
+  "tarikh": "2023-06-16",
   "tarikhPortal": "2023-06-16",
-  "ruj": null,
-  "status": "belum",
-  "halaman": null,
+  "ruj": "KPM.100-1/3/1 Jld.8(53)",
+  "status": "penuh",
+  "halaman": 39,
   "topik": [
-   "Kokurikulum & sukan"
+   "Kokurikulum & sukan",
+   "Keselamatan & perlindungan murid"
   ],
-  "ringkasan": "SPI ini belum dapat dibaca kerana PDF tidak dapat dimuat turun.",
-  "isi": [],
-  "jadual": [],
-  "guru": [],
-  "sekolah": [],
-  "kuatkuasa": null,
-  "batal": null,
-  "kaitan": [],
-  "nota": "Portal KPM menyekat muat turun automatik bagi SPI ini selepas dua cubaan, jadi isinya belum dibaca. Buka halaman KPM untuk membaca PDF asal.",
+  "ringkasan": "Tatacara lawatan murid dari prasekolah hingga lepas menengah: tempoh permohonan, nisbah pengiring, keselamatan, kewangan dan laporan.",
+  "isi": [
+   {
+    "t": "Permohonan",
+    "b": [
+     "Borang Lampiran A dalam empat salinan, disokong ketua jabatan sebelum dihantar kepada Pelulus.",
+     "Dalam daerah: sekurang-kurangnya 21 hari sebelum lawatan, kepada PPD.",
+     "Antara daerah atau antara negeri: 30 hari, kepada JPN.",
+     "Luar negara: 60 hari, kepada JPN. Pengiring perlu kelulusan berasingan daripada Pegawai Pengawal melalui bahagian penyelaras.",
+     "Permohonan ad hoc tidak dipertimbangkan kecuali difikirkan sesuai oleh Pelulus."
+    ]
+   },
+   {
+    "t": "Had lawatan",
+    "b": [
+     "Sehingga dua kali setahun bagi setiap murid.",
+     "Lawatan tanpa bermalam mesti tiba semula sebelum 12.00 malam. Jika bermalam, aktiviti tidak melebihi 12.00 malam. Pelulus boleh melanjutkan waktu.",
+     "Lawatan dikira sebagai waktu persekolahan dan PdP, dan boleh digunakan untuk PBD.",
+     "Dilarang ke negara yang dilarang kerajaan, atau menjalankan aktiviti tidak bermoral, berbahaya atau memudaratkan kesihatan."
+    ]
+   },
+   {
+    "t": "Sebelum lawatan",
+    "b": [
+     "Ketua rombongan dilantik secara bertulis dan menyediakan kertas cadangan.",
+     "Kebenaran bertulis ibu bapa atau penjaga (Lampiran B).",
+     "Dapatkan permit perjalanan dan pengesahan kenderaan selamat; hantar salinan permit kepada JPJ negeri.",
+     "Beri taklimat keselamatan, pakaian, barang yang dibenarkan dan tanda pengenalan diri."
+    ]
+   },
+   {
+    "t": "Semasa lawatan",
+    "b": [
+     "Maklumkan kepada balai polis dan JPN atau PPD berhampiran.",
+     "Bawa peti kecemasan dan awasi pergerakan murid sepanjang masa.",
+     "Sediakan anggota penyelamat bertauliah bagi aktiviti air.",
+     "Sediakan makanan yang sesuai, termasuk halal atau vegetarian.",
+     "Penginapan lelaki dan perempuan diasingkan; pengiring bermalam bersama murid yang sama jantina."
+    ]
+   },
+   {
+    "t": "Kewangan",
+    "b": [
+     "Penyertaan dan bayaran secara sukarela, dengan kebenaran ibu bapa.",
+     "Baki kutipan dipulangkan kepada ibu bapa, termasuk jika lawatan dibatalkan selepas ditolak belanja yang telah dibuat."
+    ]
+   }
+  ],
+  "jadual": [
+   {
+    "tajuk": "Bilangan murid bagi setiap seorang pengiring (Lampiran C)",
+    "lajur": [
+     "Kategori murid",
+     "Nisbah biasa",
+     "Had pengecualian Pelulus"
+    ],
+    "baris": [
+     [
+      "Ketidakupayaan penglihatan (B1), fizikal atau pelbagai",
+      "1",
+      "3"
+     ],
+     [
+      "Ketidakupayaan penglihatan (rabun)",
+      "3",
+      "4"
+     ],
+     [
+      "Ketidakupayaan pendengaran dan bermasalah pembelajaran",
+      "5",
+      "7"
+     ],
+     [
+      "Ketidakupayaan pendengaran berbaki dan pertuturan",
+      "7",
+      "10"
+     ],
+     [
+      "Prasekolah (selain kategori di atas)",
+      "5",
+      "7"
+     ],
+     [
+      "Sekolah rendah (selain kategori di atas)",
+      "5",
+      "7"
+     ],
+     [
+      "Sekolah menengah (selain kategori di atas)",
+      "8",
+      "10"
+     ]
+    ]
+   }
+  ],
+  "guru": [
+   "Ketua rombongan: sediakan permohonan, taklimat, laporan bertulis dan laporan perbelanjaan.",
+   "Pengiring: patuhi syarat lawatan dan jaga keselamatan murid sepanjang masa.",
+   "Pastikan murid menyediakan laporan lawatan untuk PBD dan dijemput ibu bapa selepas lawatan."
+  ],
+  "sekolah": [
+   "Lantik ketua rombongan dan guru yang mengutip bayaran.",
+   "Hantar permohonan mengikut tempoh 21, 30 atau 60 hari.",
+   "Bawa hanya murid yang ada surat kebenaran, bersama dokumen kebenaran rawatan.",
+   "Buat penilaian selepas lawatan (post-mortem)."
+  ],
+  "kuatkuasa": "Serta-merta mulai tarikh SPI dikeluarkan",
+  "batal": "SPI Bil. 5/2007 (6 Jun 2007) dibatalkan. SPI Bil. 5/2002 (1 Ogos 2002) dibatalkan. SPI Bil. 12/2000 (28 Julai 2000) dibatalkan.",
+  "kaitan": [
+   "spi-5-2002",
+   "spi-12-2000"
+  ],
+  "nota": "Diringkaskan daripada PDF yang dimuat turun terus dari portal KPM. Buka halaman portal untuk mendapatkan PDF asal.",
   "portal": "https://www.moe.gov.my/spi-kpm-bil-9-tahun-2023-garis-panduan-lawata",
   "pdf": []
  },
@@ -2731,7 +3121,8 @@
   "kuatkuasa": null,
   "batal": null,
   "kaitan": [
-   "spi-2-2023"
+   "spi-2-2023",
+   "spi-5-2025"
   ],
   "nota": "Portal KPM menyekat muat turun automatik bagi SPI ini selepas dua cubaan, jadi isinya belum dibaca. Buka halaman KPM untuk membaca PDF asal.",
   "portal": "https://www.moe.gov.my/spi-kpm-bil5-tahun-2022-pelaksanaan-penandaan-opsy",
@@ -3491,6 +3882,9 @@
     "nama": "Pautan PDF",
     "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/ikhtisas/2020/SPI%20BILANGAN%203%20TAHUN%202020%20PENAMBAHBAIKAN%20GARIS%20PANDUAN%20PELAKSANAAN%20DUAL%20LANGUAGE%20PROGRAMME%20KEMENTERIAN%20PENDIDIKAN%20MALAYSIA%20TAHUN%202021.pdf?_t=1686283890"
    }
+  ],
+  "dibatalkan": [
+   "spi-5-2024"
   ]
  },
  {
@@ -4105,6 +4499,9 @@
     "nama": "PDF asal KPM",
     "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/ikhtisas/2018/SPI%20BIL%207%20TAHUN%202018.pdf"
    }
+  ],
+  "dibatalkan": [
+   "spi-1-2022"
   ]
  },
  {
@@ -4333,6 +4730,9 @@
     "nama": "PDF asal KPM",
     "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/ikhtisas/2017/SPI%20BIL%206.pdf"
    }
+  ],
+  "dibatalkan": [
+   "spi-1-2020"
   ]
  },
  {
@@ -4465,6 +4865,9 @@
     "nama": "PDF asal KPM",
     "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/ikhtisas/2017/SPI-BIL3.pdf"
    }
+  ],
+  "dibatalkan": [
+   "spi-11-2023"
   ]
  },
  {
@@ -4756,6 +5159,9 @@
     "nama": "PDF asal KPM",
     "url": "https://www.moe.gov.my/storage/files/shares/Aduan%20Buli/SPI%208%202010%20%20GARIS%20PANDUAN%20MENCEGAH%20DAN%20MENANGANI%20PERBUATAN%20BULI%20DALAM%20KALANGAN%20MURID%20DI%20SEKOLAH.pdf"
    }
+  ],
+  "dibatalkan": [
+   "spi-12-2023"
   ]
  },
  {
@@ -5026,7 +5432,10 @@
   ],
   "nota": "Portal KPM menyekat muat turun automatik bagi SPI ini selepas dua cubaan, jadi isinya belum dibaca. Buka halaman KPM untuk membaca PDF asal.",
   "portal": "https://www.moe.gov.my/surat-pekeliling-ikhtisas-bilangan-3-tahun-2008-me",
-  "pdf": []
+  "pdf": [],
+  "dibatalkan": [
+   "spi-4-2023"
+  ]
  },
  {
   "id": "spi-2-2008",
@@ -5254,6 +5663,9 @@
     "nama": "PDF asal KPM",
     "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/Surat%20Pekeliling%20Ikhtisas%20Bilangan%2013%20Tahun%202007%20-%20Pemansuhan%20Yuran%20Khas%20dan%20Garis%20Panduan%20Sistem%20Pakej%20Bayaran%20Tambahan%20kepada%20Perkhidmatan%20dan%20Kemudan%20di%20Sekolah-sekolah%20Kerajaan%20dan%20Sekolah%20Bant.pdf"
    }
+  ],
+  "dibatalkan": [
+   "spi-7-2008"
   ]
  },
  {
@@ -6329,10 +6741,15 @@
   "sekolah": [],
   "kuatkuasa": null,
   "batal": null,
-  "kaitan": [],
+  "kaitan": [
+   "spi-9-2023"
+  ],
   "nota": "Portal KPM menyekat muat turun automatik bagi SPI ini selepas dua cubaan, jadi isinya belum dibaca. Buka halaman KPM untuk membaca PDF asal.",
   "portal": "https://www.moe.gov.my/surat-pekeliling-ikhtisas-bil-52002-lawatan",
-  "pdf": []
+  "pdf": [],
+  "dibatalkan": [
+   "spi-9-2023"
+  ]
  },
  {
   "id": "spi-4-2002",
@@ -6357,7 +6774,10 @@
   "kaitan": [],
   "nota": "Portal KPM menyekat muat turun automatik bagi SPI ini selepas dua cubaan, jadi isinya belum dibaca. Buka halaman KPM untuk membaca PDF asal.",
   "portal": "https://www.moe.gov.my/surat-pekeliling-ikhtisas-bil-42002-pelaksanaan",
-  "pdf": []
+  "pdf": [],
+  "dibatalkan": [
+   "spi-3-2026"
+  ]
  },
  {
   "id": "spi-3-2002",
@@ -7021,6 +7441,9 @@
     "nama": "PDF asal KPM",
     "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/Surat%20Pekeliling%20Ikhtisas%20Bilangan%2013%20Tahun%202000%20-%20Pendaftaran%20Kegiatan%20Seni%20Bela%20Diri%20di%20Sekolah-Sekolah.pdf"
    }
+  ],
+  "dibatalkan": [
+   "spi-2-2024"
   ]
  },
  {
@@ -7059,7 +7482,9 @@
   ],
   "kuatkuasa": "Tidak dinyatakan",
   "batal": null,
-  "kaitan": [],
+  "kaitan": [
+   "spi-9-2023"
+  ],
   "nota": null,
   "portal": "https://www.moe.gov.my/surat-pekeliling-ikhtisas-bil122000-lawatan",
   "pdf": [
@@ -7067,6 +7492,9 @@
     "nama": "PDF asal KPM",
     "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/Surat%20Pekeliling%20Ikhtisas%20Bilangan%2012%20Tahun%202000%20-%20Lawatan%20Pendidikan%20Murid%20di%20Hari%20Persekolahan.pdf"
    }
+  ],
+  "dibatalkan": [
+   "spi-9-2023"
   ]
  },
  {
@@ -7519,6 +7947,9 @@
     "nama": "Pautan PDF",
     "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/Surat%20Pekeliling%20Ikhtisas%20Bilangan%201%20Tahun%202000%20-%20Penggunaan%20Buku%20Keria%20Di%20Sekolah%20Rendah.pdf"
    }
+  ],
+  "dibatalkan": [
+   "spi-3-2022"
   ]
  },
  {
@@ -7903,7 +8334,10 @@
   ],
   "nota": "Portal KPM menyekat muat turun automatik bagi SPI ini selepas dua cubaan, jadi isinya belum dibaca. Buka halaman KPM untuk membaca PDF asal.",
   "portal": "https://www.moe.gov.my/surat-pekeliling-ikhtisas-bilangan-6-tahun-1992-pe",
-  "pdf": []
+  "pdf": [],
+  "dibatalkan": [
+   "spi-3-2018"
+  ]
  },
  {
   "id": "spi-5-1992",
@@ -8363,6 +8797,9 @@
     "nama": "PDF asal KPM",
     "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/Surat%20Pekeliling%20Ikhtisas%20Bilangan%209%20Tahun%201991%20-%20Permohonan%20Mengundang%20Orang-Orang%20Kenamaan%20ke%20Upacara%20Sekolah%20-%20Institusi%20Pendidikan.pdf"
    }
+  ],
+  "dibatalkan": [
+   "spi-4-2023"
   ]
  },
  {
@@ -8607,6 +9044,9 @@
     "nama": "Pautan PDF",
     "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/Surat%20Pekeliling%20Ikhtisas%20Bilangan%203%20Tahun%201991%20-%20Mengundang%20Orang-Orang%20Kenamaan%20ke%20Upacara%20Sekolah%20atau%20Institusi%20Pendidikan.pdf"
    }
+  ],
+  "dibatalkan": [
+   "spi-4-2023"
   ]
  },
  {
