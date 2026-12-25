@@ -2413,7 +2413,7 @@
    "spi-6-2019",
    "spi-2-2007"
   ],
-  "nota": "rujukan ditulis tangan dan tidak jelas.",
+  "nota": "Sebahagian nombor rujukan ditulis tangan dan tidak jelas.",
   "portal": "https://www.moe.gov.my/spi-kpm-bil-10-tahun-2023-garis-panduan-pengurusan-dan-pelaksanaan-kurikulum-bersepadu",
   "pdf": [
    {
@@ -2591,7 +2591,7 @@
     "t": "Pakej dan waktu",
     "b": [
      "Tiga aliran: Dini Agama, Dini Sains dan Dini Sastera.",
-     "Tingkatan Enam Dini: 54 waktu seminggu (satu waktu 40 minit), termasuk 8 waktu MUET.",
+     "Tingkatan Enam Dini: 51 waktu seminggu (satu waktu 40 minit), termasuk 8 waktu MUET.",
      "Lepasan aliran Dini Sains dan Dini Sastera mengikuti daurah kitab."
     ]
    },
@@ -2616,7 +2616,7 @@
   "kaitan": [
    "spi-6-2019"
   ],
-  "nota": "rujukan ditulis tangan dan tidak jelas.",
+  "nota": "Sebahagian nombor rujukan ditulis tangan dan tidak jelas.",
   "portal": "https://www.moe.gov.my/spi-kpm-bil-8-tahun-2023-garis-panduan-pelaksanaan",
   "pdf": [
    {
@@ -3323,17 +3323,43 @@
     ]
    }
   ],
-  "jadual": [],
+  "jadual": [
+   {
+    "tajuk": "Pelaksanaan berperingkat",
+    "lajur": [
+     "Tahun",
+     "Kumpulan murid"
+    ],
+    "baris": [
+     [
+      "2023",
+      "Tahun 1 hingga 6 dan Tingkatan 1 hingga 4"
+     ],
+     [
+      "2024",
+      "Tingkatan 5 dan calon SPM"
+     ],
+     [
+      "2025",
+      "Tingkatan 6 Semester 1"
+     ],
+     [
+      "2026",
+      "Tingkatan 6 Semester 2 dan 3, serta calon STPM"
+     ]
+    ]
+   }
+  ],
   "guru": [
-   "Gunakan Kod BBM2020 dalam PdP mengikut peringkat pelaksanaan dalam lampiran."
+   "Gunakan Kod BBM2020 dalam PdP mengikut jadual pelaksanaan."
   ],
   "sekolah": [
-   "Pastikan bahan dan calon peperiksaan mengikut jadual peralihan dalam lampiran."
+   "Pastikan bahan dan calon peperiksaan mengikut jadual pelaksanaan."
   ],
   "kuatkuasa": "Hari pertama sesi persekolahan tahun 2023",
   "batal": null,
   "kaitan": [],
-  "nota": "Rajah peringkat pelaksanaan dalam lampiran tidak dipindahkan; rujuk PDF asal.",
+  "nota": null,
   "portal": "https://www.moe.gov.my/spi-kpm-bil4-tahun-2022-peralihan-penggunaan-kod-b",
   "pdf": [
    {
@@ -4822,7 +4848,7 @@
   "kuatkuasa": "Hari pertama sesi persekolahan tahun 2020",
   "batal": "Meminda SPI Bil. 8/2016: Lampiran 1, 2, 3, 5, 6 dan 7 dipinda; Lampiran 11 terbatal.",
   "kaitan": [],
-  "nota": "Tasmik 32 jam (Program j-QAF) tidak termasuk dalam jumlah. Jam PJPK tidak jelas dalam imbasan dan dikira daripada jumlah keseluruhan.",
+  "nota": "Tasmik 32 jam (Program j-QAF) tidak termasuk dalam jumlah.",
   "portal": "https://www.moe.gov.my/surat-pekeliling-ikhtisas-bilangan-5-tahun-2019-pe",
   "pdf": [
    {
@@ -7068,7 +7094,7 @@
   "kuatkuasa": "Tahun 2003",
   "batal": null,
   "kaitan": [],
-  "nota": "Pekeliling ini tentang KBSM, yang telah digantikan oleh KSSM.",
+  "nota": "Pekeliling ini tentang KBSR dan KBSM, yang telah digantikan oleh KSSR dan KSSM.",
   "portal": "https://www.moe.gov.my/surat-pekeliling-ikhtisas-bilangan-5-tahun-2003-pe",
   "pdf": [
    {
@@ -7572,8 +7598,10 @@
   ],
   "kuatkuasa": "Tahun 2003",
   "batal": null,
-  "kaitan": [],
-  "nota": "Pekeliling ini tentang KBSM, yang telah digantikan oleh KSSM.",
+  "kaitan": [
+   "spi-2-2008"
+  ],
+  "nota": "SPI Bil. 2/2008 kemudian menukar status EST daripada elektif wajib kepada elektif sahaja, mulai Tingkatan 4 pada 2008. Pekeliling ini tentang KBSM, yang telah digantikan oleh KSSM.",
   "portal": "https://www.moe.gov.my/surat-pekeliling-ikhtisas-bil-72002-pelaksanaan-ma",
   "pdf": [
    {
@@ -7628,8 +7656,10 @@
    "Pastikan setiap murid mempunyai kalkulator mengikut spesifikasi."
   ],
   "kuatkuasa": "Berperingkat mulai tahun 2002",
-  "batal": "Pekeliling KP(BS)8591/Jld.XVIII(3) bertarikh 24 Januari 2002, serta dua pekeliling Lembaga Peperiksaan bertarikh 21 Mei 2002 (SPM) dan 18 Jun 2002 (PMR) terbatal.",
-  "kaitan": [],
+  "batal": "SPI Bil. 3/2002 (KP(BS)8591/Jld.XVIII(3), 24 Januari 2002), serta dua pekeliling Lembaga Peperiksaan bertarikh 21 Mei 2002 (SPM) dan 18 Jun 2002 (PMR) terbatal.",
+  "kaitan": [
+   "spi-3-2002"
+  ],
   "nota": "PMR telah dimansuhkan. Semak arahan semasa Lembaga Peperiksaan tentang kalkulator.",
   "portal": "https://www.moe.gov.my/surat-pekeliling-ikhtisas-bil-62002-penggunaan",
   "pdf": [
@@ -7781,7 +7811,7 @@
   "topik": [
    "Kurikulum"
   ],
-  "ringkasan": "Kalkulator saintifik digunakan dalam PdP mulai 2002, bermula dengan Tingkatan 2 bagi Matematik dan Tingkatan 4 bagi Matematik Tambahan. Ia menggantikan sifir empat angka dan kalkulator aritmetik.",
+  "ringkasan": "Kalkulator saintifik digunakan dalam PdP mulai 2002, bermula dengan Tingkatan 2 bagi Matematik dan Tingkatan 4 bagi Matematik Tambahan. Ia menggantikan sifir empat angka dan kalkulator aritmetik. SPI ini sudah dibatalkan oleh SPI Bil. 6/2002.",
   "isi": [
    {
     "t": "Spesifikasi kalkulator",
@@ -7800,14 +7830,18 @@
   ],
   "jadual": [],
   "guru": [
-   "Guru Matematik dan Matematik Tambahan: gunakan kalkulator saintifik dalam PdP."
+   "Rujuk SPI Bil. 6/2002, yang menggantikan surat ini.",
+   "Di bawah SPI ini: guru Matematik dan Matematik Tambahan menggunakan kalkulator saintifik dalam PdP."
   ],
   "sekolah": [
-   "Pastikan setiap murid yang terlibat mempunyai kalkulator saintifik yang menepati spesifikasi."
+   "Rujuk SPI Bil. 6/2002, yang menggantikan surat ini.",
+   "Di bawah SPI ini: pastikan setiap murid yang terlibat mempunyai kalkulator saintifik yang menepati spesifikasi."
   ],
   "kuatkuasa": "Mulai 2002, bermula dengan Tingkatan 2 (Matematik) dan Tingkatan 4 (Matematik Tambahan).",
   "batal": null,
-  "kaitan": [],
+  "kaitan": [
+   "spi-6-2002"
+  ],
   "nota": "Semak peraturan kalkulator semasa Lembaga Peperiksaan bagi peperiksaan awam.",
   "portal": "https://www.moe.gov.my/spi-bil-3-tahun-2002-pelaksanaan-kalkulator-saintifik",
   "pdf": [
@@ -7815,6 +7849,9 @@
     "nama": "PDF asal KPM",
     "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/Surat%20Pekeliling%20Ikhtisas%20Bilangan%203%20Tahun%202002%20-%20Pelaksanaan%20Kalkulator%20Saintifik%20di%20Sekolah%20Menengah%20Bagi%20Pengajaran%20dan%20Pembelajaran%20Mata-mata%20Pelajaran%20Matematik%20dan%20Matematik%20Tambahan.pdf"
    }
+  ],
+  "dibatalkan": [
+   "spi-6-2002"
   ]
  },
  {
@@ -9504,7 +9541,7 @@
   "topik": [
    "Kurikulum"
   ],
-  "ringkasan": "Menegaskan bahawa arahan penggunaan buku kerja yang dikeluarkan pada 1990 dan 1991 masih berkuat kuasa.",
+  "ringkasan": "Menegaskan bahawa arahan penggunaan buku kerja yang dikeluarkan pada 1990 dan 1991 masih berkuat kuasa. SPI ini sudah dibatalkan oleh SPI Bil. 1/2000.",
   "isi": [
    {
     "t": "Penegasan",
@@ -9516,25 +9553,31 @@
   ],
   "jadual": [],
   "guru": [
-   "Patuhi garis panduan buku kerja dalam SPI Bil. 10/1991."
+   "Rujuk SPI Bil. 3/2022 bagi peraturan semasa di sekolah rendah.",
+   "Di bawah SPI ini: patuhi garis panduan buku kerja dalam SPI Bil. 10/1991."
   ],
   "sekolah": [
-   "Pastikan peraturan buku kerja dipatuhi."
+   "Rujuk SPI Bil. 3/2022 bagi peraturan semasa di sekolah rendah.",
+   "Di bawah SPI ini: pastikan peraturan buku kerja dipatuhi."
   ],
   "kuatkuasa": "Tidak dinyatakan",
   "batal": null,
   "kaitan": [
    "spi-10-1991",
    "spi-1-2000",
-   "spi-12-1999"
+   "spi-12-1999",
+   "spi-3-2022"
   ],
-  "nota": null,
+  "nota": "SPI Bil. 1/2000 membatalkan semua pekeliling Kementerian sebelumnya tentang buku kerja, tanpa menyebut nombor pekeliling. SPI Bil. 1/2000 pula dibatalkan oleh SPI Bil. 3/2022.",
   "portal": "https://www.moe.gov.my/surat-pekeliling-ikhtisas-bilangan-10-tahun-1993",
   "pdf": [
    {
     "nama": "PDF asal KPM",
     "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/Surat%20Pekeliling%20Ikhtisas%20Bilangan%2010%20Tahun%201993%20-%20Penggunaan%20Buku%20Kerja%20di%20Sekolah.pdf"
    }
+  ],
+  "dibatalkan": [
+   "spi-1-2000"
   ]
  },
  {
@@ -10221,7 +10264,7 @@
   "topik": [
    "Kurikulum"
   ],
-  "ringkasan": "Hanya satu judul buku kerja dibenarkan bagi setiap mata pelajaran tertentu di sekolah rendah, sebagai bahan tambahan kepada buku teks.",
+  "ringkasan": "Hanya satu judul buku kerja dibenarkan bagi setiap mata pelajaran tertentu di sekolah rendah, sebagai bahan tambahan kepada buku teks. SPI ini sudah dibatalkan oleh SPI Bil. 1/2000.",
   "isi": [
    {
     "t": "Penggunaan",
@@ -10245,24 +10288,30 @@
   ],
   "jadual": [],
   "guru": [
-   "Utamakan buku teks dan bina bahan latihan sendiri."
+   "Rujuk SPI Bil. 3/2022 bagi peraturan semasa di sekolah rendah.",
+   "Di bawah SPI ini: utamakan buku teks dan bina bahan latihan sendiri."
   ],
   "sekolah": [
-   "Pastikan harga berpatutan dan tiada promosi penerbit di sekolah."
+   "Rujuk SPI Bil. 3/2022 bagi peraturan semasa di sekolah rendah.",
+   "Di bawah SPI ini: pastikan harga berpatutan dan tiada promosi penerbit di sekolah."
   ],
   "kuatkuasa": "1 Disember 1991",
   "batal": "Semua pekeliling Kementerian sebelumnya tentang buku kerja dibatalkan.",
   "kaitan": [
    "spi-10-1993",
-   "spi-1-2000"
+   "spi-1-2000",
+   "spi-3-2022"
   ],
-  "nota": null,
+  "nota": "SPI Bil. 1/2000 membatalkan semua pekeliling Kementerian sebelumnya tentang buku kerja, tanpa menyebut nombor pekeliling. SPI Bil. 1/2000 pula dibatalkan oleh SPI Bil. 3/2022.",
   "portal": "https://www.moe.gov.my/surat-pekeliling-ikhtisas-bilangan-10-tahun-1991-p",
   "pdf": [
    {
     "nama": "PDF asal KPM",
     "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/Surat%20Pekeliling%20Ikhtisas%20Bilangan%2010%20Tahun%201991%20-%20Penggunaan%20Buku%20Kerja%20di%20Sekolah%20Rendah.pdf"
    }
+  ],
+  "dibatalkan": [
+   "spi-1-2000"
   ]
  },
  {
