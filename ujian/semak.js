@@ -68,6 +68,25 @@ assert.equal(jumlah('spi-7-2026', 1, 1, m => !/Moral|Arab|tambahan/.test(m)), 48
     assert.equal(+await p.textContent('#topik .semua span'), await jumpa()); await p.click('#kosong'); assert.equal(await p.inputValue('#tahun'), ''); await p.click('#topik button[data-t="Kurikulum"]'); assert.equal(+await p.textContent('#topik [data-t="Kurikulum"] span'), await jumpa()); assert.equal(+await p.textContent('#topik .semua span'), data.length); await p.click('#topik .semua'); assert.equal(await jumpa(), data.length); await p.click('#topik button[data-t="Kurikulum"]'); assert.equal(await jumpa(), data.filter(s => s.topik.includes('Kurikulum')).length); assert.equal(await n(), had(await jumpa()));
     await p.click('#kosong');
     await p.check('#sorok'); assert.equal(await jumpa(), data.filter(s => !(s.dibatalkan || []).length).length); assert.equal(await n(), had(await jumpa())); await p.click('#kosong');
+    // Tapisan dari tengah senarai kembali ke hasil pertama (bar melekat pada skrin lebar)
+    if (w > 640) {
+      await p.locator('#senarai-spi li').last().scrollIntoViewIfNeeded(); await p.click('#topik button[data-t="Kurikulum"]');
+      const [atas, bar] = await p.evaluate(() => [document.querySelector('#bilangan').getBoundingClientRect().top, document.querySelector('.cari-jalur').getBoundingClientRect().bottom]);
+      assert(atas >= bar - 1 && atas < bar + 80, `hasil pertama tidak kelihatan: ${atas} ${bar}`); await p.click('#kosong');
+      // Anak panah topik kekal selepas saiz tetingkap berubah di halaman butiran
+      const saiz = p.viewportSize(); assert(await p.isVisible('#topik-kanan'));
+      await p.evaluate(h => { location.hash = h; }, data[0].id); await p.waitForSelector('#paparan-butiran h2');
+      await p.setViewportSize({...saiz, width:saiz.width - 60}); await p.waitForTimeout(100);
+      await p.evaluate(() => { location.hash = 'senarai'; }); await p.waitForSelector('#senarai-spi li a'); assert(await p.isVisible('#topik-kanan'), 'anak panah topik');
+      await p.setViewportSize(saiz);
+    } else {
+      const saiz = p.viewportSize(); await p.selectOption('#tahun', '2023');
+      for (const lebar of [320, 360]) {
+        await p.setViewportSize({...saiz, width:lebar}); await muat(`senarai ${lebar}`);
+        assert(await p.evaluate(() => document.querySelector('#cari').clientWidth) >= 100, `medan carian sempit pada ${lebar}`);
+      }
+      await p.setViewportSize(saiz); await p.click('#kosong');
+    }
     // Buka setiap SPI melalui alamat; klik sebenar untuk lima yang pertama
     for (const [i, s] of data.entries()) {
       if (i < 5) await p.click(`#senarai-spi a[href="#${s.id}"]`); else await p.evaluate(h => { location.hash = h; }, s.id);

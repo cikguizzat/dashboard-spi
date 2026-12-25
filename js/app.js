@@ -88,7 +88,7 @@ function laluan() {
   $('paparan-senarai').hidden = !!s; $('paparan-butiran').hidden = !s;
   document.title = s ? `SPI ${nombor(s)} – Dashboard SPI` : TAJUK;
   if (s) { butiran(s); scrollTo(0, 0); $('paparan-butiran').querySelector('h2').focus({preventScroll:true}); }
-  else scrollTo(0, skrol);
+  else { anakPanah(); scrollTo(0, skrol); }
 }
 function binaTopik() {
   const kira = {};
@@ -117,7 +117,12 @@ function lukisTapis() {
   $('kosong').hidden = !(n || $('cari').value || topikAktif);
 }
 
-const semula = () => { halaman = 1; senarai(); };
+const semula = () => {
+  halaman = 1; senarai();
+  // Bar tapisan melekat: jika bilangan hasil sudah terlindung di belakangnya, kembali ke hasil pertama
+  const b = $('bilangan'), bar = document.querySelector('.cari-jalur');
+  if (getComputedStyle(bar).position === 'sticky' && b.getBoundingClientRect().top < bar.getBoundingClientRect().bottom - 1) b.scrollIntoView();
+};
 for (const id of ['tahun', 'susun', 'sorok']) $(id).addEventListener('change', semula);
 const tukar = n => { halaman += n; senarai(); $('bilangan').scrollIntoView(); $('bilangan').focus({preventScroll:true}); };
 $('sebelum').addEventListener('click', () => tukar(-1));
