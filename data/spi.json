@@ -2478,7 +2478,9 @@
   ],
   "kuatkuasa": "Serta-merta mulai tarikh SPI dikeluarkan",
   "batal": "SPI Bil. 7/2018: Pelantikan Guru Data di Sekolah Kerajaan dan Bantuan Kerajaan KPM (16 Julai 2018) dibatalkan.",
-  "kaitan": [],
+  "kaitan": [
+   "spi-7-2018"
+  ],
   "nota": null,
   "portal": "https://www.moe.gov.my/spi-kpm-bil-1-tahun-2022-garis-panduan-pelantikan-dan-pengurusan-guru-data-di-sekolah-kerajaan-dan-sekolah-bantuan-kerajaan-kpm",
   "pdf": [
@@ -2659,6 +2661,64 @@
   ]
  },
  {
+  "id": "spi-1-2021",
+  "bil": 1,
+  "tahun": 2021,
+  "tajuk": "Pelaksanaan Program Interaktif Kemahiran Bahasa Melayu di Sekolah KPM Mulai Tahun 2021",
+  "tarikh": "2021-03-17",
+  "tarikhPortal": "2017-03-27",
+  "ruj": "KPM.100-1/3/1 Jld.5(25)",
+  "status": "penuh",
+  "halaman": 13,
+  "topik": [
+   "Bahasa",
+   "Kokurikulum & sukan"
+  ],
+  "ringkasan": "PIKeBM ialah aktiviti lisan bahasa Melayu selama 10 minit yang disisipkan dalam setiap perjumpaan kokurikulum.",
+  "isi": [
+   {
+    "t": "Sasaran",
+    "b": [
+     "Tahun 4 hingga 6 dan Tingkatan 1 hingga 5."
+    ]
+   },
+   {
+    "t": "Cara",
+    "b": [
+     "Guru penasihat memilih daripada 30 tajuk dalam modul dan menyesuaikannya dengan aktiviti utama.",
+     "Disisipkan pada permulaan, pertengahan atau akhir perjumpaan.",
+     "Tajuk dan sedikit catatan impak direkod dalam laporan kokurikulum sedia ada; tiada borang baharu."
+    ]
+   },
+   {
+    "t": "Pemantauan",
+    "b": [
+     "PK Kokurikulum menyelaras. PK Pentadbiran dan GKMP Bahasa atau Ketua Panitia BM membantu memantau.",
+     "PPD menyelaras pemantauan."
+    ]
+   }
+  ],
+  "jadual": [],
+  "guru": [
+   "Guru penasihat: rancang, laksanakan dan catat aktiviti PIKeBM.",
+   "Bertindak sebagai pemudah cara."
+  ],
+  "sekolah": [
+   "Sesuaikan dengan takwim kokurikulum dan pantau sepanjang tahun."
+  ],
+  "kuatkuasa": "17 Mac 2021 (tarikh pekeliling, serta-merta)",
+  "batal": null,
+  "kaitan": [],
+  "nota": null,
+  "portal": "https://www.moe.gov.my/spi-kpm-bil1-tahun-2021-pelaksanaan-program-inteer",
+  "pdf": [
+   {
+    "nama": "PDF asal KPM",
+    "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/ikhtisas/2021/SPI%20BILANGAN%201%20TAHUN%202021%20Pelaksanaan%20Program%20Interaktif%20Kemahiran%20Bahasa%20Melayu%20di%20Sekolah%20Kementerian%20Pendidikan%20Malaysia%20Mulai%20Tahun%202021.pdf?_t=1686283890"
+   }
+  ]
+ },
+ {
   "id": "spi-4-2020",
   "bil": 4,
   "tahun": 2020,
@@ -2756,7 +2816,9 @@
   ],
   "kuatkuasa": "Serta-merta mulai tarikh SPI dikeluarkan",
   "batal": "SPI Bil. 6/2017: Penggunaan Pelbagai Ujian Bahasa Inggeris Berdasarkan CEFR (23 Jun 2017) dibatalkan.",
-  "kaitan": [],
+  "kaitan": [
+   "spi-6-2017"
+  ],
   "nota": null,
   "portal": "https://www.moe.gov.my/spi-kpm-bil1-tahun-2020-garis-panduan-pelaksanaan-",
   "pdf": [
@@ -3169,6 +3231,226 @@
    {
     "nama": "PDF asal KPM",
     "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/ikhtisas/2019/SPI%20BIL%204-1%20TRANSISI%20KE%20KERJAYA.pdf"
+   }
+  ]
+ },
+ {
+  "id": "spi-7-2018",
+  "bil": 7,
+  "tahun": 2018,
+  "tajuk": "Pelantikan Guru Data di Sekolah Kerajaan dan Bantuan Kerajaan Kementerian Pendidikan Malaysia",
+  "tarikh": "2018-07-16",
+  "tarikhPortal": "2018-07-16",
+  "ruj": "KPM.100-1/7/2 Jld.5(42)",
+  "status": "penuh",
+  "halaman": 7,
+  "topik": [
+   "Data & pentadbiran",
+   "Pengurusan guru"
+  ],
+  "ringkasan": "Guru data mengajar tidak melebihi 8 jam seminggu dan diperuntukkan 7 jam seminggu untuk pengurusan data sekolah.",
+  "isi": [
+   {
+    "t": "Tugas",
+    "b": [
+     "Setiausaha Jawatankuasa Pengurusan Maklumat Sekolah.",
+     "Merancang, mengumpul, memproses, menyimpan dan melaporkan data sekolah.",
+     "Membantu aplikasi SKPMg2 dan analisis data PPPM; memberi khidmat nasihat kepada guru."
+    ]
+   },
+   {
+    "t": "Syarat",
+    "b": [
+     "Dilantik dalam perkhidmatan oleh SPP.",
+     "Mempunyai kelayakan atau sijil ICT, atau sijil kursus pengurusan data.",
+     "Menandatangani Akta Rahsia Rasmi 1972 dan tidak pernah dikenakan tindakan tatatertib."
+    ]
+   },
+   {
+    "t": "Pelantikan",
+    "b": [
+     "Sekolah mencalonkan guru dan JPN melantik. Guru data sedia ada tidak perlu dilantik semula.",
+     "Kekosongan diisi dalam 21 hari.",
+     "Jawatan gugur jika berpindah ke sekolah yang sudah ada guru data."
+    ]
+   }
+  ],
+  "jadual": [],
+  "guru": [
+   "Guru data: laksanakan tugas mengikut Fail Meja dan jaga kerahsiaan data."
+  ],
+  "sekolah": [
+   "Pastikan had 8 jam mengajar dan 7 jam tugas data dipatuhi."
+  ],
+  "kuatkuasa": "16 Julai 2018 (tarikh pekeliling)",
+  "batal": "SPI Bil. 14/2007: Pelantikan Guru Data di Sekolah Menengah dan Rendah (19 Disember 2007) dibatalkan.",
+  "kaitan": [
+   "spi-1-2022"
+  ],
+  "nota": null,
+  "portal": "https://www.moe.gov.my/spi-kpm-bil7-tahun-2018-pelantikan-guru-data-di-se",
+  "pdf": [
+   {
+    "nama": "PDF asal KPM",
+    "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/ikhtisas/2018/SPI%20BIL%207%20TAHUN%202018.pdf"
+   }
+  ]
+ },
+ {
+  "id": "spi-6-2017",
+  "bil": 6,
+  "tahun": 2017,
+  "tajuk": "Penggunaan Pelbagai Ujian Bahasa Inggeris Berdasarkan Piawaian CEFR bagi Menentukan Tahap Penguasaan Guru dan Pensyarah Opsyen Bahasa Inggeris yang Berkhidmat di KPM Mulai Tahun 2017",
+  "tarikh": "2017-06-23",
+  "tarikhPortal": "2017-06-23",
+  "ruj": "KPM.100-1/7/2 Jld.3(90)",
+  "status": "penuh",
+  "halaman": 6,
+  "topik": [
+   "Pembangunan guru",
+   "Bahasa"
+  ],
+  "ringkasan": "Guru dan pensyarah opsyen Bahasa Inggeris boleh memilih ujian yang dijajarkan dengan CEFR; sasaran guru ialah C1 dan pensyarah C2.",
+  "isi": [
+   {
+    "t": "Pelaksanaan",
+    "b": [
+     "Dapatkan kebenaran ketua jabatan untuk menduduki ujian.",
+     "Daftar sendiri dengan penyedia ujian, atas perbelanjaan sendiri.",
+     "Laporkan keputusan kepada ketua jabatan. Keputusan sah selama 5 tahun."
+    ]
+   },
+   {
+    "t": "Aptis",
+    "b": [
+     "Wajaran: pemahaman 30%, penulisan 25%, pertuturan 30%, pendengaran 15%."
+    ]
+   }
+  ],
+  "jadual": [
+   {
+    "tajuk": "Skor setara CEFR",
+    "lajur": [
+     "Ujian",
+     "C2",
+     "C1",
+     "B2"
+    ],
+    "baris": [
+     [
+      "MUET",
+      "melebihi 259",
+      "224-258",
+      "195-223"
+     ],
+     [
+      "IELTS",
+      "8.1-9.0",
+      "6.6-8.0",
+      "5.5-6.5"
+     ],
+     [
+      "CEPT",
+      "90-100",
+      "75-89",
+      "60-74"
+     ],
+     [
+      "CPE",
+      "200-230",
+      "180-199",
+      "-"
+     ],
+     [
+      "TOEFL",
+      "-",
+      "110-120",
+      "87-109"
+     ]
+    ]
+   }
+  ],
+  "guru": [
+   "Guru opsyen Bahasa Inggeris: capai sekurang-kurangnya C1 dan laporkan keputusan."
+  ],
+  "sekolah": [
+   "Beri kebenaran mengikut pekeliling berkuat kuasa."
+  ],
+  "kuatkuasa": "23 Jun 2017 (tarikh pekeliling)",
+  "batal": null,
+  "kaitan": [
+   "spi-1-2020"
+  ],
+  "nota": null,
+  "portal": "https://www.moe.gov.my/spi-kpm-bil6-tahun-2017-pengunaan-pelbagai-ujian-b",
+  "pdf": [
+   {
+    "nama": "PDF asal KPM",
+    "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/ikhtisas/2017/SPI%20BIL%206.pdf"
+   }
+  ]
+ },
+ {
+  "id": "spi-4-2017",
+  "bil": 4,
+  "tahun": 2017,
+  "tajuk": "Pembekalan Buku Teks kepada Guru Sekolah Rendah dan Sekolah Menengah di bawah Skim Pinjaman Buku Teks KPM",
+  "tarikh": null,
+  "tarikhPortal": "2017-06-23",
+  "ruj": null,
+  "status": "belum",
+  "halaman": null,
+  "topik": [
+   "Bantuan & kewangan"
+  ],
+  "ringkasan": "SPI ini belum dapat dibaca kerana PDF tidak dapat dimuat turun.",
+  "isi": [],
+  "jadual": [],
+  "guru": [],
+  "sekolah": [],
+  "kuatkuasa": null,
+  "batal": null,
+  "kaitan": [],
+  "nota": "PDF pada portal KPM rosak atau dipautkan dengan salah, jadi isi SPI ini tidak dapat dibaca.",
+  "portal": "https://www.moe.gov.my/spi-bil-4- tahun-2017",
+  "pdf": [
+   {
+    "nama": "Pautan PDF",
+    "url": "https://www.moe.gov.my/storage/files/shares/Bahagian%20dan%20Unit/Bahagian%20Kewangan/borang%20kebenaran%20sumbangan%20kwapm.pdf"
+   },
+   {
+    "nama": "Pautan PDF",
+    "url": "https://www.moe.gov.my/storage/files/shares/Banner/E-Katalog%20Buku%20Teks%20KPM.pdf"
+   }
+  ]
+ },
+ {
+  "id": "spi-1-2017",
+  "bil": 1,
+  "tahun": 2017,
+  "tajuk": "Pemansuhan Kad Rekod Persekolahan (Pupil's Cumulative Record Card)",
+  "tarikh": null,
+  "tarikhPortal": "2017-02-21",
+  "ruj": null,
+  "status": "belum",
+  "halaman": null,
+  "topik": [
+   "Data & pentadbiran"
+  ],
+  "ringkasan": "SPI ini belum dapat dibaca kerana PDF tidak dapat dimuat turun.",
+  "isi": [],
+  "jadual": [],
+  "guru": [],
+  "sekolah": [],
+  "kuatkuasa": null,
+  "batal": null,
+  "kaitan": [],
+  "nota": "PDF pada portal KPM rosak atau dipautkan dengan salah, jadi isi SPI ini tidak dapat dibaca.",
+  "portal": "https://www.moe.gov.my/spi-kpm-bil1-tahun-2017-pemansuhan-kad-rekod-perse",
+  "pdf": [
+   {
+    "nama": "Pautan PDF",
+    "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/ikhtisas/2017/SPI%20BIL.%201.2017.pdf"
    }
   ]
  },
@@ -4113,6 +4395,54 @@
   ]
  },
  {
+  "id": "spi-13-2002",
+  "bil": 13,
+  "tahun": 2002,
+  "tajuk": "Larangan Penggabungan Lembaga Pengelola Sekolah",
+  "tarikh": "2002-11-26",
+  "tarikhPortal": "2019-03-20",
+  "ruj": "KP(BS)8591/Jld.XVIII(13)",
+  "status": "penuh",
+  "halaman": 2,
+  "topik": [
+   "Pengurusan sekolah"
+  ],
+  "ringkasan": "Setiap sekolah yang ditetapkan mempunyai Lembaga Pengelola mesti menubuhkan lembaga untuk sekolah itu sahaja.",
+  "isi": [
+   {
+    "t": "Larangan",
+    "b": [
+     "Lembaga Pengelola tidak boleh bergabung dengan lembaga sekolah lain.",
+     "Lembaga tidak boleh terlibat dalam pengurusan sekolah lain."
+    ]
+   },
+   {
+    "t": "Skop",
+    "b": [
+     "Sekolah kerajaan, bantuan kerajaan dan swasta yang perlu mempunyai Suratcara Pengelolaan di bawah Seksyen 53 Akta Pendidikan 1996."
+    ]
+   }
+  ],
+  "jadual": [],
+  "guru": [
+   "Tidak dinyatakan"
+  ],
+  "sekolah": [
+   "Pastikan Suratcara Pengelolaan memperuntukkan lembaga untuk sekolah berkenaan sahaja."
+  ],
+  "kuatkuasa": "Tidak dinyatakan",
+  "batal": null,
+  "kaitan": [],
+  "nota": null,
+  "portal": "https://www.moe.gov.my/surat-pekeliling-ikhtisas-bil-132002-larangan-peng",
+  "pdf": [
+   {
+    "nama": "PDF asal KPM",
+    "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/Surat%20Pekeliling%20Ikhtisas%20Bilangan%2013%20Tahun%202002%20-%20Larangan%20Penggabungan%20Lembaga%20Pengelola%20Sekolah%20%281%29.pdf"
+   }
+  ]
+ },
+ {
   "id": "spi-7-2002",
   "bil": 7,
   "tahun": 2002,
@@ -4258,6 +4588,100 @@
    {
     "nama": "PDF asal KPM",
     "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/Surat%20Pekeliling%20Ikhtisas%20Bilangan%202%20Tahun%202002%20-%20Pelaksanaan%20Sukatan%20Pelajaran%20Yang%20Disemak%20Semula%20Bagi%20Kurikulum%20Bersepadu%20Sekolah%20Rendah%20%28KBSR%29%20dan%20Kurikulum%20Bersepadu%20Sekolah%20Menengah%20%28KB.pdf"
+   }
+  ]
+ },
+ {
+  "id": "spi-7-2001",
+  "bil": 7,
+  "tahun": 2001,
+  "tajuk": "Garis Panduan Pakaian Guru Ketika Bertugas di Sekolah",
+  "tarikh": "2001-06-07",
+  "tarikhPortal": "2019-03-20",
+  "ruj": "KP(BS)8591/Jld.XVII(7)",
+  "status": "penuh",
+  "halaman": 2,
+  "topik": [
+   "Pengurusan guru"
+  ],
+  "ringkasan": "Jubah bukan pakaian bekerja bagi guru lelaki. Pilihan lain ialah baju Melayu lengkap bersamping.",
+  "isi": [
+   {
+    "t": "Ketetapan",
+    "b": [
+     "Jubah tidak dianggap pakaian masa bekerja mengikut Pekeliling Perkhidmatan Bil. 2/1985.",
+     "Pakaian biasa: seluar panjang dan kemeja, tali leher digalakkan.",
+     "Pilihan: baju Melayu lengkap bersamping, atau baju potongan Melayu dengan seluar panjang dan songkok hitam."
+    ]
+   }
+  ],
+  "jadual": [],
+  "guru": [
+   "Guru lelaki: pakai pakaian yang ditetapkan semasa bertugas dan di majlis rasmi."
+  ],
+  "sekolah": [
+   "Maklumkan garis panduan kepada guru."
+  ],
+  "kuatkuasa": "Tidak dinyatakan",
+  "batal": null,
+  "kaitan": [
+   "spi-6-1985"
+  ],
+  "nota": "Dibaca bersama SPI Bil. 6/1985.",
+  "portal": "https://www.moe.gov.my/surat-pekeliling-ikhtisas-bil-72001-garis-panduan-",
+  "pdf": [
+   {
+    "nama": "PDF asal KPM",
+    "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/Surat%20Pekeliling%20Ikhtisas%20Bilangan%207%20Tahun%202001%20-%20Garis%20Panduan%20Pakaian%20Guru%20Ketika%20Bertugas%20Di%20Sekolah.pdf"
+   }
+  ]
+ },
+ {
+  "id": "spi-6-2001",
+  "bil": 6,
+  "tahun": 2001,
+  "tajuk": "Peringatan Mengenai Pengaruh Negatif Cybercafe dan Pusat Permainan Video terhadap Murid-Murid Sekolah",
+  "tarikh": "2001-06-06",
+  "tarikhPortal": "2019-03-20",
+  "ruj": "KP(BS)8591/Jld.XVII(6)",
+  "status": "penuh",
+  "halaman": 2,
+  "topik": [
+   "Disiplin",
+   "Keselamatan & perlindungan murid"
+  ],
+  "ringkasan": "Sekolah perlu mendidik murid tentang kesan negatif kafe siber dan pusat permainan video.",
+  "isi": [
+   {
+    "t": "Kebimbangan",
+    "b": [
+     "Murid terdedah kepada bahan lucah dan perjudian haram, serta lalai daripada pelajaran.",
+     "Sekolah tidak berkuasa melarang murid mengunjungi premis swasta di luar kawasan sekolah."
+    ]
+   },
+   {
+    "t": "Tindakan",
+    "b": [
+     "Perkukuh aktiviti kokurikulum dan rekreasi yang menarik minat murid."
+    ]
+   }
+  ],
+  "jadual": [],
+  "guru": [
+   "Didik murid tentang kesan negatif aktiviti tersebut."
+  ],
+  "sekolah": [
+   "Ambil langkah pencegahan dan mantapkan kokurikulum."
+  ],
+  "kuatkuasa": "Tidak dinyatakan",
+  "batal": null,
+  "kaitan": [],
+  "nota": null,
+  "portal": "https://www.moe.gov.my/surat-pekeliling-ikhtisas-bil-62001-peringatan-men",
+  "pdf": [
+   {
+    "nama": "PDF asal KPM",
+    "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/Surat%20Pekeliling%20Ikhtisas%20Bilangan%206%20Tahun%202001%20-%20Peringatan%20Mengenai%20Pengaruh%20Negatif%20Cybercafe%20dan%20Pusat%20Permainan%20Video%20Terhadap%20Murid-Murid%20Sekolah.pdf"
    }
   ]
  },
@@ -4654,6 +5078,146 @@
    {
     "nama": "PDF asal KPM",
     "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/Surat%20Pekeliling%20Ikhtisas%20Bilangan%206%20Tahun%202000%20-%20Menangani%20Masalah%20Keselamatan%2C%20Dadah%20dan%20Gengster.pdf"
+   }
+  ]
+ },
+ {
+  "id": "spi-4-2000",
+  "bil": 4,
+  "tahun": 2000,
+  "tajuk": "Pelaksanaan Komponen Kesusasteraan Bahasa Inggeris dalam Mata Pelajaran Bahasa Inggeris di Sekolah Menengah (Tingkatan 1 hingga Tingkatan 5) Bermula Tahun 2000",
+  "tarikh": "2000-02-18",
+  "tarikhPortal": "2019-03-20",
+  "ruj": "KP(BS)8591/4/Jld.XVI(4)",
+  "status": "penuh",
+  "halaman": 6,
+  "topik": [
+   "Kurikulum",
+   "Bahasa"
+  ],
+  "ringkasan": "Komponen sastera wajib dalam Bahasa Inggeris sekolah menengah, menggunakan satu daripada lima waktu seminggu.",
+  "isi": [
+   {
+    "t": "Jadual",
+    "b": [
+     "Mac 2000: Tingkatan 1 dan 4. Tahun 2001: Tingkatan 2 dan 5. Tahun 2002: Tingkatan 3."
+    ]
+   },
+   {
+    "t": "Teks",
+    "b": [
+     "Tingkatan 1: 3 cerpen dan 3 puisi. Tingkatan 2 dan 3: 1 novel daripada 3 judul.",
+     "Tingkatan 4 dan 5: 1 novel daripada 3 judul, 5 cerpen dan 6 puisi.",
+     "Teks diletakkan di bawah Skim Pinjaman Buku Teks."
+    ]
+   },
+   {
+    "t": "Pentaksiran",
+    "b": [
+     "SPM mulai 2001 dan PMR mulai 2002."
+    ]
+   }
+  ],
+  "jadual": [],
+  "guru": [
+   "Guna satu waktu seminggu untuk komponen ini."
+  ],
+  "sekolah": [
+   "Pilih judul novel yang sesuai dengan murid."
+  ],
+  "kuatkuasa": "Mac 2000, secara berperingkat",
+  "batal": null,
+  "kaitan": [],
+  "nota": "Pekeliling ini tentang KBSM, yang telah digantikan oleh KSSM. Senarai judul penuh ada dalam Lampiran 1 PDF.",
+  "portal": "https://www.moe.gov.my/surat-pekeliling-ikhtisas-bil42000-pelaksanaan",
+  "pdf": [
+   {
+    "nama": "PDF asal KPM",
+    "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/Surat%20Pekeliling%20Ikhtisas%20Bilangan%204%20Tahun%202000%20-%20Pelaksanaan%20Komponen%20Kesusasteraan%20Bahasa%20Inggeris%20Dalam%20Mata%20Pelajaran%20Bahasa%20Inggeris%20di%20Sekolah%20Menengah.pdf"
+   }
+  ]
+ },
+ {
+  "id": "spi-3-2000",
+  "bil": 3,
+  "tahun": 2000,
+  "tajuk": "Pelaksanaan Sebutan Baku dalam Pengajaran dan Pembelajaran Mata Pelajaran Bahasa Melayu di Sekolah",
+  "tarikh": "2000-02-16",
+  "tarikhPortal": "2019-03-20",
+  "ruj": "KP(BS)8591/4/Jld.XVI(3)",
+  "status": "penuh",
+  "halaman": 2,
+  "topik": [
+   "Bahasa",
+   "Kurikulum"
+  ],
+  "ringkasan": "Sebutan baku digunakan hanya dalam pengajaran Bahasa Melayu; mata pelajaran dan urusan lain menggunakan sebutan biasa.",
+  "isi": [
+   {
+    "t": "Ketetapan",
+    "b": [
+     "Ujian lisan peperiksaan awam: sebutan baku atau sebutan biasa diterima."
+    ]
+   }
+  ],
+  "jadual": [],
+  "guru": [
+   "Guru Bahasa Melayu: guna sebutan baku.",
+   "Guru lain: guna sebutan biasa."
+  ],
+  "sekolah": [
+   "Maklumkan keputusan ini kepada guru."
+  ],
+  "kuatkuasa": "Tidak dinyatakan",
+  "batal": "SPI Bil. 2/1993 bertarikh 30 September 1993 dibatalkan.",
+  "kaitan": [],
+  "nota": null,
+  "portal": "https://www.moe.gov.my/surat-pekeliling-ikhtisas-bil32000-pelaksanaan",
+  "pdf": [
+   {
+    "nama": "PDF asal KPM",
+    "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/Surat%20Pekeliling%20Ikhtisas%20Bilangan%203%20Tahun%202000%20-%20Pelaksanaan%20Sebutan%20Baku%20Dalam%20Pengajaran%20Dan%20Pembelajaran%20Mata%20Pelajaran%20Bahasa%20Melayu%20Di%20Sekolah.pdf"
+   }
+  ]
+ },
+ {
+  "id": "spi-2-2000",
+  "bil": 2,
+  "tahun": 2000,
+  "tajuk": "Peruntukan Waktu untuk Mata Pelajaran Sains dalam Kumpulan Teras Peringkat Menengah Atas",
+  "tarikh": "2000-02-09",
+  "tarikhPortal": "2019-03-20",
+  "ruj": "KP(BS)8591/4/Jld.XVI(2)",
+  "status": "penuh",
+  "halaman": 2,
+  "topik": [
+   "Kurikulum"
+  ],
+  "ringkasan": "Sains teras menengah atas diperuntukkan lima waktu seminggu, bukan empat.",
+  "isi": [
+   {
+    "t": "Ketetapan",
+    "b": [
+     "Lima waktu seminggu, selaras dengan P.U.(A) 531."
+    ]
+   }
+  ],
+  "jadual": [],
+  "guru": [
+   "Ajar Sains teras lima waktu seminggu."
+  ],
+  "sekolah": [
+   "Pinda jadual waktu dengan serta-merta."
+  ],
+  "kuatkuasa": "Serta-merta (9 Februari 2000)",
+  "batal": "Peruntukan empat waktu Sains dalam Jadual I SPI Bil. 8/1990 terbatal. Bahagian lain pekeliling itu tidak disebut.",
+  "kaitan": [],
+  "nota": "Pekeliling ini tentang KBSM, yang telah digantikan oleh KSSM.",
+  "portal": "https://www.moe.gov.my/surat-pekeliling-ikhtisas-bil22000-peruntukan-wakt",
+  "pdf": [
+   {
+    "nama": "PDF asal KPM",
+    "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/Surat%20Pekeliling%20Ikhtisas%20Bilangan%202%20Tahun%202000%20-%20Peruntukan%20Waktu%20Untuk%20Mata%20Pelajaran%20Sains%20Dalam%20Kumpulan%20Teras%20Peringkat%20Menengah%20Atas.pdf"
    }
   ]
  },
@@ -5323,7 +5887,9 @@
   ],
   "kuatkuasa": "Tidak dinyatakan",
   "batal": "Memansuhkan para 3 Surat Pekeliling Professional Bil. 11/68 dan Bil. 13/69, para 4.3 dan 4.4 SPI Bil. 3/1979, serta surat siaran bertarikh 2 Julai 1983.",
-  "kaitan": [],
+  "kaitan": [
+   "spi-7-2001"
+  ],
   "nota": "Semak juga SPI Bil. 7/2001 yang dikeluarkan kemudian tentang pakaian guru.",
   "portal": "https://www.moe.gov.my/surat-pekeliling-ikhtisas-bilangan-6-tahun-1985-pe",
   "pdf": [
