@@ -20,7 +20,7 @@ p{margin:0}
 header{background:var(--ungu);padding-block:26px 24px;text-align:center}
 header h1{font-size:clamp(25px,4.4vw,40px);font-weight:800}
 header h1 a{color:var(--ink);text-decoration:none}
-.penafian{margin-top:10px;font-weight:600}
+.sinopsis{margin:10px auto 0;max-width:68ch;line-height:1.55;text-wrap:balance}
 #liputan{font-size:15px;color:var(--lembut);margin-top:4px;min-height:1.55em}
 
 .cari-jalur{background:var(--hijau-muda);padding-block:22px 18px}
