@@ -1,0 +1,85 @@
+:root{color-scheme:light dark;
+--bg:light-dark(#fff,#170d18);--ink:light-dark(#241126,#f6ecf6);--lembut:light-dark(#6a5470,#c3aec7);
+--garis:light-dark(#e2d6e4,#3f2b43);--panel:light-dark(#f7f0f8,#251628);
+--ungu:light-dark(#4b1650,#32103a);--pautan:light-dark(#6d1f75,#eab0f0);--kuning:#ffdf3d;--atas:#241126}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+.in{max-width:1080px;margin:auto;padding-inline:max(16px,4vw)}
+[hidden]{display:none!important}
+a{color:var(--pautan);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--kuning);outline-offset:2px;box-shadow:0 0 0 6px var(--atas)}
+h1,h2,h3{line-height:1.15;text-wrap:balance;margin:0}
+p{margin:0}
+
+header{background:var(--ungu);color:#fff}
+header .in{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:56px}
+.jenama{color:#fff;font-weight:800;font-size:18px;text-decoration:none;padding-block:12px;white-space:nowrap}
+#liputan{font-size:14px;color:#ecd9ee;text-align:end}
+
+.cari-jalur{background:var(--ungu);color:#fff;padding-block:20px 24px}
+.cari-jalur h1{font-size:clamp(28px,5vw,44px);font-weight:800;max-width:17em;margin-bottom:20px}
+.cari-jalur label{display:block;font-weight:600;font-size:15px;margin-bottom:6px}
+input,select{font:inherit;color:#241126;background:#fff;border:0;border-radius:8px;min-height:48px;padding:0 14px;width:100%}
+input{font-size:18px;min-height:56px}
+.tapis{display:flex;align-items:center;gap:12px;margin-block:14px}
+.tapis label{margin:0}.tapis select{width:auto}
+.cip{display:flex;flex-wrap:wrap;gap:8px}
+button{font:inherit;cursor:pointer}
+.cip button{min-height:44px;border:1px solid #a77bac;border-radius:22px;background:none;color:#fff;padding:0 14px;font-size:15px}
+.cip button[aria-pressed=true]{background:var(--kuning);border-color:var(--kuning);color:var(--atas);font-weight:600}
+
+.kira{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:60px;color:var(--lembut)}
+.kira button,.balik{background:none;border:0;color:var(--pautan);text-decoration:underline;text-underline-offset:3px;min-height:44px;padding:0}
+#senarai-spi{list-style:none;margin:0 0 48px;padding:0;border-top:1px solid var(--garis)}
+#senarai-spi li{border-bottom:1px solid var(--garis)}
+#senarai-spi a{display:grid;grid-template-columns:104px minmax(0,1fr);gap:20px;padding-block:20px;color:inherit;text-decoration:none}
+#senarai-spi a:hover h2{text-decoration:underline;text-decoration-color:var(--kuning);text-decoration-thickness:4px}
+.no{font-weight:800;line-height:1;font-size:52px;color:var(--pautan)}
+.no small{display:block;font-size:17px;font-weight:600;margin-top:4px;color:var(--lembut)}
+#senarai-spi h2{font-size:19px;font-weight:600;line-height:1.3;margin-bottom:6px}
+#senarai-spi p{max-width:68ch}
+.meta{font-size:14px;color:var(--lembut);margin-top:8px}
+mark{background:var(--kuning);color:var(--atas);border-radius:2px;padding-inline:1px}
+.tanda{display:inline-block;background:var(--kuning);color:var(--atas);font-weight:600;font-size:14px;border-radius:4px;padding:1px 8px}
+.tiada{padding:32px 0}
+
+#paparan-butiran{padding-bottom:56px}
+.balik{display:inline-flex;align-items:center;margin-top:8px}
+.kepala{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 28px;align-items:start;padding-block:8px 20px}
+.kepala .no{font-size:clamp(64px,12vw,120px)}
+.kepala h1{font-size:clamp(23px,3.4vw,34px);font-weight:800;padding-top:6px}
+.nota{background:var(--kuning);color:var(--atas);padding:14px 16px;border-radius:8px;margin-bottom:20px}
+.ringkas{font-size:19px;line-height:1.5;max-width:62ch;margin-bottom:24px}
+dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px 28px;margin:0 0 24px;padding-block:18px;border-block:1px solid var(--garis)}
+dt{font-size:14px;color:var(--lembut)}dd{margin:0;font-weight:600;overflow-wrap:break-word}
+.pdf{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:12px}
+.pdf a{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:8px;border:2px solid var(--pautan);font-weight:600;text-decoration:none}
+.pdf a.utama{background:var(--ungu);border-color:var(--ungu);color:#fff}
+.kecil{font-size:14px;color:var(--lembut);max-width:68ch}
+.buat{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px;margin-block:28px}
+.buat section{background:var(--panel);border-radius:10px;padding:20px}
+.buat h2,.isi>h2{font-size:24px;font-weight:800;margin-bottom:10px}
+ul{margin:0;padding-inline-start:1.15em}li{margin-block:6px}ul li::marker{color:var(--pautan)}
+.isi h3{font-size:18px;font-weight:600;margin:24px 0 4px}
+.isi ul{max-width:72ch}
+table{width:100%;border-collapse:collapse;margin-top:8px;font-variant-numeric:tabular-nums}
+.jadual{max-width:760px;margin-top:32px}
+caption{text-align:start;font-weight:600;font-size:18px;padding-bottom:4px}
+th,td{text-align:start;padding:9px 12px 9px 0;border-bottom:1px solid var(--garis);vertical-align:top}
+th{font-size:14px;color:var(--lembut);font-weight:600}
+tr.jumlah td{font-weight:800}
+footer{background:var(--ungu);color:#fff;padding-block:24px;font-size:15px}
+footer p{max-width:72ch;margin-bottom:8px}footer a{color:var(--kuning)}
+@media(max-width:600px){
+.cip{flex-wrap:nowrap;overflow-x:auto;margin-inline:-16px;padding:6px 16px;scrollbar-width:none}.cip button{flex:none}
+.cari-jalur{padding-block:8px 14px}.cari-jalur h1{font-size:26px;margin-bottom:14px}.tapis{margin-block:10px 6px}
+#liputan{font-size:13px}
+#senarai-spi a{grid-template-columns:64px minmax(0,1fr);gap:12px}
+.no{font-size:44px}.no small{font-size:15px}
+#senarai-spi h2{font-size:17px}
+.kepala{grid-template-columns:1fr}.kepala .no{display:flex;align-items:baseline;gap:8px;font-size:64px}.kepala .no small{font-size:22px;margin:0}
+.ringkas{font-size:18px}.pdf a{width:100%;justify-content:center}
+td,th{padding-inline-end:8px;font-size:15px}}
+@media print{header,footer a,.balik,.pdf{display:none}}

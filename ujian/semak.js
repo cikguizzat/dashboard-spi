@@ -1,0 +1,54 @@
+// Jalankan: node ujian/semak.js [folder-gambar]
+const {chromium} = require('playwright'), http = require('http'), fs = require('fs'), path = require('path'), assert = require('assert');
+const akar = path.join(__dirname, '..'), gambar = process.argv[2];
+const jenis = {'.html':'text/html','.css':'text/css','.js':'text/javascript','.json':'application/json'};
+const data = JSON.parse(fs.readFileSync(path.join(akar, 'data/spi.json')));
+
+// Data
+assert.equal(new Set(data.map(s => s.id)).size, data.length, 'id berulang');
+for (const s of data) {
+  assert.equal(s.id, `spi-${s.bil}-${s.tahun}`);
+  assert(['penuh','separa','belum'].includes(s.status), s.id);
+  for (const u of [s.portal, ...s.pdf.map(p => p.url)]) assert(u.startsWith('https://www.moe.gov.my/'), u);
+  if (s.status === 'penuh') assert(s.tarikh && s.ruj && s.ringkasan && s.kuatkuasa && s.isi.length && s.guru.length && s.sekolah.length && s.pdf.length, s.id);
+  else assert(s.nota, s.id + ' perlu nota');
+  for (const k of s.kaitan) assert(data.some(x => x.id === k), k);
+  for (const j of s.jadual || []) for (const b of j.baris) assert.equal(b.length, j.lajur.length, `${s.id} ${j.tajuk}`);
+}
+const jumlah = (id, n, l, tapis = () => true) => data.find(s => s.id === id).jadual[n].baris.filter(b => b[0] !== 'Jumlah' && tapis(b[0])).reduce((a, b) => a + (parseFloat(b[l]) || 0), 0);
+assert.equal(jumlah('spi-1-2026', 0, 1), 1200); assert.equal(jumlah('spi-1-2026', 0, 2), 1200);
+assert.equal(jumlah('spi-7-2026', 0, 1), 46.5); assert.equal(jumlah('spi-7-2026', 0, 2, m => !/Tasmik/.test(m)), 48.5);
+assert.equal(jumlah('spi-7-2026', 1, 1, m => !/Moral|Arab|tambahan/.test(m)), 48);
+
+(async () => {
+  const pel = http.createServer((q, r) => { const f = path.join(akar, q.url === '/' ? 'index.html' : q.url.split('?')[0]);
+    fs.readFile(f, (e, b) => { r.writeHead(e ? 404 : 200, {'content-type': jenis[path.extname(f)] || 'text/plain'}); r.end(b); }); }).listen(0);
+  const url = `http://localhost:${pel.address().port}/`, br = await chromium.launch();
+  for (const [nama, w, h, tema] of [['telefon', 360, 740, 'light'], ['telefon-gelap', 390, 844, 'dark'], ['desktop', 1280, 850, 'light']]) {
+    const p = await br.newPage({viewport:{width:w, height:h}, colorScheme:tema, deviceScaleFactor:2}), ralat = [];
+    await p.route(/fonts\.g/, r => r.abort());
+    p.on('pageerror', e => ralat.push(e.message));
+    await p.goto(url); await p.waitForSelector('#senarai-spi li a');
+    const n = () => p.locator('#senarai-spi li a').count();
+    const muat = async m => assert(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `${nama} ${m}: terlebih lebar`);
+    assert.equal(await n(), data.length); await muat('senarai');
+    if (gambar) await p.screenshot({path:`${gambar}/${nama}-senarai.png`});
+    await p.fill('#cari', '7/2026'); assert.equal(await n(), 1);
+    await p.fill('#cari', 'kalkulator'); assert.equal(await n(), 1); assert(await p.locator('mark').count() > 0);
+    await p.fill('#cari', '<b>x'); assert.equal(await n(), 0);
+    await p.click('#kosong'); assert.equal(await n(), data.length);
+    await p.selectOption('#tahun', '2025'); assert.equal(await n(), data.filter(s => s.tahun === 2025).length);
+    await p.click('#kosong'); await p.click('#topik button[data-t="Kurikulum"]'); assert.equal(await n(), data.filter(s => s.topik.includes('Kurikulum')).length);
+    await p.click('#kosong');
+    for (const s of data) {
+      await p.click(`a[href="#${s.id}"]`); await p.waitForSelector('#paparan-butiran:not([hidden])');
+      assert.equal(await p.textContent('#paparan-butiran h1'), s.tajuk); await muat(s.id);
+      assert.equal(await p.locator('.pdf a').count(), s.pdf.length + 1);
+      if (gambar && ['spi-7-2026','spi-2-2026'].includes(s.id)) await p.screenshot({path:`${gambar}/${nama}-${s.id}.png`, fullPage:s.id === 'spi-7-2026'});
+      await p.click('.balik'); await p.waitForSelector('#paparan-senarai:not([hidden])');
+    }
+    assert(await p.evaluate(() => [...document.querySelectorAll('button:not([hidden]),input,select')].every(e => e.offsetHeight >= 44)), 'sasaran sentuh kecil');
+    assert.deepEqual(ralat, []); await p.close(); console.log('LULUS', nama);
+  }
+  await br.close(); pel.close();
+})().catch(e => { console.error('GAGAL', e.message); process.exit(1); });
