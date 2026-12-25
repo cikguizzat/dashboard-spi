@@ -33,13 +33,14 @@ const mati = s => (s.dibatalkan || []).map(id => data.find(x => x.id === id)).fi
 
 function senarai() {
   const q = perkataan(), th = $('tahun').value;
-  const jumpa = data.filter(s => (!th || s.tahun === +th) && (!$('sorok').checked || !mati(s).length) && (!topikAktif || s.topik.includes(topikAktif)) &&
+  const padan = data.filter(s => (!th || s.tahun === +th) && (!$('sorok').checked || !mati(s).length) &&
     q.every(p => /^\d+\/\d{4}$/.test(p) ? nombor(s) === p : s.cari.includes(p)));
+  const jumpa = topikAktif ? padan.filter(s => s.topik.includes(topikAktif)) : padan;
   if ($('susun').value === 'lama') jumpa.reverse();
   const had = Math.max(1, Math.ceil(jumpa.length / SEHALAMAN)); halaman = Math.min(halaman, had);
   const mula = (halaman - 1) * SEHALAMAN, muka = jumpa.slice(mula, mula + SEHALAMAN);
   $('bilangan').textContent = jumpa.length ? `SPI ${mula + 1} hingga ${mula + muka.length} daripada ${jumpa.length}${jumpa.length < data.length ? ' yang sepadan' : ''}` : 'Tiada SPI yang sepadan';
-  $('kosong').disabled = !($('cari').value || th || topikAktif || $('sorok').checked);
+  lukisTopik(padan); lukisTapis();
   $('halaman').hidden = had < 2; $('no-halaman').textContent = `Halaman ${halaman} daripada ${had}`;
   $('sebelum').disabled = halaman === 1; $('seterus').disabled = halaman === had;
   $('senarai-spi').innerHTML = muka.map(s => {
@@ -89,11 +90,31 @@ function laluan() {
   if (s) { butiran(s); scrollTo(0, 0); $('paparan-butiran').querySelector('h2').focus({preventScroll:true}); }
   else scrollTo(0, skrol);
 }
-function lukisTopik() {
+function binaTopik() {
   const kira = {};
   data.forEach(s => s.topik.forEach(t => kira[t] = (kira[t] || 0) + 1));
-  $('topik').innerHTML = Object.keys(kira).sort((a, b) => kira[b] - kira[a] || a.localeCompare(b, 'ms'))
-    .map(t => `<button type="button" class="${warna(t)}" data-t="${esc(t)}" aria-pressed="${t === topikAktif}">${esc(t)} ${kira[t]}</button>`).join('');
+  $('topik').innerHTML = ['', ...Object.keys(kira).sort((a, b) => kira[b] - kira[a] || a.localeCompare(b, 'ms'))]
+    .map(t => `<button type="button" class="${t ? warna(t) : 'semua'}" data-t="${esc(t)}">${esc(t || 'Semua')}<span></span></button>`).join('');
+}
+// Bilangan setiap topik ikut carian dan tapisan lain; topik tanpa SPI disorok
+function lukisTopik(padan) {
+  for (const b of $('topik').children) {
+    const t = b.dataset.t, n = t ? padan.filter(s => s.topik.includes(t)).length : padan.length;
+    b.lastElementChild.textContent = n; b.hidden = Boolean(t) && !n && t !== topikAktif;
+    b.setAttribute('aria-pressed', t === topikAktif);
+  }
+  anakPanah();
+}
+function anakPanah() { // butang kiri dan kanan apabila topik tidak muat sebaris
+  const k = $('topik');
+  $('topik-kiri').hidden = k.scrollLeft < 4;
+  $('topik-kanan').hidden = k.scrollLeft > k.scrollWidth - k.clientWidth - 4;
+}
+function lukisTapis() {
+  const n = [$('susun').value, $('tahun').value, $('sorok').checked].filter(Boolean).length;
+  $('tapis').textContent = n ? `Tapis (${n})` : 'Tapis';
+  $('tapis').classList.toggle('aktif', n > 0);
+  $('kosong').hidden = !(n || $('cari').value || topikAktif);
 }
 
 const semula = () => { halaman = 1; senarai(); };
@@ -135,10 +156,24 @@ $('sejarah').addEventListener('click', e => {
 $('topik').addEventListener('click', e => {
   const b = e.target.closest('button'); if (!b) return;
   topikAktif = topikAktif === b.dataset.t ? '' : b.dataset.t;
-  for (const x of $('topik').children) x.setAttribute('aria-pressed', x.dataset.t === topikAktif);
   semula();
 });
-$('kosong').addEventListener('click', () => { $('cari').value = ''; $('tahun').value = ''; $('sorok').checked = false; topikAktif = ''; lukisTopik(); semula(); $('cari').focus(); $('sejarah').hidden = true; });
+$('kosong').addEventListener('click', () => { // kembali kepada paparan asal
+  for (const id of ['cari', 'susun', 'tahun']) $(id).value = '';
+  $('sorok').checked = false; topikAktif = ''; clearTimeout(tunda); $('topik').scrollLeft = 0; semula();
+  $('cari').dispatchEvent(new Event('carian', {bubbles:true}));
+  // Di telefon, jangan buka papan kekunci: fokus pada butang Tapis
+  $(matchMedia('(hover:hover)').matches ? 'cari' : 'tapis').focus({preventScroll:true}); $('sejarah').hidden = true;
+});
+$('tapis').addEventListener('click', () => {
+  const buka = $('menu-tapis').hidden;
+  $('menu-tapis').hidden = !buka; $('tapis').setAttribute('aria-expanded', buka);
+});
+const gerak = n => $('topik').scrollBy({left: n * $('topik').clientWidth * .7, behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth'});
+$('topik-kiri').addEventListener('click', () => gerak(-1));
+$('topik-kanan').addEventListener('click', () => gerak(1));
+$('topik').addEventListener('scroll', anakPanah, {passive:true});
+addEventListener('resize', anakPanah);
 addEventListener('hashchange', laluan);
 
 fetch('data/spi.json').then(r => { if (!r.ok) throw Error(r.status); return r.json(); }).then(d => {
@@ -146,6 +181,6 @@ fetch('data/spi.json').then(r => { if (!r.ok) throw Error(r.status); return r.js
   data.forEach(s => { s.ayat = ayat(s); s.cari = [nombor(s), 'spi', ...s.ayat].join(' ').toLowerCase(); });
   $('tahun').insertAdjacentHTML('beforeend', [...new Set(data.map(s => s.tahun))].map(t => `<option>${t}</option>`).join(''));
   $('liputan').textContent = `${data.length} SPI dari ${data[data.length - 1].tahun} hingga ${data[0].tahun}`;
-  lukisTopik(); senarai(); laluan();
+  binaTopik(); senarai(); laluan();
 }).catch(() => { $('bilangan').textContent = 'Senarai tidak dapat dimuatkan. Muat semula halaman ini.'; });
 }

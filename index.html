@@ -25,20 +25,24 @@
 <main>
   <section id="paparan-senarai">
     <div class="cari-jalur"><div class="in">
-      <label for="cari">Kata kunci atau nombor SPI</label>
       <div class="kotak-cari">
         <div class="medan-cari">
-          <input id="cari" type="search" placeholder="Contoh: kalkulator" autocomplete="off" enterkeyhint="search">
+          <input id="cari" type="search" placeholder="Cari kata kunci atau nombor SPI" aria-label="Cari kata kunci atau nombor SPI" autocomplete="off" enterkeyhint="search">
+          <button id="kosong" type="button" aria-label="Kosongkan tapisan" hidden>Kosongkan<span> tapisan</span></button>
           <div id="sejarah" class="sejarah" role="group" aria-label="Sejarah carian" hidden></div>
         </div>
-        <button id="kosong" type="button" disabled>Kosongkan tapisan</button>
+        <button id="tapis" type="button" aria-expanded="false" aria-controls="menu-tapis">Tapis</button>
       </div>
-      <div class="tapis">
-        <div><label for="susun">Susun</label><select id="susun"><option value="baharu">Terbaharu dahulu</option><option value="lama">Terlama dahulu</option></select></div>
-        <div><label for="tahun">Tahun</label><select id="tahun"><option value="">Semua tahun</option></select></div>
+      <div id="menu-tapis" class="menu-tapis" hidden>
+        <select id="susun" aria-label="Susunan"><option value="">Terbaharu dahulu</option><option value="lama">Terlama dahulu</option></select>
+        <select id="tahun" aria-label="Tahun"><option value="">Semua tahun</option></select>
         <label class="kotak"><input id="sorok" type="checkbox"> Sorok SPI yang dibatalkan</label>
       </div>
-      <div id="topik" class="cip" role="group" aria-label="Topik"></div>
+      <div class="topik-kotak">
+        <button id="topik-kiri" class="anak" type="button" aria-label="Topik sebelumnya" hidden>‹</button>
+        <div id="topik" class="cip" role="group" aria-label="Topik"></div>
+        <button id="topik-kanan" class="anak" type="button" aria-label="Topik seterusnya" hidden>›</button>
+      </div>
     </div></div>
     <div class="in">
       <p id="bilangan" role="status" tabindex="-1">Memuatkan senarai…</p>

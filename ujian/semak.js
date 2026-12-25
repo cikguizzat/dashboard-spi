@@ -45,18 +45,19 @@ assert.equal(jumlah('spi-7-2026', 1, 1, m => !/Moral|Arab|tambahan/.test(m)), 48
     // Dua kotak sebaris pada skrin lebar, satu pada telefon
     assert.equal(await p.evaluate(() => { const y = [...document.querySelectorAll('#senarai-spi li')].map(e => e.offsetTop); return y.filter(x => x === y[0]).length; }), w > 640 ? 2 : 1);
     // Setiap SPI muncul tepat sekali apabila semua halaman dibuka, dalam kedua-dua susunan
-    for (const susun of ['lama', 'baharu']) {
+    await p.click('#tapis'); assert(await p.isVisible('#menu-tapis')); assert.equal(await p.getAttribute('#tapis', 'aria-expanded'), 'true');
+    for (const susun of ['lama', '']) {
       await p.selectOption('#susun', susun); const lihat = [];
       for (;;) { assert(await n() <= 10); lihat.push(...await p.$$eval('#senarai-spi a', a => a.map(x => x.hash.slice(1)))); if (await p.isDisabled('#seterus')) break; await p.click('#seterus'); }
       const urut = [...data].sort((a, b) => b.tahun - a.tahun || b.bil - a.bil).map(s => s.id); assert.deepEqual(lihat, susun === 'lama' ? urut.reverse() : urut);
       await p.click('#sebelum'); assert.equal(await n(), 10);
     }
-    await p.selectOption('#susun', 'lama'); await p.selectOption('#susun', 'baharu'); assert(await p.isDisabled('#sebelum'), 'susunan baharu kembali ke halaman 1');
+    await p.selectOption('#susun', 'lama'); assert.equal(await p.textContent('#tapis'), 'Tapis (1)'); await p.selectOption('#susun', ''); assert(await p.isDisabled('#sebelum'), 'susunan baharu kembali ke halaman 1');
     // Sejarah carian
     await p.fill('#cari', 'rotan'); await p.press('#cari', 'Enter'); await p.fill('#cari', '<img src=x>'); await p.press('#cari', 'Enter'); await p.fill('#cari', '');
     assert.deepEqual(await p.$$eval('#sejarah [data-q]', b => b.map(x => x.textContent)), ['<img src=x>', 'rotan']);
     await p.click('#sejarah [data-q=rotan]'); assert.equal(await p.inputValue('#cari'), 'rotan'); assert(await p.isHidden('#sejarah'));
-    await p.click('#kosong'); assert(await p.isDisabled('#kosong')); await p.click('#cari'); await p.click('.padam'); await p.click('#cari'); assert(await p.isHidden('#sejarah'));
+    await p.click('#kosong'); assert(await p.isHidden('#kosong')); await p.click('#cari'); await p.click('.padam'); await p.click('#cari'); assert(await p.isHidden('#sejarah'));
     await p.evaluate(() => scrollTo(0, 0));
     if (gambar) await p.screenshot({path:`${gambar}/${nama}-senarai.png`});
     await p.fill('#cari', '7/2026'); assert.equal(await n(), 1);
@@ -64,7 +65,7 @@ assert.equal(jumlah('spi-7-2026', 1, 1, m => !/Moral|Arab|tambahan/.test(m)), 48
     await p.fill('#cari', '<b>x'); assert.equal(await n(), 0);
     await p.click('#kosong'); assert.equal(await jumpa(), data.length);
     await p.selectOption('#tahun', '2025'); assert.equal(await jumpa(), data.filter(s => s.tahun === 2025).length); assert.equal(await n(), had(await jumpa()));
-    await p.click('#kosong'); await p.click('#topik button[data-t="Kurikulum"]'); assert.equal(await jumpa(), data.filter(s => s.topik.includes('Kurikulum')).length); assert.equal(await n(), had(await jumpa()));
+    assert.equal(+await p.textContent('#topik .semua span'), await jumpa()); await p.click('#kosong'); assert.equal(await p.inputValue('#tahun'), ''); await p.click('#topik button[data-t="Kurikulum"]'); assert.equal(+await p.textContent('#topik [data-t="Kurikulum"] span'), await jumpa()); assert.equal(+await p.textContent('#topik .semua span'), data.length); await p.click('#topik .semua'); assert.equal(await jumpa(), data.length); await p.click('#topik button[data-t="Kurikulum"]'); assert.equal(await jumpa(), data.filter(s => s.topik.includes('Kurikulum')).length); assert.equal(await n(), had(await jumpa()));
     await p.click('#kosong');
     await p.check('#sorok'); assert.equal(await jumpa(), data.filter(s => !(s.dibatalkan || []).length).length); assert.equal(await n(), had(await jumpa())); await p.click('#kosong');
     // Buka setiap SPI melalui alamat; klik sebenar untuk lima yang pertama
