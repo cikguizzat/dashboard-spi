@@ -3943,13 +3943,82 @@
   ],
   "kuatkuasa": "Tarikh SPI dikeluarkan",
   "batal": null,
-  "kaitan": [],
+  "kaitan": [
+   "spi-9-2000"
+  ],
   "nota": "Melengkapkan SPI Bil. 9/2000, dan mesti dibaca bersamanya.",
   "portal": "https://www.moe.gov.my/surat-pekeliling-ikhtisas-bilangan-5-tahun-2016-pa",
   "pdf": [
    {
     "nama": "PDF asal KPM",
     "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/Surat%20Pekeliling%20Ikhtisas%20Bilangan%20%205%20Tahun%202016.pdf"
+   }
+  ]
+ },
+ {
+  "id": "spi-13-2010",
+  "bil": 13,
+  "tahun": 2010,
+  "tajuk": "Pelaksanaan Sekolah Berprestasi Tinggi (SBT)",
+  "tarikh": "2010-10-14",
+  "tarikhPortal": "2019-03-20",
+  "ruj": "KP(BPSH-SPDK)201/005/01/Jld.3(6)",
+  "status": "penuh",
+  "halaman": 26,
+  "topik": [
+   "Pengurusan sekolah",
+   "Kurikulum"
+  ],
+  "ringkasan": "Sekolah Berprestasi Tinggi (SBT) diwujudkan mulai Januari 2010, dengan autonomi dalam kurikulum, kewangan, sumber manusia dan pemilihan murid.",
+  "isi": [
+   {
+    "t": "Pemilihan",
+    "b": [
+     "Sekolah Band 1 dengan skor komposit sekurang-kurangnya 85% (rendah) atau 90% (menengah).",
+     "Skor SKPM yang disahkan sekurang-kurangnya 90% dan skor Annex-SBT sekurang-kurangnya 40%.",
+     "Sasaran 100 sekolah menjelang 2012."
+    ]
+   },
+   {
+    "t": "Kurikulum",
+    "b": [
+     "Bahasa Kebangsaan kekal bahasa pengantar utama. Hari persekolahan tidak kurang daripada 190 hari setahun.",
+     "Perubahan mata pelajaran, bahasa pengantar, hari persekolahan atau peperiksaan perlu persetujuan ibu bapa dan Ketua Pendaftar.",
+     "Mata pelajaran luar kurikulum kebangsaan dimohon sekurang-kurangnya 6 bulan awal.",
+     "Laluan Pintas: murid Tahun 1 yang layak boleh terus ke Tahun 3."
+    ]
+   },
+   {
+    "t": "Kewangan",
+    "b": [
+     "Perbelanjaan di bawah RM500,000 diuruskan sekolah. Lebihan peruntukan boleh dibawa ke tahun berikutnya."
+    ]
+   },
+   {
+    "t": "Sumber manusia dan murid",
+    "b": [
+     "Pemilihan pengetua, guru dan kakitangan berasaskan prestasi.",
+     "Sekolah boleh memilih 20% murid sendiri, jika ada pilihan sekolah lain di kawasan itu."
+    ]
+   }
+  ],
+  "jadual": [],
+  "guru": [
+   "Guru SBT: ikuti latihan yang disediakan dan sesuaikan PdP dengan tahap murid."
+  ],
+  "sekolah": [
+   "Sekolah SBT: guna garis panduan autonomi sebagai rujukan.",
+   "Dapatkan kelulusan sebelum membuat perubahan kurikulum."
+  ],
+  "kuatkuasa": "Januari 2010 (pelaksanaan SBT)",
+  "batal": null,
+  "kaitan": [],
+  "nota": "Garis panduan yang dilampirkan pada surat asal bertanda DRAF.",
+  "portal": "https://www.moe.gov.my/surat-pekeliling-ikhtisas-bilangan-13-tahun-2010",
+  "pdf": [
+   {
+    "nama": "PDF asal KPM",
+    "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/Surat%20Pekeliling%20Ikhtisas%20Bilangan%2013%20Tahun%202010%20-%20Pelaksanaan%20Sekolah%20Berprestasi%20Tinggi%20(SBT).pdf"
    }
   ]
  },
@@ -4062,6 +4131,135 @@
    {
     "nama": "PDF asal KPM",
     "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/Surat%20Pekeliling%20Ikhtisas%20Bilangan%20%206%20Tahun%202008.pdf"
+   }
+  ]
+ },
+ {
+  "id": "spi-4-2008",
+  "bil": 4,
+  "tahun": 2008,
+  "tajuk": "Standard Kecergasan Fizikal Kebangsaan untuk Murid Sekolah Malaysia (SEGAK)",
+  "tarikh": "2008-07-09",
+  "tarikhPortal": "2019-03-20",
+  "ruj": "KP(BS-Dsr)/2017002/1(4)",
+  "status": "penuh",
+  "halaman": 25,
+  "topik": [
+   "Kokurikulum & sukan",
+   "Kesihatan & kaunseling"
+  ],
+  "ringkasan": "Ujian SEGAK dijalankan dua kali setahun, pada Mac dan Ogos, bagi murid Tahun 4 hingga Tingkatan 5.",
+  "isi": [
+   {
+    "t": "Ujian",
+    "b": [
+     "Indeks Jisim Badan (BMI).",
+     "Naik turun bangku 3 minit, 96 detik seminit, bangku 30.5 cm.",
+     "Tekan tubi 1 minit (lelaki) atau tekan tubi suaian (perempuan).",
+     "Ringkuk tubi separa 1 minit, 50 detik seminit.",
+     "Jangkauan melunjur, 3 percubaan dan ambil yang terbaik."
+    ]
+   },
+   {
+    "t": "Pelaksanaan",
+    "b": [
+     "Semasa waktu PJ atau di luar waktu persekolahan.",
+     "Rekod dalam Borang BSSR (rendah) atau BSSM (menengah), dan dalam Sistem Maklumat Murid mulai 2009."
+    ]
+   },
+   {
+    "t": "Gred jumlah skor",
+    "b": [
+     "A: 18-20. B: 15-17. C: 12-14. D: 8-11. E: 4-7."
+    ]
+   }
+  ],
+  "jadual": [
+   {
+    "tajuk": "Standard minimum lelaki (skala C)",
+    "lajur": [
+     "Umur",
+     "Nadi naik turun bangku",
+     "Tekan tubi",
+     "Ringkuk tubi",
+     "Jangkauan (cm)"
+    ],
+    "baris": [
+     [
+      "10",
+      "125 ke bawah",
+      "9",
+      "11",
+      "25"
+     ],
+     [
+      "11",
+      "124 ke bawah",
+      "9",
+      "12",
+      "25"
+     ],
+     [
+      "12",
+      "123 ke bawah",
+      "11",
+      "12",
+      "25"
+     ],
+     [
+      "13",
+      "121 ke bawah",
+      "15",
+      "13",
+      "25"
+     ],
+     [
+      "14",
+      "121 ke bawah",
+      "17",
+      "13",
+      "26"
+     ],
+     [
+      "15",
+      "120 ke bawah",
+      "18",
+      "14",
+      "27"
+     ],
+     [
+      "16",
+      "119 ke bawah",
+      "19",
+      "14",
+      "27"
+     ],
+     [
+      "17",
+      "112 ke bawah",
+      "19",
+      "14",
+      "27"
+     ]
+    ]
+   }
+  ],
+  "guru": [
+   "Rancang tarikh, sediakan alatan dan pastikan keselamatan.",
+   "Tadbir ujian mengikut buku panduan, kemudian rekod, analisis dan laporkan hasil."
+  ],
+  "sekolah": [
+   "Pastikan ujian dijalankan dua kali setahun dan data direkodkan."
+  ],
+  "kuatkuasa": "Sesi persekolahan 2008",
+  "batal": "Sebahagian SPI Bil. 3/1979 dan SPI Bil. 2/1988 tentang Ujian Daya Tenaga Asas terbatal.",
+  "kaitan": [],
+  "nota": "Jadual norma penuh mengikut umur dan jantina ada dalam PDF.",
+  "portal": "https://www.moe.gov.my/surat-pekeliling-ikhtisas-bilangan-4-tahun-2008-st",
+  "pdf": [
+   {
+    "nama": "PDF asal KPM",
+    "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/Surat%20Pekeliling%20Ikhtisas%20Bilangan%204%20Tahun%202008%20-%20%20Standard%20Kecergasan%20Fizikal%20Kebangsaan%20untuk%20Murid%20Sekolah%20Malaysia%20(SEGAK).pdf"
    }
   ]
  },
@@ -5316,6 +5514,55 @@
   ]
  },
  {
+  "id": "spi-14-2000",
+  "bil": 14,
+  "tahun": 2000,
+  "tajuk": "Sambutan Hari Kemerdekaan Peringkat Sekolah",
+  "tarikh": "2000-08-10",
+  "tarikhPortal": "2019-03-20",
+  "ruj": "KP(BS)8591/Jld.XVI(14)",
+  "status": "penuh",
+  "halaman": 2,
+  "topik": [
+   "Pengurusan sekolah",
+   "Kokurikulum & sukan"
+  ],
+  "ringkasan": "Semua sekolah mengadakan perhimpunan khas kemerdekaan pada 30 Ogos setiap tahun.",
+  "isi": [
+   {
+    "t": "Aktiviti utama",
+    "b": [
+     "Perhimpunan khas pada 30 Ogos, atau hari sebelumnya jika tarikh itu cuti.",
+     "Acara minimum: mengibarkan Jalur Gemilang, menyanyikan Negaraku dan lagu patriotik, serta laungan kemerdekaan."
+    ]
+   },
+   {
+    "t": "Aktiviti sampingan",
+    "b": [
+     "Digalakkan sepanjang Ogos: Jalur Gemilang di bilik darjah, peraduan esei, puisi dan poster, pidato, kuiz, drama dan pameran sejarah."
+    ]
+   }
+  ],
+  "jadual": [],
+  "guru": [
+   "Bantu merancang dan melaksanakan aktiviti sambutan."
+  ],
+  "sekolah": [
+   "Adakan perhimpunan khas dengan semua acara minimum."
+  ],
+  "kuatkuasa": "Tidak dinyatakan",
+  "batal": null,
+  "kaitan": [],
+  "nota": null,
+  "portal": "https://www.moe.gov.my/surat-pekeliling-ikhtisas-bil142000-sambutan",
+  "pdf": [
+   {
+    "nama": "PDF asal KPM",
+    "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/Surat%20Pekeliling%20Ikhtisas%20Bilangan%2014%20Tahun%202000%20-%20Sambutan%20Hari%20Kemerdekaan%20Peringkat%20Sekolah.pdf"
+   }
+  ]
+ },
+ {
   "id": "spi-13-2000",
   "bil": 13,
   "tahun": 2000,
@@ -5349,6 +5596,7 @@
   "kuatkuasa": "Tidak dinyatakan",
   "batal": null,
   "kaitan": [
+   "spi-4-1992",
    "spi-2-2024"
   ],
   "nota": "Dibaca bersama SPI Bil. 2/1997.",
@@ -5357,6 +5605,52 @@
    {
     "nama": "PDF asal KPM",
     "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/Surat%20Pekeliling%20Ikhtisas%20Bilangan%2013%20Tahun%202000%20-%20Pendaftaran%20Kegiatan%20Seni%20Bela%20Diri%20di%20Sekolah-Sekolah.pdf"
+   }
+  ]
+ },
+ {
+  "id": "spi-12-2000",
+  "bil": 12,
+  "tahun": 2000,
+  "tajuk": "Lawatan Pendidikan Murid di Hari Persekolahan",
+  "tarikh": "2000-07-28",
+  "tarikhPortal": "2019-03-20",
+  "ruj": "KP(BS)8591/Jld.XVI(12)",
+  "status": "penuh",
+  "halaman": 2,
+  "topik": [
+   "Kokurikulum & sukan",
+   "Pengurusan sekolah"
+  ],
+  "ringkasan": "Sekolah dibenarkan menganjurkan lawatan pendidikan pada waktu persekolahan jika dirancang supaya PdP tidak terganggu.",
+  "isi": [
+   {
+    "t": "Syarat",
+    "b": [
+     "Tujuan lawatan berunsur pendidikan, dan tempat sesuai dengan minat dan keperluan murid.",
+     "Masa disesuaikan dengan takwim akademik.",
+     "Keselamatan dan kebajikan murid diutamakan.",
+     "Semua peraturan lawatan yang berkuat kuasa dipatuhi."
+    ]
+   }
+  ],
+  "jadual": [],
+  "guru": [
+   "Rancang lawatan yang sesuai dengan pembelajaran murid."
+  ],
+  "sekolah": [
+   "Guna budi bicara supaya PdP tidak terganggu.",
+   "Galakkan ibu bapa turut serta."
+  ],
+  "kuatkuasa": "Tidak dinyatakan",
+  "batal": null,
+  "kaitan": [],
+  "nota": null,
+  "portal": "https://www.moe.gov.my/surat-pekeliling-ikhtisas-bil122000-lawatan",
+  "pdf": [
+   {
+    "nama": "PDF asal KPM",
+    "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/Surat%20Pekeliling%20Ikhtisas%20Bilangan%2012%20Tahun%202000%20-%20Lawatan%20Pendidikan%20Murid%20di%20Hari%20Persekolahan.pdf"
    }
   ]
  },
@@ -5403,6 +5697,78 @@
    {
     "nama": "PDF asal KPM",
     "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/Surat%20Pekeliling%20Ikhtisas%20Bilangan%2011%20Tahun%202000%20-%20Membanteras%20Jenayah%20di%20Kalangan%20Murid%20Sekolah.pdf"
+   }
+  ]
+ },
+ {
+  "id": "spi-9-2000",
+  "bil": 9,
+  "tahun": 2000,
+  "tajuk": "Panduan Keselamatan Diri Pelajar Semasa Pengajaran Pendidikan Jasmani dan Kesihatan serta Kegiatan Kokurikulum dan Sukan di Dalam dan di Luar Kawasan Sekolah",
+  "tarikh": "2000-03-30",
+  "tarikhPortal": "2019-03-20",
+  "ruj": "KP(BS)8591/Jld.XVI(9)",
+  "status": "penuh",
+  "halaman": 5,
+  "topik": [
+   "Keselamatan & perlindungan murid",
+   "Kokurikulum & sukan"
+  ],
+  "ringkasan": "Sekolah bertanggungjawab memastikan keselamatan murid semasa Pendidikan Jasmani, kokurikulum dan sukan.",
+  "isi": [
+   {
+    "t": "Murid",
+    "b": [
+     "Aktiviti luar sekolah perlu kebenaran bertulis ibu bapa atau penjaga dan pengetua atau guru besar.",
+     "Murid berpenyakit kronik tidak boleh dipaksa. Murid cedera, semput atau lelah tidak dibenarkan mengambil bahagian.",
+     "Aktiviti lasak memerlukan pemeriksaan doktor dahulu."
+    ]
+   },
+   {
+    "t": "Peralatan",
+    "b": [
+     "Peralatan berbahaya seperti lembing, peluru, cakera dan anak panah disimpan dan diawasi rapi.",
+     "Latihan dengan peralatan berbahaya diadakan pada hari atau masa berasingan.",
+     "Rekod keluar masuk alat. Alat tidak boleh dibawa pulang.",
+     "Tiang gol perlu ada waranti pembekal."
+    ]
+   },
+   {
+    "t": "Kawasan dan cuaca",
+    "b": [
+     "Kolam renang, dewan gimnastik, bilik kecergasan, stor sukan dan kawasan berpagar ialah kawasan larangan tanpa guru atau jurulatih.",
+     "Dilarang bersukan semasa hujan, kilat, petir atau cuaca buruk."
+    ]
+   },
+   {
+    "t": "Kemahiran tinggi",
+    "b": [
+     "Gimnastik dan terjun diajar oleh guru bertauliah. Renang mesti ada penyelamat bertauliah."
+    ]
+   }
+  ],
+  "jadual": [],
+  "guru": [
+   "Periksa alat sukan sebelum digunakan.",
+   "Iringi murid dalam semua aktiviti luar; guru wanita mengiringi jika ada murid perempuan.",
+   "Laporkan kemalangan dengan segera dan buat laporan bertulis selepas aktiviti."
+  ],
+  "sekolah": [
+   "Siasat dan rekod semua kemalangan.",
+   "Galakkan skim perlindungan diri untuk semua murid.",
+   "Baiki atau musnahkan alat yang rosak."
+  ],
+  "kuatkuasa": "Tidak dinyatakan",
+  "batal": null,
+  "kaitan": [
+   "spi-5-2016"
+  ],
+  "nota": "Dibaca bersama SPI Bil. 1/1995 bertarikh 6 April 1995.",
+  "portal": "https://www.moe.gov.my/surat-pekeliling-ikhtisas-bil92000-panduan",
+  "pdf": [
+   {
+    "nama": "PDF asal KPM",
+    "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/Surat%20Pekeliling%20Ikhtisas%20Bilangan%209%20Tahun%202000%20-%20Panduan%20Keselamatan%20Diri%20Pelajar%20Semasa%20Pengajaran%20Pendidikan%20Jasmani%20dan%20Kesihatan%20serta%20Kegiatan%20Kokurikulum%20dan%20Sukan%20di%20Dalam%20dan%20di%20Luar.pdf"
    }
   ]
  },
@@ -5734,7 +6100,9 @@
   ],
   "kuatkuasa": "Tidak dinyatakan",
   "batal": null,
-  "kaitan": [],
+  "kaitan": [
+   "spi-1-1991"
+  ],
   "nota": null,
   "portal": "https://www.moe.gov.my/surat-pekeliling-ikhtisas-bil-21999-penganjuran",
   "pdf": [
@@ -5830,6 +6198,161 @@
    {
     "nama": "PDF asal KPM",
     "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/Surat%20Pekeliling%20Ikhtisas%20Bilangan%205%20Tahun%201993%20-%20Penggunaan%20Simbol%20RM%20%28Ringgit%20Malaysia%29%20Dalam%20Peperiksaan.pdf"
+   }
+  ]
+ },
+ {
+  "id": "spi-7-1992",
+  "bil": 7,
+  "tahun": 1992,
+  "tajuk": "Pengharaman Pensil Berbentuk Alat Suntikan (Syringe) di Sekolah-Sekolah",
+  "tarikh": "1992-07-27",
+  "tarikhPortal": "2019-03-21",
+  "ruj": "KP(BS)8591/Jld.VII/(13)",
+  "status": "penuh",
+  "halaman": 2,
+  "topik": [
+   "Disiplin",
+   "Keselamatan & perlindungan murid"
+  ],
+  "ringkasan": "Pensil berbentuk alat suntikan diharamkan dan tidak boleh digunakan atau dimiliki oleh murid di sekolah.",
+  "isi": [
+   {
+    "t": "Ketetapan",
+    "b": [
+     "Keputusan Mesyuarat Jemaah Menteri pada 1 Julai 1992: pensil ini haram diimport, diedar, dijual, diberi atau dimiliki."
+    ]
+   }
+  ],
+  "jadual": [],
+  "guru": [
+   "Pastikan murid tidak membawa atau menggunakan pensil tersebut."
+  ],
+  "sekolah": [
+   "Maklumkan pengharaman kepada guru dan murid."
+  ],
+  "kuatkuasa": "Tidak dinyatakan",
+  "batal": null,
+  "kaitan": [],
+  "nota": null,
+  "portal": "https://www.moe.gov.my/surat-pekeliling-ikhtisas-bilangan-7-tahun-1992-pe",
+  "pdf": [
+   {
+    "nama": "PDF asal KPM",
+    "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/Surat%20Pekeliling%20Ikhtisas%20Bilangan%207%20Tahun%201992%20-%20Pengharaman%20Pensil%20Berbentuk%20Alat%20Suntikan%20%28Syringe%29%20di%20Sekolah-Sekolah.pdf"
+   }
+  ]
+ },
+ {
+  "id": "spi-5-1992",
+  "bil": 5,
+  "tahun": 1992,
+  "tajuk": "Pelaksanaan Mata Pelajaran Kemahiran Hidup Sekolah Rendah Mulai Tahun 1993",
+  "tarikh": "1992-04-24",
+  "tarikhPortal": "2019-03-21",
+  "ruj": "KP(BS)8591/Jld.VI/(87)",
+  "status": "penuh",
+  "halaman": 6,
+  "topik": [
+   "Kurikulum"
+  ],
+  "ringkasan": "Kemahiran Hidup diperkenalkan di sekolah rendah, dua waktu seminggu, menggantikan Kemahiran Manipulatif dan Amalan Perdagangan.",
+  "isi": [
+   {
+    "t": "Jadual",
+    "b": [
+     "Tahun 4: sesi 1992/1993. Tahun 5: sesi 1993/1994. Tahun 6: sesi 1994/1995."
+    ]
+   },
+   {
+    "t": "Waktu",
+    "b": [
+     "2 × 30 minit seminggu: satu daripada bahasa pengantar dan satu daripada waktu yang diubah suai.",
+     "Waktu Amalan Perdagangan dipulangkan kepada Matematik.",
+     "Sekolah boleh menyesuaikan jadual waktu mengikut kemudahan sendiri."
+    ]
+   }
+  ],
+  "jadual": [],
+  "guru": [
+   "Ajar Kemahiran Hidup dua waktu seminggu."
+  ],
+  "sekolah": [
+   "Ubah suai jadual waktu; contoh ada dalam Lampiran 1a hingga 1d."
+  ],
+  "kuatkuasa": "Sesi persekolahan 1992/1993, secara berperingkat",
+  "batal": null,
+  "kaitan": [],
+  "nota": "Pekeliling ini tentang KBSR, yang telah digantikan oleh KSSR.",
+  "portal": "https://www.moe.gov.my/surat-pekeliling-ikhtisas-bilangan-5-tahun-1992-pe",
+  "pdf": [
+   {
+    "nama": "PDF asal KPM",
+    "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/Surat%20Pekeliling%20Ikhtisas%20Bilangan%205%20Tahun%201992%20-%20Pelaksanaan%20Mata%20Pelajaran%20Kemahiran%20Hidup%20Sekolah%20Rendah%20Mulai%20Tahun%201993.pdf"
+   }
+  ]
+ },
+ {
+  "id": "spi-4-1992",
+  "bil": 4,
+  "tahun": 1992,
+  "tajuk": "Panduan Penubuhan dan Pengurusan Persatuan Silat Sekolah",
+  "tarikh": "1992-02-10",
+  "tarikhPortal": "2019-03-21",
+  "ruj": "KP(BS)8591/Jld.VI/(90)",
+  "status": "penuh",
+  "halaman": 5,
+  "topik": [
+   "Kokurikulum & sukan"
+  ],
+  "ringkasan": "Sekolah yang menubuhkan persatuan silat mesti menggunakan perguruan dan jurulatih yang berdaftar.",
+  "isi": [
+   {
+    "t": "Perguruan dan jurulatih",
+    "b": [
+     "Simpan salinan Sijil Pendaftaran perguruan dan Sijil Kejurulatihan tenaga pengajar.",
+     "Kurikulum silat perlu jelas dan terancang, termasuk peringkat pencapaian dan pensijilan."
+    ]
+   },
+   {
+    "t": "Larangan",
+    "b": [
+     "Adat istiadat tidak boleh menyalahi ajaran Islam, contohnya menyemah gelanggang, tangkal, azimat dan pertapaan."
+    ]
+   },
+   {
+    "t": "Murid",
+    "b": [
+     "Berumur sekurang-kurangnya 10 tahun, lelaki dan perempuan."
+    ]
+   },
+   {
+    "t": "Pengurusan",
+    "b": [
+     "Sekurang-kurangnya seorang guru penasihat.",
+     "Jawatankuasa murid: pengerusi, naib pengerusi, setiausaha, bendahari dan ahli. Sekolah rendah memadai dengan seorang pengerusi."
+    ]
+   }
+  ],
+  "jadual": [],
+  "guru": [
+   "Guru penasihat: hadir dalam semua perjumpaan dan latihan.",
+   "Bimbing jawatankuasa merancang aktiviti."
+  ],
+  "sekolah": [
+   "Semak pendaftaran perguruan dan jurulatih sebelum aktiviti dimulakan."
+  ],
+  "kuatkuasa": "Tidak dinyatakan",
+  "batal": null,
+  "kaitan": [
+   "spi-13-2000"
+  ],
+  "nota": "Penubuhan kelab tertakluk kepada The School (Societies) Regulation 1956, seperti dinyatakan dalam surat asal. Salinan PDF di portal ada 5 halaman sahaja dan nampaknya berakhir sebelum panduan tamat.",
+  "portal": "https://www.moe.gov.my/surat-pekeliling-ikhtisas-bilangan-4-tahun-1992",
+  "pdf": [
+   {
+    "nama": "PDF asal KPM",
+    "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/Surat%20Pekeliling%20Ikhtisas%20Bilangan%204%20Tahun%201992%20-%20Panduan%20Penubuhan%20dan%20Pengurusan%20Persatuan%20Silat%20Sekolah.pdf"
    }
   ]
  },
@@ -6225,6 +6748,55 @@
   ]
  },
  {
+  "id": "spi-5-1991",
+  "bil": 5,
+  "tahun": 1991,
+  "tajuk": "Pelaksanaan Kemahiran Hidup Sekolah Menengah Atas (Tingkatan IV dan V) Tahun 1991 - 1992",
+  "tarikh": "1991-06-06",
+  "tarikhPortal": "2019-03-21",
+  "ruj": "KP(BS)8591/Jld.V/(112)",
+  "status": "penuh",
+  "halaman": 4,
+  "topik": [
+   "Kurikulum"
+  ],
+  "ringkasan": "Kemahiran Hidup wajib bagi Tingkatan IV dan V, dua waktu seminggu sebagai aktiviti kokurikulum.",
+  "isi": [
+   {
+    "t": "Pelaksanaan",
+    "b": [
+     "Bermula selewat-lewatnya minggu pertama penggal kedua 1991.",
+     "Wajib bagi Tingkatan IV dan V (1991) serta Tingkatan V (1992)."
+    ]
+   },
+   {
+    "t": "Pilihan jadual",
+    "b": [
+     "Masukkan 2 waktu ke dalam jadual biasa dengan memendekkan 5 minit daripada 16 waktu selama 2 hari.",
+     "Sekolah boleh mengubah suai jadual mengikut kemudahan. Cara lain perlu kelulusan Pengarah Pendidikan Negeri."
+    ]
+   }
+  ],
+  "jadual": [],
+  "guru": [
+   "Ajar Kemahiran Hidup dua waktu seminggu."
+  ],
+  "sekolah": [
+   "Susun jadual waktu mengikut contoh yang dilampirkan."
+  ],
+  "kuatkuasa": "Minggu pertama penggal kedua persekolahan 1991, selewat-lewatnya",
+  "batal": null,
+  "kaitan": [],
+  "nota": null,
+  "portal": "https://www.moe.gov.my/surat-pekeliling-ikhtisas-bilangan-5-tahun-1991-pe",
+  "pdf": [
+   {
+    "nama": "PDF asal KPM",
+    "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/Surat%20Pekeliling%20Ikhtisas%20Bilangan%205%20Tahun%201991%20-%20Pelaksanaan%20Kemahiran%20Hidup%20Sekolah%20Menengah%20Atas%20%28Tingkatan%20IV%20dan%20V%29%20Tahun%201991%20-%201992.pdf"
+   }
+  ]
+ },
+ {
   "id": "spi-2-1991",
   "bil": 2,
   "tahun": 1991,
@@ -6265,6 +6837,51 @@
    {
     "nama": "PDF asal KPM",
     "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/Surat%20Pekeliling%20Ikhtisas%20Bilangan%202%20Tahun%201991%20-%20Tatakelakuan%20Pelajar%20Ketika%20di%20Masjid.pdf"
+   }
+  ]
+ },
+ {
+  "id": "spi-1-1991",
+  "bil": 1,
+  "tahun": 1991,
+  "tajuk": "Penceramah Jemputan untuk Majlis dan Aktiviti Agama Islam di Sekolah",
+  "tarikh": "1991-01-25",
+  "tarikhPortal": "2019-03-21",
+  "ruj": "KP(BS)8591/Jld.V/(53)",
+  "status": "penuh",
+  "halaman": 2,
+  "topik": [
+   "Pendidikan Islam",
+   "Kerjasama luar & pelawat"
+  ],
+  "ringkasan": "Sekolah hendaklah mengutamakan guru Agama Islam dalam perkhidmatan pendidikan sebagai penceramah majlis agama.",
+  "isi": [
+   {
+    "t": "Ketetapan",
+    "b": [
+     "Majlis Maulid, Tilawah Al-Quran dan Nadwah Islamiah terus digalakkan.",
+     "Elakkan menjemput individu di luar perkhidmatan pendidikan untuk ceramah agama."
+    ]
+   }
+  ],
+  "jadual": [],
+  "guru": [
+   "Guru Agama Islam: bersedia menyampaikan ceramah di majlis sekolah."
+  ],
+  "sekolah": [
+   "Utamakan guru sebagai penceramah."
+  ],
+  "kuatkuasa": "25 Januari 1991 (tarikh pekeliling)",
+  "batal": null,
+  "kaitan": [
+   "spi-2-1999"
+  ],
+  "nota": null,
+  "portal": "https://www.moe.gov.my/surat-pekeliling-ikhtisas-bilangan-1-tahun-1991-pe",
+  "pdf": [
+   {
+    "nama": "PDF asal KPM",
+    "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/Surat%20Pekeliling%20Ikhtisas%20Bilangan%201%20Tahun%201991%20-%20Penceramah%20Jemputan%20Untuk%20Majlis%20dan%20Aktiviti%20Agama%20Islam%20di%20Sekolah.pdf"
    }
   ]
  },
