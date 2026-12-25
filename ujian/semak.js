@@ -9,7 +9,9 @@ assert.equal(new Set(data.map(s => s.id)).size, data.length, 'id berulang');
 for (const s of data) {
   assert.equal(s.id, `spi-${s.bil}-${s.tahun}`);
   assert(['penuh','separa','belum'].includes(s.status), s.id);
-  for (const u of [s.portal, ...s.pdf.map(p => p.url)]) assert(u.startsWith('https://www.moe.gov.my/'), u);
+  assert(s.portal.startsWith('https://www.moe.gov.my/'), s.portal);
+  // Salinan di luar portal KPM mesti dilabel "salinan" dan dijelaskan dalam nota
+  for (const p of s.pdf) assert(p.url.startsWith('https://www.moe.gov.my/') || (/^https:\/\/(drive\.google\.com|www\.cikgushare\.my)\//.test(p.url) && /^salinan/.test(p.nama) && /salinan|gambar/.test(s.nota)), p.url);
   if (s.status === 'penuh') assert((s.tarikh || s.nota) && s.ringkasan && s.kuatkuasa && s.isi.length && s.guru.length && s.sekolah.length && (s.pdf.length || /PDF/.test(s.nota)), s.id);
   else assert(s.nota, s.id + ' perlu nota');
   assert(!s.tarikh || /^\d{4}-\d\d-\d\d$/.test(s.tarikh) && Math.abs(+s.tarikh.slice(0, 4) - s.tahun) <= 1, s.id + ' tarikh');
@@ -17,7 +19,7 @@ for (const s of data) {
   for (const j of s.jadual || []) for (const b of j.baris) assert.equal(b.length, j.lajur.length, `${s.id} ${j.tajuk}`);
 }
 // SPI yang ada dalam senarai dan disebut dibatalkan mesti bertanda
-for (const [lama, baharu] of [['spi-5-2002','spi-9-2023'], ['spi-1-2000','spi-3-2022'], ['spi-6-1992','spi-3-2018']]) assert(data.find(s => s.id === lama).dibatalkan?.includes(baharu), lama + ' perlu tanda dibatalkan');
+for (const [lama, baharu] of [['spi-5-2002','spi-9-2023'], ['spi-1-2000','spi-3-2022'], ['spi-6-1992','spi-3-2018'], ['spi-11-2007','spi-5-2017']]) assert(data.find(s => s.id === lama).dibatalkan?.includes(baharu), lama + ' perlu tanda dibatalkan');
 assert(!data.find(s => s.id === 'spi-2-2018').dibatalkan, 'yang dibatalkan ialah Pekeliling Kewangan 2/2018, bukan SPI');
 const jumlah = (id, n, l, tapis = () => true) => data.find(s => s.id === id).jadual[n].baris.filter(b => b[0] !== 'Jumlah' && tapis(b[0])).reduce((a, b) => a + (parseFloat(b[l]) || 0), 0);
 assert.equal(jumlah('spi-1-2026', 0, 1), 1200); assert.equal(jumlah('spi-1-2026', 0, 2), 1200);

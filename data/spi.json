@@ -4740,57 +4740,138 @@
   "bil": 5,
   "tahun": 2017,
   "tajuk": "Dasar Pinjaman Buku Teks kepada Murid di bawah Skim Pinjaman Buku Teks KPM",
-  "tarikh": null,
+  "tarikh": "2017-06-23",
   "tarikhPortal": "2017-06-23",
-  "ruj": null,
-  "status": "belum",
-  "halaman": null,
+  "ruj": "KPM.100-1/7/2 Jld.3(89)",
+  "status": "penuh",
+  "halaman": 4,
   "topik": [
    "Bantuan & kewangan"
   ],
-  "ringkasan": "SPI ini belum dapat dibaca kerana PDF tidak dapat dimuat turun.",
-  "isi": [],
+  "ringkasan": "Semua murid warganegara Malaysia di sekolah yang disenaraikan layak meminjam buku teks SPBT tanpa mengira pendapatan isi rumah dan bilangan anak.",
+  "isi": [
+   {
+    "t": "Siapa layak",
+    "b": [
+     "Murid warganegara Malaysia di sekolah kerajaan dan sekolah bantuan kerajaan di bawah KPM.",
+     "Murid warganegara di Sekolah Menengah Agama Rakyat, serta SRAB dan SRAI di bawah kerajaan negeri.",
+     "Tidak bergantung pada pendapatan isi rumah atau bilangan anak."
+    ]
+   },
+   {
+    "t": "Program khas KPM",
+    "b": [
+     "Dasar ini juga meliputi Sekolah Integriti, Sekolah Henry Gurney, Sekolah Bimbingan Jalinan Kasih, Sekolah Dalam Hospital dan Kolej Vokasional."
+    ]
+   }
+  ],
   "jadual": [],
-  "guru": [],
-  "sekolah": [],
-  "kuatkuasa": null,
-  "batal": null,
-  "kaitan": [],
-  "nota": "Portal KPM menyekat muat turun automatik bagi SPI ini selepas dua cubaan, jadi isinya belum dibaca. Buka halaman KPM untuk membaca PDF asal.",
+  "guru": [
+   "Tiada tindakan khusus untuk guru dinyatakan."
+  ],
+  "sekolah": [
+   "Beri pinjaman buku teks kepada semua murid warganegara yang layak tanpa tapisan pendapatan.",
+   "Pegawai yang bertanggungjawab perlu dimaklumkan tentang dasar ini."
+  ],
+  "kuatkuasa": "Pada tarikh surat dikeluarkan (23 Jun 2017)",
+  "batal": "SPI Bil. 9/2007: Pindaan Syarat Kelayakan Minimum Buku Teks di Bawah SPBT dibatalkan. SPI Bil. 11/2007: Pindaan Syarat Kelayakan Minimum Buku Teks di Bawah SPBT (26 September 2007) dibatalkan.",
+  "kaitan": [
+   "spi-4-2017",
+   "spi-11-2007"
+  ],
+  "nota": "Ringkasan ini dibuat daripada salinan imbasan surat asal di portal SPBT Kuala Lumpur (Google Sites moe.gov.my).",
   "portal": "https://www.moe.gov.my/spi-kpm-bil5-tahun-2017-dasar-pinjaman-buku-teks-k",
-  "pdf": []
+  "pdf": [
+   {
+    "nama": "salinan di portal SPBT Kuala Lumpur",
+    "url": "https://drive.google.com/file/d/1KWGcMHyoxWc0ZqpshjB2jORnHLQXy3yN/view"
+   }
+  ]
  },
  {
   "id": "spi-4-2017",
   "bil": 4,
   "tahun": 2017,
   "tajuk": "Pembekalan Buku Teks kepada Guru Sekolah Rendah dan Sekolah Menengah di bawah Skim Pinjaman Buku Teks KPM",
-  "tarikh": null,
+  "tarikh": "2017-06-23",
   "tarikhPortal": "2017-06-23",
-  "ruj": null,
-  "status": "belum",
-  "halaman": null,
+  "ruj": "KPM.100-1/7/2 Jld.3(88)",
+  "status": "penuh",
+  "halaman": 4,
   "topik": [
    "Bantuan & kewangan"
   ],
-  "ringkasan": "SPI ini belum dapat dibaca kerana PDF tidak dapat dimuat turun.",
-  "isi": [],
-  "jadual": [],
-  "guru": [],
-  "sekolah": [],
-  "kuatkuasa": null,
+  "ringkasan": "Guru sekolah rendah dan menengah menerima buku teks secara percuma melalui SPBT. Bilangan naskhah bergantung pada bilangan kelas, dan pinjaman dibuat melalui panitia.",
+  "isi": [
+   {
+    "t": "Siapa layak",
+    "b": [
+     "Guru sekolah kerajaan, sekolah bantuan kerajaan di bawah KPM dan Jabatan Agama Islam Negeri (JAIN).",
+     "Termasuk Sekolah Integriti, Sekolah Henry Gurney, Sekolah Bimbingan Jalinan Kasih, Sekolah Dalam Hospital dan Kolej Vokasional."
+    ]
+   },
+   {
+    "t": "Pembekalan",
+    "b": [
+     "Buku Terbitan Baharu (BTB) dibekalkan mengikut judul yang dipesan sekolah untuk murid.",
+     "Buku Cetakan Semula (BCS) boleh diperoleh daripada BOSS atau BOSD mengikut kuantiti dalam Jadual 1.",
+     "Pembekalan untuk guru dibuat bersama pembekalan untuk murid."
+    ]
+   },
+   {
+    "t": "Pendidikan khas (SPK, PPKI dan Program Pendidikan Inklusif)",
+    "b": [
+     "Satu naskhah bagi buku teks braille mata pelajaran teras dan elektif.",
+     "Dua naskhah bagi buku teks masalah pembelajaran, ketidakupayaan penglihatan dan ketidakupayaan pendengaran."
+    ]
+   }
+  ],
+  "jadual": [
+   {
+    "tajuk": "Jadual 1: Nisbah kelas berbanding buku guru",
+    "lajur": [
+     "Bilangan kelas",
+     "Bilangan naskhah"
+    ],
+    "baris": [
+     [
+      "1 hingga 3",
+      "2"
+     ],
+     [
+      "4 hingga 6",
+      "3"
+     ],
+     [
+      "7 hingga 9",
+      "4"
+     ],
+     [
+      "10 ke atas",
+      "5"
+     ]
+    ]
+   }
+  ],
+  "guru": [
+   "Ketua Panitia: pinjam buku teks pada awal tahun dan pulangkan kepada sekolah pada akhir tahun.",
+   "Guru: dapatkan buku teks melalui panitia mata pelajaran."
+  ],
+  "sekolah": [
+   "Bekalkan buku teks guru mengikut Jadual 1, bersama pembekalan untuk murid.",
+   "Dapatkan Buku Cetakan Semula daripada BOSS atau BOSD."
+  ],
+  "kuatkuasa": "Pada tarikh surat dikeluarkan (23 Jun 2017)",
   "batal": null,
-  "kaitan": [],
-  "nota": "PDF pada portal KPM rosak atau dipautkan dengan salah, jadi isi SPI ini tidak dapat dibaca.",
+  "kaitan": [
+   "spi-5-2017"
+  ],
+  "nota": "Pautan PDF pada portal KPM membuka dokumen lain. Ringkasan ini dibuat daripada salinan imbasan surat asal di portal SPBT Kuala Lumpur (Google Sites moe.gov.my).",
   "portal": "https://www.moe.gov.my/spi-bil-4- tahun-2017",
   "pdf": [
    {
-    "nama": "Pautan PDF",
-    "url": "https://www.moe.gov.my/storage/files/shares/Bahagian%20dan%20Unit/Bahagian%20Kewangan/borang%20kebenaran%20sumbangan%20kwapm.pdf"
-   },
-   {
-    "nama": "Pautan PDF",
-    "url": "https://www.moe.gov.my/storage/files/shares/Banner/E-Katalog%20Buku%20Teks%20KPM.pdf"
+    "nama": "salinan di portal SPBT Kuala Lumpur",
+    "url": "https://drive.google.com/file/d/1wZaT4WJdkvaBpjl50QoAr5AHrSNzGgKk/view"
    }
   ]
  },
@@ -4875,28 +4956,51 @@
   "bil": 1,
   "tahun": 2017,
   "tajuk": "Pemansuhan Kad Rekod Persekolahan (Pupil's Cumulative Record Card)",
-  "tarikh": null,
+  "tarikh": "2017-02-21",
   "tarikhPortal": "2017-02-21",
-  "ruj": null,
-  "status": "belum",
-  "halaman": null,
+  "ruj": "KP/KPPM/6 Jld. 2(27)",
+  "status": "penuh",
+  "halaman": 3,
   "topik": [
    "Data & pentadbiran"
   ],
-  "ringkasan": "SPI ini belum dapat dibaca kerana PDF tidak dapat dimuat turun.",
-  "isi": [],
+  "ringkasan": "Kad Rekod Persekolahan 001R (sekolah rendah, kuning) dan 001M (sekolah menengah, biru) tidak lagi digunakan kerana maklumatnya sudah dikutip dalam talian.",
+  "isi": [
+   {
+    "t": "Pemansuhan",
+    "b": [
+     "Penggunaan Kad 001R dan Kad 001M dimansuhkan mulai 1 Januari 2017.",
+     "Keputusan dibuat dalam Mesyuarat Profesional KPM Bil. 05/2016 pada 4 Februari 2016.",
+     "Semua maklumat pada kad telah dikutip melalui pelbagai sistem dalam talian kementerian."
+    ]
+   },
+   {
+    "t": "Kad sedia ada",
+    "b": [
+     "Kad ditutup, diasingkan dan dianggap sebagai rekod tidak aktif.",
+     "Kad disimpan sementara menunggu permohonan pelupusan, atau mengikut tempoh pengekalan dalam Jadual Pelupusan Rekod.",
+     "Pelupusan mengikut Panduan Pelupusan Rekod Awam terbitan Arkib Negara Malaysia."
+    ]
+   }
+  ],
   "jadual": [],
-  "guru": [],
-  "sekolah": [],
-  "kuatkuasa": null,
-  "batal": null,
+  "guru": [
+   "Jangan guna lagi Kad 001R dan Kad 001M.",
+   "Jangan buang kad lama tanpa mengikut tatacara pelupusan rekod."
+  ],
+  "sekolah": [
+   "Tutup dan asingkan kad sedia ada sebagai rekod tidak aktif.",
+   "Simpan kad sehingga boleh dilupuskan mengikut Jadual Pelupusan Rekod dan panduan Arkib Negara Malaysia."
+  ],
+  "kuatkuasa": "Pada tarikh surat dikeluarkan (21 Februari 2017). Penggunaan kad dimansuhkan mulai 1 Januari 2017.",
+  "batal": "SPI Bil. 9/1978: Kad Rekod Persekolahan (Pupil's Cumulative Record Card) (7 Julai 1978) dimansuhkan.",
   "kaitan": [],
-  "nota": "PDF pada portal KPM rosak atau dipautkan dengan salah, jadi isi SPI ini tidak dapat dibaca.",
+  "nota": "PDF pada portal KPM rosak. Ringkasan ini dibuat daripada gambar penuh surat asal (3 halaman) yang disiarkan di laman Cikgu Share, bukan laman rasmi KPM.",
   "portal": "https://www.moe.gov.my/spi-kpm-bil1-tahun-2017-pemansuhan-kad-rekod-perse",
   "pdf": [
    {
-    "nama": "Pautan PDF",
-    "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/ikhtisas/2017/SPI%20BIL.%201.2017.pdf"
+    "nama": "salinan surat di Cikgu Share",
+    "url": "https://www.cikgushare.my/2017/02/kad-rekod-persekolahan-001r-kad-001m.html"
    }
   ]
  },
@@ -5701,7 +5805,8 @@
   "kuatkuasa": "1 Januari 2008",
   "batal": "SPI Bil. 7/2005 bertarikh 30 November 2005 dimansuhkan (dibatalkan).",
   "kaitan": [
-   "spi-2-2003"
+   "spi-2-2003",
+   "spi-5-2017"
   ],
   "nota": null,
   "portal": "https://www.moe.gov.my/surat-pekeliling-ikhtisas-bilangan-11-tahun-2007-p",
@@ -5710,6 +5815,9 @@
     "nama": "PDF asal KPM",
     "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/Surat%20Pekeliling%20Ikhtisas%20Bilangan%2011%20Tahun%202007%20-%20Pindaan%20Syarat%20Kelayakan%20Meminjam%20Buku%20Teks%20Di%20Bawah%20Skim%20Pinjaman%20Buku%20Teks%20Kementerian%20Pelajaran%20Malaysia.pdf"
    }
+  ],
+  "dibatalkan": [
+   "spi-5-2017"
   ]
  },
  {
