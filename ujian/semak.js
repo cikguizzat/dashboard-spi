@@ -35,30 +35,47 @@ assert.equal(jumlah('spi-7-2026', 1, 1, m => !/Moral|Arab|tambahan/.test(m)), 48
     await p.route(/fonts\.g/, r => r.abort());
     p.on('pageerror', e => ralat.push(e.message));
     await p.goto(url); await p.waitForSelector('#senarai-spi li a');
-    assert.equal(await p.evaluate(() => { document.documentElement.dataset.theme = matchMedia('(prefers-color-scheme:dark)').matches ? 'dark' : 'light'; return getComputedStyle(document.body).backgroundColor; }), 'rgb(253, 252, 255)', 'tema mesti kekal cerah');
-    const n = () => p.locator('#senarai-spi li a').count();
+    assert.equal(await p.evaluate(() => { document.documentElement.dataset.theme = matchMedia('(prefers-color-scheme:dark)').matches ? 'dark' : 'light'; return getComputedStyle(document.body).backgroundColor; }), 'rgb(250, 248, 253)', 'tema mesti kekal cerah');
+    const n = () => p.locator('#senarai-spi li a').count(), had = x => Math.min(10, x), jumpa = async () => +(await p.textContent('#bilangan')).match(/daripada (\d+)/)[1];
     const muat = async m => assert(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `${nama} ${m}: terlebih lebar`);
-    assert.equal(await n(), data.length); await muat('senarai');
+    assert.equal(await n(), 10); assert.equal(await jumpa(), data.length); await muat('senarai');
+    assert.equal(await p.textContent('header h1'), 'Dashboard Surat Pekeliling Ikhtisas (SPI)'); assert(/bukan laman rasmi/.test(await p.textContent('.penafian')));
+    // Dua kotak sebaris pada skrin lebar, satu pada telefon
+    assert.equal(await p.evaluate(() => { const y = [...document.querySelectorAll('#senarai-spi li')].map(e => e.offsetTop); return y.filter(x => x === y[0]).length; }), w > 640 ? 2 : 1);
+    // Setiap SPI muncul tepat sekali apabila semua halaman dibuka, dalam kedua-dua susunan
+    for (const susun of ['lama', 'baharu']) {
+      await p.selectOption('#susun', susun); const lihat = [];
+      for (;;) { assert(await n() <= 10); lihat.push(...await p.$$eval('#senarai-spi a', a => a.map(x => x.hash.slice(1)))); if (await p.isDisabled('#seterus')) break; await p.click('#seterus'); }
+      const urut = [...data].sort((a, b) => b.tahun - a.tahun || b.bil - a.bil).map(s => s.id); assert.deepEqual(lihat, susun === 'lama' ? urut.reverse() : urut);
+      await p.click('#sebelum'); assert.equal(await n(), 10);
+    }
+    await p.selectOption('#susun', 'lama'); await p.selectOption('#susun', 'baharu'); assert(await p.isDisabled('#sebelum'), 'susunan baharu kembali ke halaman 1');
+    // Sejarah carian
+    await p.fill('#cari', 'rotan'); await p.press('#cari', 'Enter'); await p.fill('#cari', '<img src=x>'); await p.press('#cari', 'Enter'); await p.fill('#cari', '');
+    assert.deepEqual(await p.$$eval('#sejarah [data-q]', b => b.map(x => x.textContent)), ['<img src=x>', 'rotan']);
+    await p.click('#sejarah [data-q=rotan]'); assert.equal(await p.inputValue('#cari'), 'rotan'); assert(await p.isHidden('#sejarah'));
+    await p.click('#kosong'); assert(await p.isDisabled('#kosong')); await p.click('#cari'); await p.click('.padam'); await p.click('#cari'); assert(await p.isHidden('#sejarah'));
+    await p.evaluate(() => scrollTo(0, 0));
     if (gambar) await p.screenshot({path:`${gambar}/${nama}-senarai.png`});
     await p.fill('#cari', '7/2026'); assert.equal(await n(), 1);
     await p.fill('#cari', 'kalkulator'); assert(await n() > 0); assert(await p.locator('mark').count() > 0);
     await p.fill('#cari', '<b>x'); assert.equal(await n(), 0);
-    await p.click('#kosong'); assert.equal(await n(), data.length);
-    await p.selectOption('#tahun', '2025'); assert.equal(await n(), data.filter(s => s.tahun === 2025).length);
-    await p.click('#kosong'); await p.click('#topik button[data-t="Kurikulum"]'); assert.equal(await n(), data.filter(s => s.topik.includes('Kurikulum')).length);
+    await p.click('#kosong'); assert.equal(await jumpa(), data.length);
+    await p.selectOption('#tahun', '2025'); assert.equal(await jumpa(), data.filter(s => s.tahun === 2025).length); assert.equal(await n(), had(await jumpa()));
+    await p.click('#kosong'); await p.click('#topik button[data-t="Kurikulum"]'); assert.equal(await jumpa(), data.filter(s => s.topik.includes('Kurikulum')).length); assert.equal(await n(), had(await jumpa()));
     await p.click('#kosong');
-    await p.check('#sorok'); assert.equal(await n(), data.filter(s => !(s.dibatalkan || []).length).length); await p.click('#kosong');
+    await p.check('#sorok'); assert.equal(await jumpa(), data.filter(s => !(s.dibatalkan || []).length).length); assert.equal(await n(), had(await jumpa())); await p.click('#kosong');
     // Buka setiap SPI melalui alamat; klik sebenar untuk lima yang pertama
     for (const [i, s] of data.entries()) {
       if (i < 5) await p.click(`#senarai-spi a[href="#${s.id}"]`); else await p.evaluate(h => { location.hash = h; }, s.id);
       await p.waitForFunction(b => document.title.startsWith(`SPI ${b} `), `${s.bil}/${s.tahun}`); await p.waitForSelector('#paparan-butiran:not([hidden])');
-      assert.equal(await p.textContent('#paparan-butiran h1'), s.tajuk); await muat(s.id);
+      assert.equal(await p.textContent('#paparan-butiran h2 >> nth=0'), s.tajuk); await muat(s.id);
       assert.equal(await p.locator('.pdf a').count(), s.pdf.length + 1);
       if (gambar && ['spi-7-2026','spi-2-2026'].includes(s.id)) await p.screenshot({path:`${gambar}/${nama}-${s.id}.png`, fullPage:s.id === 'spi-7-2026'});
       if (i < 5) { await p.click('.balik'); await p.waitForSelector('#paparan-senarai:not([hidden])'); }
     }
     await p.evaluate(() => { location.hash = 'senarai'; }); await p.waitForSelector('#paparan-senarai:not([hidden])');
-    assert(await p.evaluate(() => [...document.querySelectorAll('button:not([hidden]),input:not([type=checkbox]),.kotak,select')].every(e => e.offsetHeight >= 44)), 'sasaran sentuh kecil');
+    assert(await p.evaluate(() => [...document.querySelectorAll('button:not([hidden]),input:not([type=checkbox]),.kotak,select')].every(e => !e.offsetParent || e.offsetHeight >= 44)), 'sasaran sentuh kecil');
     assert.deepEqual(ralat, []); await p.close(); console.log('LULUS', nama);
   }
   await br.close(); pel.close();

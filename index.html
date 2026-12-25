@@ -3,38 +3,49 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Rujukan SPI guru</title>
-<meta name="claude:search" content="Dashboard rujukan Surat Pekeliling Ikhtisas (SPI) untuk guru. Cari dan tapis pekeliling mengikut tahun dan topik, kemudian buka ringkasan, isi penting, tindakan guru dan sekolah, tarikh kuat kuasa dan pautan ke PDF asal. Senarai dengan nombor pekeliling besar, warna pastel ungu dan hijau. Bukan laman rasmi.">
+<title>Dashboard Surat Pekeliling Ikhtisas (SPI)</title>
+<meta name="claude:search" content="Dashboard rujukan Surat Pekeliling Ikhtisas (SPI) untuk guru. Cari dan tapis pekeliling mengikut tahun dan topik, kemudian buka ringkasan, isi penting, tindakan guru dan sekolah, tarikh kuat kuasa dan pautan ke PDF asal. Kotak berwarna pastel mengikut topik, 10 SPI setiap halaman. Bukan laman rasmi.">
 <meta name="robots" content="noindex">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap">
 <meta name="color-scheme" content="only light">
-<meta name="theme-color" content="#eee8fa">
+<meta name="theme-color" content="#e4dcf5">
 <link rel="stylesheet" href="css/gaya.css">
 </head>
 <body>
 <header>
   <div class="in">
-    <a class="jenama" href="#senarai">Rujukan SPI guru</a>
-    <p id="liputan">Rujukan tidak rasmi</p>
+    <h1><a href="#senarai">Dashboard Surat Pekeliling Ikhtisas (SPI)</a></h1>
+    <p class="penafian">Penafian: Ini bukan laman rasmi Kementerian Pendidikan Malaysia (KPM).</p>
+    <p id="liputan"></p>
   </div>
 </header>
 
 <main>
   <section id="paparan-senarai">
     <div class="cari-jalur"><div class="in">
-      <h1>Cari pekeliling, terus nampak apa yang perlu dibuat</h1>
       <label for="cari">Kata kunci atau nombor SPI</label>
-      <input id="cari" type="search" placeholder="Contoh: kalkulator, 7/2026, rotan" autocomplete="off">
+      <div class="kotak-cari">
+        <div class="medan-cari">
+          <input id="cari" type="search" placeholder="Contoh: kalkulator" autocomplete="off" enterkeyhint="search">
+          <div id="sejarah" class="sejarah" role="group" aria-label="Sejarah carian" hidden></div>
+        </div>
+        <button id="kosong" type="button" disabled>Kosongkan tapisan</button>
+      </div>
       <div class="tapis">
-        <label for="tahun">Tahun</label>
-        <select id="tahun"><option value="">Semua tahun</option></select>
-        <label class="kotak"><input id="sorok" type="checkbox"> Sorok SPI dibatalkan</label>
+        <div><label for="susun">Susun</label><select id="susun"><option value="baharu">Terbaharu dahulu</option><option value="lama">Terlama dahulu</option></select></div>
+        <div><label for="tahun">Tahun</label><select id="tahun"><option value="">Semua tahun</option></select></div>
+        <label class="kotak"><input id="sorok" type="checkbox"> Sorok SPI yang dibatalkan</label>
       </div>
       <div id="topik" class="cip" role="group" aria-label="Topik"></div>
     </div></div>
     <div class="in">
-      <div class="kira"><p id="bilangan" aria-live="polite">Memuatkan senarai…</p><button id="kosong" type="button" hidden>Kosongkan tapisan</button></div>
+      <p id="bilangan" role="status" tabindex="-1">Memuatkan senarai…</p>
       <ol id="senarai-spi"></ol>
+      <nav id="halaman" class="halaman" aria-label="Halaman senarai" hidden>
+        <button id="sebelum" type="button">Sebelumnya</button>
+        <span id="no-halaman"></span>
+        <button id="seterus" type="button">Seterusnya</button>
+      </nav>
     </div>
   </section>
   <article id="paparan-butiran" class="in" hidden></article>
@@ -43,7 +54,10 @@
 <footer><div class="in">
   <p><strong>Ringkasan di sini ialah rujukan sahaja. PDF asal Kementerian Pendidikan kekal muktamad.</strong></p>
   <p>Laman ini bukan laman rasmi Kementerian Pendidikan dan tidak mewakili kementerian. Sumber: <a href="https://www.moe.gov.my/pekeliling" target="_blank" rel="noopener">senarai pekeliling KPM</a>.</p>
+  <p id="nota-rekod" hidden>Bilangan pelawat dan perkataan carian direkod tanpa nama. Jangan taip maklumat peribadi dalam ruang carian.</p>
+  <p id="pelawat" hidden></p>
 </div></footer>
 <script src="js/app.js"></script>
+<script src="js/pelawat.js"></script>
 </body>
 </html>
