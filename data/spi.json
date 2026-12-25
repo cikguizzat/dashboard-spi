@@ -310,7 +310,7 @@
    "Tetapkan guru opsyen atau guru terlatih bagi mata pelajaran baharu.",
    "Tetapkan bengkel, makmal dan ruang PJ yang selamat.",
    "Pastikan setiap murid Tingkatan 1 mempunyai kalkulator saintifik.",
-   "Tawarkan sekurang-kurangnya satu mata pelajaran tambahan."
+   "Tawarkan sekurang-kurangnya satu mata pelajaran tambahan mengikut kesediaan sekolah. Jika tidak dapat, guna waktu itu untuk mata pelajaran lain."
   ],
   "kuatkuasa": "Hari pertama sesi persekolahan Kalendar Akademik 2027",
   "batal": null,
@@ -1411,7 +1411,7 @@
   ],
   "jadual": [],
   "guru": [
-   "Kenal pasti murid yang memerlukan khidmat 3PK dan maklumkan kepada pentadbir."
+   "Tiada tindakan khusus untuk guru dinyatakan. Permohonan khidmat 3PK dibuat oleh sekolah melalui surat."
   ],
   "sekolah": [
    "Hantar surat permohonan kepada Ketua Jabatan 3PK.",
@@ -5668,7 +5668,8 @@
    "Pantau kesihatan diri dan murid selepas aktiviti."
   ],
   "sekolah": [
-   "Dapatkan nasihat PKD, nilai risiko lokasi dan pastikan pengendali makanan mematuhi peraturan."
+   "Dapatkan nasihat PKD dan pastikan pengendali makanan mematuhi peraturan.",
+   "Digalakkan membuat lawatan awal untuk menilai risiko lokasi."
   ],
   "kuatkuasa": "Tarikh SPI dikeluarkan",
   "batal": null,
@@ -5952,7 +5953,7 @@
    "Kokurikulum & sukan",
    "Kurikulum"
   ],
-  "ringkasan": "Sekolah digalakkan menjalankan aktiviti pertanian melalui PdP dan kokurikulum untuk memupuk minat murid dalam pertanian dan keusahawanan.",
+  "ringkasan": "Panduan aktiviti pertanian di sekolah melalui PdP dan persatuan sedia ada untuk memupuk minat murid dalam pertanian dan keusahawanan.",
   "isi": [
    {
     "t": "Pelaksanaan",
@@ -5976,7 +5977,8 @@
    "Kaitkan aktiviti pertanian dengan PdP dan bimbing persatuan yang berkaitan."
   ],
   "sekolah": [
-   "Tubuhkan jawatankuasa dan jalin kerjasama dengan agensi pertanian."
+   "Anjurkan aktiviti pertanian dalam persatuan sedia ada dan jalin kerjasama dengan agensi pertanian.",
+   "Dicadangkan menubuhkan jawatankuasa khusus."
   ],
   "kuatkuasa": "Tidak dinyatakan",
   "batal": null,
@@ -6430,7 +6432,7 @@
    "Jangan paksa murid membuat bayaran."
   ],
   "sekolah": [
-   "Rujuk SPI Bil. 7/2008 yang menggantikan pekeliling ini."
+   "Rujuk SPI Bil. 7/2008 yang membatalkan pekeliling ini."
   ],
   "kuatkuasa": "1 Januari 2008",
   "batal": "Semua SPI dan surat siaran terdahulu berkaitan yuran, sebelum tarikh pekeliling ini, dibatalkan.",
@@ -6722,7 +6724,7 @@
   ],
   "sekolah": [
    "Rujuk ibu bapa yang ingin memohon kepada JPN (Unit Sekolah Rendah).",
-   "Pastikan murid terus bersekolah sementara menunggu keputusan."
+   "Pastikan murid terus bersekolah sementara menunggu keputusan, kecuali atas sebab munasabah."
   ],
   "kuatkuasa": "1 Julai 2005",
   "batal": null,
@@ -6764,7 +6766,7 @@
   "jadual": [],
   "guru": [
    "Guru kelas dan guru mata pelajaran: sediakan laporan bagi setiap murid.",
-   "Catat adab belajar dalam Buku Rekod Mengajar sebagai rujukan."
+   "Guru mata pelajaran boleh mencatat adab belajar murid dalam Buku Rekod Mengajar sebagai rujukan."
   ],
   "sekolah": [
    "Pastikan ibu bapa menerima laporan sekurang-kurangnya dua kali setahun."
@@ -8035,7 +8037,7 @@
   "topik": [
    "Disiplin"
   ],
-  "ringkasan": "Sekolah diminta memantapkan disiplin melalui rekod murid, kaunseling, sekolah penyayang, pendidikan keselamatan dan kerjasama ibu bapa.",
+  "ringkasan": "Sekolah diingatkan supaya memantapkan pengurusan disiplin melalui rekod murid, kaunseling, sekolah penyayang, pendidikan keselamatan dan kerjasama ibu bapa.",
   "isi": [
    {
     "t": "Rekod murid",
@@ -9668,7 +9670,7 @@
   ],
   "jadual": [],
   "guru": [
-   "Gunakan RM dalam pengajaran dan minta murid menukar simbol $ dalam buku."
+   "Gunakan RM dalam pengajaran. Guru Matematik boleh meminta murid menukar simbol $ dalam buku sementara buku teks baharu dicetak."
   ],
   "sekolah": [
    "Maklumkan kepada semua guru."
@@ -10323,7 +10325,7 @@
   "topik": [
    "Pengurusan guru"
   ],
-  "ringkasan": "Pengarah Pendidikan Negeri hendaklah berjumpa kesatuan guru sekurang-kurangnya dua kali setahun.",
+  "ringkasan": "Pengarah Pendidikan Negeri diminta berjumpa kesatuan guru sekurang-kurangnya dua kali setahun.",
   "isi": [
    {
     "t": "Perjumpaan",
