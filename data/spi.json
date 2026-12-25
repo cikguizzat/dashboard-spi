@@ -997,6 +997,141 @@
   "pdf": []
  },
  {
+  "id": "spi-3-2025",
+  "bil": 3,
+  "tahun": 2025,
+  "tajuk": "Garis Panduan Pemakaian Lencana Jalur Gemilang pada Pakaian Seragam Murid di Institusi Pendidikan di Bawah Kementerian Pendidikan Malaysia",
+  "tarikh": "2025-03-24",
+  "tarikhPortal": "2025-03-26",
+  "ruj": "KPM.100-1/3/1 Jld.10(38)",
+  "status": "penuh",
+  "halaman": 18,
+  "topik": [
+   "Disiplin",
+   "Pengurusan sekolah"
+  ],
+  "ringkasan": "Murid memakai lencana Jalur Gemilang di sebelah kanan dada pada pakaian seragam mulai 21 April 2025.",
+  "isi": [
+   {
+    "t": "Skop",
+    "b": [
+     "Sekolah kerajaan, sekolah bantuan kerajaan, Kolej Matrikulasi dan IPGM. Institusi lain disarankan mengikutinya."
+    ]
+   },
+   {
+    "t": "Cara pemakaian",
+    "b": [
+     "Di kanan dada, selari dengan tanda nama.",
+     "Meliputi baju prasekolah, kemeja, baju kurung, pinafore, tudung, baju Melayu, pakaian sukan, batik, unit beruniform, seragam khas dan pakaian korporat Kolej Vokasional."
+    ]
+   },
+   {
+    "t": "Spesifikasi",
+    "b": [
+     "Saiz 5 cm × 2.5 cm.",
+     "Plastik ABS dan plat keluli, dengan salutan epoksi timbul."
+    ]
+   },
+   {
+    "t": "Penjagaan",
+    "b": [
+     "Mesti kemas dan bersih. Ganti jika pudar, rosak atau hilang.",
+     "Kedudukan, saiz, bentuk dan warna tidak boleh diubah, dan tidak boleh digabungkan dengan aksesori."
+    ]
+   }
+  ],
+  "jadual": [],
+  "guru": [
+   "Pantau murid memakai lencana dengan betul dan kemas."
+  ],
+  "sekolah": [
+   "Pastikan semua murid memakai lencana mengikut garis panduan."
+  ],
+  "kuatkuasa": "21 April 2025",
+  "batal": null,
+  "kaitan": [],
+  "nota": "Dibaca bersama SPI Bil. 3/1983, 2/1985, 6/1993 dan 8/2007. Jika bercanggah, garis panduan ini mengatasi garis panduan terdahulu.",
+  "portal": "https://www.moe.gov.my/spi-kpm-bil-3-tahun-2025-garis-panduan-pemakaian-l",
+  "pdf": [
+   {
+    "nama": "PDF asal KPM",
+    "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/ikhtisas/2025/SPI%20KPM%20Bil.%203%20Tahun%202025%20Garis%20Panduan%20Pemakaian%20Lencana%20Jalur%20Gemilang%20Pada%20Pakaian%20Seragam%20Murid%20Di%20Institusi%20Pendidikan%20Bawah%20KPM.pdf"
+   }
+  ]
+ },
+ {
+  "id": "spi-2-2025",
+  "bil": 2,
+  "tahun": 2025,
+  "tajuk": "Garis Panduan Pengoperasian Pusat Perkhidmatan Pendidikan Khas",
+  "tarikh": "2025-03-05",
+  "tarikhPortal": "2025-03-13",
+  "ruj": "KPM.100-1/3/1 Jld.10(35)",
+  "status": "penuh",
+  "halaman": 84,
+  "topik": [
+   "Pendidikan khas",
+   "Kesihatan & kaunseling"
+  ],
+  "ringkasan": "Pusat Perkhidmatan Pendidikan Khas (3PK) memberi saringan, penilaian, intervensi dan konsultasi kepada murid berkeperluan khas, guru, ibu bapa dan komuniti.",
+  "isi": [
+   {
+    "t": "Perkhidmatan",
+    "b": [
+     "Audiologi, terapi pertuturan-bahasa, terapi cara kerja, fisioterapi dan psikologi klinikal atau pendidikan.",
+     "Sasaran: kanak-kanak seawal 4 tahun dan murid berkeperluan khas berumur 4 hingga 19 tahun."
+    ]
+   },
+   {
+    "t": "Permohonan sekolah",
+    "b": [
+     "Hantar surat kepada Ketua Jabatan 3PK. Permohonan diteliti dan disahkan sebelum khidmat diberi di sekolah, diikuti tindak susul dan laporan."
+    ]
+   },
+   {
+    "t": "Permohonan ibu bapa",
+    "b": [
+     "Melalui telefon, surat rujukan atau hadir sendiri, kemudian senarai menunggu dan janji temu."
+    ]
+   },
+   {
+    "t": "Intervensi",
+    "b": [
+     "Sekurang-kurangnya 6 sesi.",
+     "Boleh ditamatkan apabila selesai, tiada komitmen ibu bapa, tidak hadir 3 kali tanpa makluman atau prognosis lemah."
+    ]
+   },
+   {
+    "t": "Waktu operasi",
+    "b": [
+     "Isnin hingga Jumaat. Di Kedah, Kelantan dan Terengganu: Ahad hingga Khamis."
+    ]
+   }
+  ],
+  "jadual": [],
+  "guru": [
+   "Kenal pasti murid yang memerlukan khidmat 3PK dan maklumkan kepada pentadbir."
+  ],
+  "sekolah": [
+   "Hantar surat permohonan kepada Ketua Jabatan 3PK.",
+   "Maklumkan saluran permohonan kepada ibu bapa."
+  ],
+  "kuatkuasa": "Serta-merta (5 Mac 2025)",
+  "batal": null,
+  "kaitan": [
+   "spi-6-2023",
+   "spi-7-2023"
+  ],
+  "nota": "Dibaca bersama SPI Bil. 6/2023 dan 7/2023.",
+  "portal": "https://www.moe.gov.my/spi-kpm-bil-2-tahun-2025-garis-panduan-pengoperasian-pusat-perkhidmatan-pendidikan-khas",
+  "pdf": [
+   {
+    "nama": "PDF asal KPM",
+    "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/SPI%20KPM%20Bil.%202%20Tahun%202025%20Garis%20Panduan%20Pengoperasian%20Pusat%20Perkhidmatan%20Pendidikan%20Khas.pdf"
+   }
+  ]
+ },
+ {
   "id": "spi-1-2025",
   "bil": 1,
   "tahun": 2025,
@@ -1647,6 +1782,100 @@
   ]
  },
  {
+  "id": "spi-13-2023",
+  "bil": 13,
+  "tahun": 2023,
+  "tajuk": "Pelaksanaan Garis Panduan Pengurusan Salah Laku Seksual di Institusi Pendidikan Bawah Kementerian Pendidikan Malaysia",
+  "tarikh": "2023-11-03",
+  "tarikhPortal": "2023-11-03",
+  "ruj": "KPM.100-1/3/1 Jld. (19)",
+  "status": "penuh",
+  "halaman": 52,
+  "topik": [
+   "Keselamatan & perlindungan murid",
+   "Disiplin",
+   "Kesihatan & kaunseling"
+  ],
+  "ringkasan": "Menetapkan cara sekolah mengendalikan aduan dan kes salah laku seksual yang melibatkan murid. Tindakan awal mesti dibuat dalam 24 jam.",
+  "isi": [
+   {
+    "t": "Skop",
+    "b": [
+     "Sekolah kerajaan, sekolah bantuan kerajaan dan kolej vokasional.",
+     "Meliputi kejadian di dalam atau di luar kawasan sekolah, sama ada murid sebagai mangsa atau pelaku.",
+     "Jika pelaku ialah guru, anggota kumpulan pelaksana atau orang awam, PGB melapor terus kepada polis. Kes guru atau AKP juga dirujuk kepada JPN."
+    ]
+   },
+   {
+    "t": "Definisi",
+    "b": [
+     "Apa-apa kelakuan bersifat seksual secara lisan, bukan lisan, visual, isyarat atau fizikal yang menyinggung, menghina atau mengancam kesejahteraan seseorang."
+    ]
+   },
+   {
+    "t": "Dalam 24 jam (PGB)",
+    "b": [
+     "Hubungi ibu bapa atau penjaga pelaku dan mangsa.",
+     "Buat laporan polis dengan segera jika ibu bapa atau penjaga mangsa enggan berbuat demikian.",
+     "Rekod aduan dalam SSDM dan lengkapkan laporan awal SOP 1:3:7 kepada PPD.",
+     "Boleh memaklumkan pegawai kebajikan masyarakat jika penjaga tidak mempedulikan keadaan mangsa."
+    ]
+   },
+   {
+    "t": "Jika kesalahan jenayah",
+    "b": [
+     "Beri dokumen dan kerjasama kepada PDRM dan JKM.",
+     "Ketidakhadiran murid kerana tahanan polis bukan kesalahan disiplin.",
+     "Tiada tindakan disiplin atas pertuduhan yang sama semasa siasatan dan perbicaraan, kecuali untuk menjaga disiplin dan ketenteraman sekolah."
+    ]
+   },
+   {
+    "t": "Jika bukan kesalahan jenayah",
+    "b": [
+     "PGB melantik guru penyiasat yang bukan ahli Jawatankuasa Disiplin dan tiada kepentingan peribadi.",
+     "Jawatankuasa Disiplin memberi syor bagi hukuman rotan, gantung atau buang sekolah.",
+     "Murid dan ibu bapa diberi peluang memberi penjelasan sebelum tindakan dikenakan.",
+     "Tiada tindakan disiplin semasa murid menduduki peperiksaan.",
+     "Rayuan gantung atau buang sekolah: secara bertulis kepada Pendaftar dalam 3 hari."
+    ]
+   },
+   {
+    "t": "Intervensi",
+    "b": [
+     "Empat jenis: pencegahan, perkembangan, pemulihan dan krisis.",
+     "Intervensi pemulihan oleh GBK untuk mangsa, pelaku dan saksi."
+    ]
+   }
+  ],
+  "jadual": [],
+  "guru": [
+   "Terima aduan dengan serius, jaga kerahsiaan dan rujuk segera kepada PGB.",
+   "Peka terhadap perubahan emosi dan tingkah laku murid.",
+   "Terangkan kepada murid cara membuat aduan.",
+   "Guru penyiasat: siasat dengan adil, rekod keterangan dan serahkan laporan kepada PGB.",
+   "GBK: jalankan sesi pemulihan."
+  ],
+  "sekolah": [
+   "Ambil semua tindakan awal dalam 24 jam.",
+   "Sediakan peti aduan dan tubuhkan Jawatankuasa Disiplin serta jawatankuasa intervensi.",
+   "Sediakan latihan pengendalian siasatan.",
+   "Kemas kini SSDM dan laporan kepada PPD, JPN dan KPM sehingga kes selesai."
+  ],
+  "kuatkuasa": "Serta-merta (3 November 2023)",
+  "batal": null,
+  "kaitan": [
+   "spi-7-2003"
+  ],
+  "nota": "Nombor jilid pada no. rujukan surat asal dibiarkan kosong. Jika bercanggah, garis panduan ini mengatasi SPI atau surat siaran terdahulu. Senarai peruntukan undang-undang ada dalam Lampiran A PDF.",
+  "portal": "https://www.moe.gov.my/spi-kpm-bilangan-13-tahun-2023-pelaksanaan-garis-p",
+  "pdf": [
+   {
+    "nama": "PDF asal KPM",
+    "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/ikhtisas/2023/SPI%20KPM%20Bilangan%2013%20Tahun%202023%20Pelaksanaan%20Garis%20Panduan%20Pengurusan%20Salah%20Laku%20Seksual%20di%20Institusi%20Pendidikan%20bawah%20Kementerian%20Pendidikan%20Malaysia%201.1.pdf"
+   }
+  ]
+ },
+ {
   "id": "spi-12-2023",
   "bil": 12,
   "tahun": 2023,
@@ -2007,7 +2236,9 @@
   ],
   "kuatkuasa": "Serta-merta mulai tarikh SPI dikeluarkan",
   "batal": null,
-  "kaitan": [],
+  "kaitan": [
+   "spi-2-2025"
+  ],
   "nota": "Contoh borang RPI yang telah diisi dalam lampiran tidak dipindahkan.",
   "portal": "https://www.moe.gov.my/spi-kpm-bil-7-tahun-2023-buku-panduan-rancangan-pe",
   "pdf": [
@@ -2061,7 +2292,9 @@
   ],
   "kuatkuasa": "Serta-merta mulai tarikh SPI dikeluarkan",
   "batal": null,
-  "kaitan": [],
+  "kaitan": [
+   "spi-2-2025"
+  ],
   "nota": "Senarai terperinci peralatan dan spesifikasi (kira-kira 45 halaman jadual) tidak dipindahkan; rujuk PDF asal.",
   "portal": "https://www.moe.gov.my/spi-kpm-bil-6-tahun-2023-garis-panduan-peralatan-d",
   "pdf": [
@@ -2177,7 +2410,9 @@
   ],
   "kuatkuasa": "Serta-merta mulai tarikh SPI dikeluarkan",
   "batal": "SPI Bil. 3/2008 (31 Mac 2008), SPI Bil. 9/1991 (12 September 1991), SPI Bil. 3/1991 (16 Mei 1991) dan SPI Bil. 14/1988 (18 Julai 1988) dibatalkan.",
-  "kaitan": [],
+  "kaitan": [
+   "spi-9-1991"
+  ],
   "nota": null,
   "portal": "https://www.moe.gov.my/spi-bilangan-4-tahun-2023-garis-panduan-undangan-atau-lawatan-orang-kenamaan-dan-ahli-politik-ke-institusi-pendidikan",
   "pdf": [
@@ -2423,6 +2658,58 @@
   ]
  },
  {
+  "id": "spi-3-2022",
+  "bil": 3,
+  "tahun": 2022,
+  "tajuk": "Penggunaan Buku Aktiviti, Buku Kerja dan Buku Latihan di Sekolah Rendah Selaras dengan Pelaksanaan Kurikulum Standard Sekolah Rendah (Semakan 2017)",
+  "tarikh": "2022-03-24",
+  "tarikhPortal": "2022-03-25",
+  "ruj": "KPM.100-1/3/1 Jld.7(58)",
+  "status": "penuh",
+  "halaman": 4,
+  "topik": [
+   "Kurikulum"
+  ],
+  "ringkasan": "Buku kerja di sekolah rendah hanya untuk rujukan atau ulang kaji di luar waktu PdP, dan buku latihan dihadkan kepada dua buah bagi setiap mata pelajaran.",
+  "isi": [
+   {
+    "t": "Takrif",
+    "b": [
+     "Buku aktiviti: disediakan KPM bersama buku teks untuk murid Tahap 1, serta murid Pendidikan Khas Tahap 1 dan 2.",
+     "Buku kerja: bahan sokongan keluaran penerbit swasta.",
+     "Buku latihan: buku tulis dan buku nota murid."
+    ]
+   },
+   {
+    "t": "Ketetapan",
+    "b": [
+     "Guna buku aktiviti KPM bagi mata pelajaran yang mempunyainya.",
+     "Buku kerja hanya bahan rujukan atau ulang kaji di luar waktu PdP.",
+     "Buku latihan tidak melebihi 2 buah bagi setiap mata pelajaran pada satu-satu masa."
+    ]
+   }
+  ],
+  "jadual": [],
+  "guru": [
+   "Jangan guna buku kerja semasa PdP.",
+   "Hadkan buku latihan kepada dua buah bagi setiap mata pelajaran."
+  ],
+  "sekolah": [
+   "Pastikan ketetapan ini dipatuhi oleh semua guru."
+  ],
+  "kuatkuasa": "Serta-merta (24 Mac 2022)",
+  "batal": "SPI Bil. 1/2000: Penggunaan Buku Kerja di Sekolah Rendah (3 Februari 2000) dibatalkan.",
+  "kaitan": [],
+  "nota": "Digit terakhir no. rujukan ditulis tangan dan kurang jelas.",
+  "portal": "https://www.moe.gov.my/spi-bil-3-tahun-2022-berkaitan-penggunaan-buku-aktiviti-buku-kerja-dan-buku-latihan-di-sekolah-rendah-selaras-dengan-pelaksanaan-kssr-semakan-2017",
+  "pdf": [
+   {
+    "nama": "PDF asal KPM",
+    "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/ikhtisas/2022/SPI%20Bil.%203%20Tahun%202022%20Berkaitan%20Penggunaan%20Buku%20Aktiviti%2C%20Buku%20Kerja%20dan%20buku%20Latihan%20di%20Sekolah%20Rendah%20Selaras%20Dengan%20Pelaksanaan%20KSSR%20(semakan%202017).pdf"
+   }
+  ]
+ },
+ {
   "id": "spi-1-2022",
   "bil": 1,
   "tahun": 2022,
@@ -2487,6 +2774,79 @@
    {
     "nama": "PDF asal KPM",
     "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/ikhtisas/2022/SPI%20Bil.%201%20Tahun%202022%20Garis%20Panduan%20Pelantikan%20Dan%20Pengurusan%20Guru%20Data%20Di%20Sekolah%20Kerajaan%20Dan%20Sekolah%20Bantuan%20Kerajaan%20KPM.pdf"
+   }
+  ]
+ },
+ {
+  "id": "spi-10-2021",
+  "bil": 10,
+  "tahun": 2021,
+  "tajuk": "Pelaksanaan Pentaksiran Alternatif Sekolah Menengah bagi Murid Berkeperluan Khas Mulai Tahun 2021",
+  "tarikh": "2021-12-23",
+  "tarikhPortal": "2021-12-23",
+  "ruj": "KPM.100-1/3/1 Jld.7(15)",
+  "status": "penuh",
+  "halaman": 63,
+  "topik": [
+   "Pentaksiran & peperiksaan",
+   "Pendidikan khas"
+  ],
+  "ringkasan": "Pentaksiran Alternatif Sekolah Menengah (PASM) mengiktiraf kebolehan murid berkeperluan khas (MBK) dengan Sijil Alternatif Sekolah Menengah (SASM), tanpa peperiksaan.",
+  "isi": [
+   {
+    "t": "Kelayakan",
+    "b": [
+     "MBK di institusi pendidikan yang berdaftar dengan KPM dan mengikuti Kurikulum Pendidikan Khas.",
+     "Perlu kebenaran bertulis ibu bapa atau penjaga.",
+     "Tidak boleh mendaftar PT3, SPM atau SVM pada tahun yang sama.",
+     "Tidak ditawarkan kepada calon persendirian."
+    ]
+   },
+   {
+    "t": "Pendaftaran",
+    "b": [
+     "Mulai tahun pertama sekolah menengah, melalui aplikasi MyPASM.",
+     "Percuma bagi sekolah KPM, bantuan kerajaan dan agensi kerajaan. Sekolah swasta membayar yuran yang ditetapkan."
+    ]
+   },
+   {
+    "t": "Cara pentaksiran",
+    "b": [
+     "Berterusan dan disepadukan dengan PdP, menggunakan instrumen EBAI dan Dokumen Standard Pentaksiran Alternatif.",
+     "Meliputi 5 domain, 19 elemen dan 53 outcome.",
+     "Pentaksir memilih reaksi calon, memuat naik evidens gambar atau video, menetapkan konstruk dan menentukan standard kebolehan.",
+     "Pentaksir boleh terdiri daripada guru, calon, rakan, ibu bapa dan komuniti yang dilantik Pengetua."
+    ]
+   },
+   {
+    "t": "Kes khas",
+    "b": [
+     "Tidak hadir tanpa sebab dan tidak ditaksir: tiada SASM.",
+     "Tidak hadir kerana sakit dengan sijil cuti sakit: laporan dijana sehingga pentaksiran terakhir.",
+     "Bertukar sekolah: diteruskan jika sekolah baharu ialah pusat PASM yang berdaftar."
+    ]
+   }
+  ],
+  "jadual": [],
+  "guru": [
+   "Ikuti Modul Pembangunan Kompetensi PASM dan tandatangani Borang Akta Rahsia Rasmi.",
+   "Rekod standard kebolehan dan evidens calon dalam MyPASM.",
+   "Laporkan kes khas dan salah laku melalui setiausaha pentaksiran."
+  ],
+  "sekolah": [
+   "Daftarkan pusat, calon dan pentaksir dalam MyPASM.",
+   "Lantik pentaksir dan tubuhkan Jawatankuasa Bimbingan PASM.",
+   "Sediakan jadual kerja dan sahkan pelaporan calon."
+  ],
+  "kuatkuasa": "Serta-merta (23 Disember 2021)",
+  "batal": null,
+  "kaitan": [],
+  "nota": "Garis panduan penuh dan contoh borang ada dalam PDF.",
+  "portal": "https://www.moe.gov.my/spi-kpm-bil10-tahun-2021-pelaksanaan-pentaksiran-a",
+  "pdf": [
+   {
+    "nama": "PDF asal KPM",
+    "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/ikhtisas/2021/SPI%20Bil.%2010%20Tahun%202021%20Pelaksanaan%20Pentaksiran%20Alternatif%20Sekolah%20Menengah%20Bagi%20Murid%20Berkeperluan%20Khas%20Mulai%20Tahun%202021%20dan%20Garis%20Panduan%20PASM.pdf?_t=1686283892"
    }
   ]
  },
@@ -2657,6 +3017,77 @@
    {
     "nama": "Fail ZIP asal KPM",
     "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/ikhtisas/2021/SPI%20KPM%20BIL.%204%20TAHUN%202021%20Garis%20Panduan%20Tadbir%20Urus%20Sekolah%20Menengah%20dan%20Sekolah%20Rendah%20Kementerian%20Pendidikan%20Malaysia%20Malaysian%20School%20Governance%20%28MySG%29%20%282%29%20%281%29.zip"
+   }
+  ]
+ },
+ {
+  "id": "spi-3-2021",
+  "bil": 3,
+  "tahun": 2021,
+  "tajuk": "Garis Panduan Pengoperasian Program Pendidikan Pintar Cerdas di Sekolah Kementerian Pendidikan Malaysia",
+  "tarikh": "2021-06-22",
+  "tarikhPortal": "2021-06-22",
+  "ruj": "KPM.100-1/3/1 Jld.6(29)",
+  "status": "penuh",
+  "halaman": 26,
+  "topik": [
+   "Kurikulum",
+   "Kemasukan & pertukaran murid"
+  ],
+  "ringkasan": "Program Pendidikan Pintar Cerdas (PPPC) dirintis pada 2021 di Sekolah Menengah Sains Pendang, Kedah, dengan kerjasama UKM.",
+  "isi": [
+   {
+    "t": "Syarat murid",
+    "b": [
+     "Warganegara Malaysia berumur seawal 11+ tahun.",
+     "Lulus Ujian Saringan UKM1, UKM2 dan UKM3 serta bersetuju mengikuti program hingga tamat."
+    ]
+   },
+   {
+    "t": "Program",
+    "b": [
+     "Pembelajaran pecutan memampatkan kurikulum kebangsaan, dan program pengayaan memperluas bakat murid.",
+     "Kelas 15 hingga 20 orang; tempoh 3 hingga 5 tahun.",
+     "Semua murid bermula dengan Asas 1. Peringkatnya ialah Asas 1 hingga 3, kemudian Tahap 1 dan 2.",
+     "Murid yang ingin mengambil SPM lebih awal perlu kebenaran khas bertulis Pengarah Peperiksaan."
+    ]
+   },
+   {
+    "t": "Bahasa",
+    "b": [
+     "Bahasa pengantar ialah Bahasa Melayu. Bahasa Inggeris digunakan bagi mata pelajaran STEM dan elektif lanjutan."
+    ]
+   },
+   {
+    "t": "Guru",
+    "b": [
+     "Bermula Gred DG41, melepasi penilaian psikometrik dan mengikuti latihan PPPC. Keutamaan kepada pemegang ijazah sarjana."
+    ]
+   },
+   {
+    "t": "Kokurikulum",
+    "b": [
+     "Setiap murid menyertai satu badan beruniform, satu kelab atau persatuan dan satu sukan atau permainan."
+    ]
+   }
+  ],
+  "jadual": [],
+  "guru": [
+   "Guru PPPC: ikuti latihan dan sesuaikan PdP dengan tahap murid."
+  ],
+  "sekolah": [
+   "Sekolah PPPC: ikut garis panduan pengoperasian.",
+   "Sekolah lain: tiada tindakan khusus dinyatakan."
+  ],
+  "kuatkuasa": "Serta-merta (22 Jun 2021)",
+  "batal": null,
+  "kaitan": [],
+  "nota": "Tarikh ditulis tangan; dibaca sebagai 22 Jun 2021.",
+  "portal": "https://www.moe.gov.my/spi-kpm-bil-3-tahun-2021-garis-panduan-pengoperasi",
+  "pdf": [
+   {
+    "nama": "PDF asal KPM",
+    "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/ikhtisas/2021/SPI%20KPM%20BIL%203%20TAHUN%202021%20-%20Garis%20Panduan%20Pengoperasian%20Program%20Pendidikan%20Pintar%20Cerdas%20di%20Sekolah%20KPM.pdf"
    }
   ]
  },
@@ -4201,7 +4632,8 @@
   "batal": null,
   "kaitan": [
    "spi-1-1972",
-   "spi-12-2023"
+   "spi-12-2023",
+   "spi-13-2023"
   ],
   "nota": "Rujuk Lampiran B dalam PDF untuk senarai kesalahan yang lengkap.",
   "portal": "https://www.moe.gov.my/surat-pekeliling-ikhtisas-bilangan-7-tahun-2003-ku",
@@ -5590,9 +6022,9 @@
   "tajuk": "Penggunaan Buku Kerja di Sekolah Rendah",
   "tarikh": "1991-10-02",
   "tarikhPortal": "2019-03-21",
-  "ruj": "KP.BT.9010/(23)",
+  "ruj": "KP.BT.9010/(30)",
   "status": "penuh",
-  "halaman": null,
+  "halaman": 3,
   "topik": [
    "Kurikulum"
   ],
@@ -5630,9 +6062,64 @@
   "kaitan": [
    "spi-10-1993"
   ],
-  "nota": "PDF pekeliling ini tidak dapat dimuat turun. Ringkasan dibuat daripada salinan penuh yang dilampirkan pada SPI Bil. 10/1993.",
+  "nota": null,
   "portal": "https://www.moe.gov.my/surat-pekeliling-ikhtisas-bilangan-10-tahun-1991-p",
-  "pdf": []
+  "pdf": [
+   {
+    "nama": "PDF asal KPM",
+    "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/Surat%20Pekeliling%20Ikhtisas%20Bilangan%2010%20Tahun%201991%20-%20Penggunaan%20Buku%20Kerja%20di%20Sekolah%20Rendah.pdf"
+   }
+  ]
+ },
+ {
+  "id": "spi-9-1991",
+  "bil": 9,
+  "tahun": 1991,
+  "tajuk": "Permohonan Mengundang Orang-Orang Kenamaan ke Upacara Sekolah/Institusi Pendidikan",
+  "tarikh": "1991-09-12",
+  "tarikhPortal": "2019-03-21",
+  "ruj": "KP(BS)8591/Jld.VI/(31)",
+  "status": "penuh",
+  "halaman": 2,
+  "topik": [
+   "Kerjasama luar & pelawat"
+  ],
+  "ringkasan": "Hanya upacara pembukaan dan perasmian sekolah memerlukan kelulusan Kementerian untuk mengundang orang kenamaan.",
+  "isi": [
+   {
+    "t": "Pindaan",
+    "b": [
+     "Meminda perenggan 2 SPI Bil. 3/1991 bertarikh 16 Mei 1991.",
+     "Upacara lain mengikut peraturan sedia ada."
+    ]
+   },
+   {
+    "t": "Saluran",
+    "b": [
+     "Undangan kepada Ketua Setiausaha, Ketua Pengarah atau pegawai tinggi Kementerian dibuat melalui Pengarah Pendidikan Negeri."
+    ]
+   }
+  ],
+  "jadual": [],
+  "guru": [
+   "Tidak dinyatakan"
+  ],
+  "sekolah": [
+   "Mohon kelulusan sebelum mengundang orang kenamaan ke upacara pembukaan atau perasmian."
+  ],
+  "kuatkuasa": "Tidak dinyatakan",
+  "batal": "Perenggan 2 SPI Bil. 3/1991 dipinda.",
+  "kaitan": [
+   "spi-4-2023"
+  ],
+  "nota": null,
+  "portal": "https://www.moe.gov.my/surat-pekeliling-ikhtisas-bilangan-9-tahun-1991-pe",
+  "pdf": [
+   {
+    "nama": "PDF asal KPM",
+    "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/Surat%20Pekeliling%20Ikhtisas%20Bilangan%209%20Tahun%201991%20-%20Permohonan%20Mengundang%20Orang-Orang%20Kenamaan%20ke%20Upacara%20Sekolah%20-%20Institusi%20Pendidikan.pdf"
+   }
+  ]
  },
  {
   "id": "spi-7-1991",
@@ -5896,6 +6383,124 @@
    {
     "nama": "PDF asal KPM",
     "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/Surat%20Pekeliling%20Ikhtisas%20Bilangan%206%20Tahun%201985%20-%20Peraturan%20Pakaian%20Guru%20dan%20Pensyarah%20di%20Maktab%20serta%20lain-lain%20Pegawai%20JPN%2C%20PPD.pdf"
+   }
+  ]
+ },
+ {
+  "id": "spi-1-1985",
+  "bil": 1,
+  "tahun": 1985,
+  "tajuk": "Penubuhan Jawatankuasa Bimbingan Pelajar Sekolah (JBPS)",
+  "tarikh": "1985-01-02",
+  "tarikhPortal": "2019-03-21",
+  "ruj": "KP(BS)8591/Jld.II(29)",
+  "status": "penuh",
+  "halaman": 11,
+  "topik": [
+   "Kokurikulum & sukan"
+  ],
+  "ringkasan": "Setiap sekolah menubuhkan Jawatankuasa Bimbingan Pelajar Sekolah untuk merancang dan menyelaras kokurikulum bersama guru, murid, ibu bapa dan masyarakat.",
+  "isi": [
+   {
+    "t": "Jawatankuasa",
+    "b": [
+     "Pengerusi: Guru Besar. Naib pengerusi: Guru Penolong Kanan.",
+     "Ahli: wakil PIBG, masyarakat, murid tua, guru dan murid.",
+     "Mesyuarat sekurang-kurangnya 3 kali sepenggal."
+    ]
+   },
+   {
+    "t": "Penyertaan murid",
+    "b": [
+     "Sekurang-kurangnya satu pakaian seragam, satu persatuan atau kelab, dan satu sukan atau permainan."
+    ]
+   },
+   {
+    "t": "Pengecualian",
+    "b": [
+     "Murid yang disahkan doktor menghidap penyakit yang membahayakan diri.",
+     "Murid kurang upaya jika aktiviti membahayakan diri; jika tidak, mereka digalakkan menyertai aktiviti yang sesuai.",
+     "Penyesuaian dibuat bagi murid yang mengikuti kelas agama."
+    ]
+   }
+  ],
+  "jadual": [],
+  "guru": [
+   "Semua guru terlibat dalam kokurikulum.",
+   "Rekod kehadiran dan penyertaan murid."
+  ],
+  "sekolah": [
+   "Tubuhkan JBPS.",
+   "Catat kegiatan murid dalam sijil berhenti sekolah.",
+   "Ambil langkah keselamatan semasa aktiviti."
+  ],
+  "kuatkuasa": "Tidak dinyatakan",
+  "batal": null,
+  "kaitan": [],
+  "nota": null,
+  "portal": "https://www.moe.gov.my/surat-pekeliling-ikhtisas-bilangan-1-tahun-1985-pe",
+  "pdf": [
+   {
+    "nama": "PDF asal KPM",
+    "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/Surat%20Pekeliling%20Ikhtisas%20Bilangan%201%20Tahun%201985%20-%20PENUBUHAN%20JAWATANKUASA%20BIMBINGAN%20PELAJAR%20SEKOLAH.pdf"
+   }
+  ]
+ },
+ {
+  "id": "spi-3-1984",
+  "bil": 3,
+  "tahun": 1984,
+  "tajuk": "Garis Panduan Mengenai Aktiviti-Aktiviti Kebudayaan di Sekolah-Sekolah",
+  "tarikh": "1984-06-01",
+  "tarikhPortal": "2019-03-21",
+  "ruj": "KP(BS)8591/Jld.II/(23)",
+  "status": "penuh",
+  "halaman": 4,
+  "topik": [
+   "Kokurikulum & sukan",
+   "Disiplin"
+  ],
+  "ringkasan": "Aktiviti dan persembahan kebudayaan di sekolah hendaklah selaras dengan prinsip Dasar Kebudayaan Kebangsaan.",
+  "isi": [
+   {
+    "t": "Digalakkan",
+    "b": [
+     "Bahasa dan kesusasteraan, seni halus, silat dan permainan tradisi.",
+     "Utamakan nyanyian, muzik, teater dan tarian tradisi rakyat asal rantau ini."
+    ]
+   },
+   {
+    "t": "Syarat",
+    "b": [
+     "Unsur kesenian asing hanya boleh dipersembahkan setelah disesuaikan dengan prinsip Dasar Kebudayaan Kebangsaan.",
+     "Pakaian persembahan mesti sopan dan sesuai.",
+     "Galakkan murid pelbagai kaum menyertai aktiviti bersama."
+    ]
+   },
+   {
+    "t": "Dilarang",
+    "b": [
+     "Unsur budaya yang tidak sesuai, seperti tarian disko.",
+     "Lagu dengan seni kata lucah dan lagu yang diharamkan Kerajaan."
+    ]
+   }
+  ],
+  "jadual": [],
+  "guru": [
+   "Pilih lagu, tarian dan pakaian yang sopan dan sesuai."
+  ],
+  "sekolah": [
+   "Pastikan persembahan di majlis sekolah mematuhi garis panduan."
+  ],
+  "kuatkuasa": "Tidak dinyatakan",
+  "batal": null,
+  "kaitan": [],
+  "nota": "Sebahagian teks imbasan pudar. Isi disemak daripada imej surat.",
+  "portal": "https://www.moe.gov.my/surat-pekeliling-ikhtisas-bilangan-3-tahun-1984-ga",
+  "pdf": [
+   {
+    "nama": "PDF asal KPM",
+    "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/Surat%20Pekeliling%20Ikhtisas%20Bilangan%203%20Tahun%201984%20-%20Garis%20Panduan%20Mengenai%20Aktiviti-aktiviti%20Kebudayaaan%20di%20Sekolah-sekolah.pdf"
    }
   ]
  },
