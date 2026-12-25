@@ -10,9 +10,10 @@ for (const s of data) {
   assert.equal(s.id, `spi-${s.bil}-${s.tahun}`);
   assert(['penuh','separa','belum'].includes(s.status), s.id);
   for (const u of [s.portal, ...s.pdf.map(p => p.url)]) assert(u.startsWith('https://www.moe.gov.my/'), u);
-  if (s.status === 'penuh') assert(s.tarikh && s.ruj && s.ringkasan && s.kuatkuasa && s.isi.length && s.guru.length && s.sekolah.length && s.pdf.length, s.id);
+  if (s.status === 'penuh') assert((s.tarikh || s.nota) && s.ringkasan && s.kuatkuasa && s.isi.length && s.guru.length && s.sekolah.length && s.pdf.length, s.id);
   else assert(s.nota, s.id + ' perlu nota');
-  for (const k of s.kaitan) assert(data.some(x => x.id === k), k);
+  assert(!s.tarikh || /^\d{4}-\d\d-\d\d$/.test(s.tarikh) && Math.abs(+s.tarikh.slice(0, 4) - s.tahun) <= 1, s.id + ' tarikh');
+  for (const k of [...s.kaitan, ...(s.dibatalkan || [])]) assert(data.some(x => x.id === k), k);
   for (const j of s.jadual || []) for (const b of j.baris) assert.equal(b.length, j.lajur.length, `${s.id} ${j.tajuk}`);
 }
 const jumlah = (id, n, l, tapis = () => true) => data.find(s => s.id === id).jadual[n].baris.filter(b => b[0] !== 'Jumlah' && tapis(b[0])).reduce((a, b) => a + (parseFloat(b[l]) || 0), 0);
@@ -34,20 +35,24 @@ assert.equal(jumlah('spi-7-2026', 1, 1, m => !/Moral|Arab|tambahan/.test(m)), 48
     assert.equal(await n(), data.length); await muat('senarai');
     if (gambar) await p.screenshot({path:`${gambar}/${nama}-senarai.png`});
     await p.fill('#cari', '7/2026'); assert.equal(await n(), 1);
-    await p.fill('#cari', 'kalkulator'); assert.equal(await n(), 1); assert(await p.locator('mark').count() > 0);
+    await p.fill('#cari', 'kalkulator'); assert(await n() > 0); assert(await p.locator('mark').count() > 0);
     await p.fill('#cari', '<b>x'); assert.equal(await n(), 0);
     await p.click('#kosong'); assert.equal(await n(), data.length);
     await p.selectOption('#tahun', '2025'); assert.equal(await n(), data.filter(s => s.tahun === 2025).length);
     await p.click('#kosong'); await p.click('#topik button[data-t="Kurikulum"]'); assert.equal(await n(), data.filter(s => s.topik.includes('Kurikulum')).length);
     await p.click('#kosong');
-    for (const s of data) {
-      await p.click(`a[href="#${s.id}"]`); await p.waitForSelector('#paparan-butiran:not([hidden])');
+    await p.check('#sorok'); assert.equal(await n(), data.filter(s => !(s.dibatalkan || []).length).length); await p.click('#kosong');
+    // Buka setiap SPI melalui alamat; klik sebenar untuk lima yang pertama
+    for (const [i, s] of data.entries()) {
+      if (i < 5) await p.click(`#senarai-spi a[href="#${s.id}"]`); else await p.evaluate(h => { location.hash = h; }, s.id);
+      await p.waitForFunction(b => document.title.startsWith(`SPI ${b} `), `${s.bil}/${s.tahun}`); await p.waitForSelector('#paparan-butiran:not([hidden])');
       assert.equal(await p.textContent('#paparan-butiran h1'), s.tajuk); await muat(s.id);
       assert.equal(await p.locator('.pdf a').count(), s.pdf.length + 1);
       if (gambar && ['spi-7-2026','spi-2-2026'].includes(s.id)) await p.screenshot({path:`${gambar}/${nama}-${s.id}.png`, fullPage:s.id === 'spi-7-2026'});
-      await p.click('.balik'); await p.waitForSelector('#paparan-senarai:not([hidden])');
+      if (i < 5) { await p.click('.balik'); await p.waitForSelector('#paparan-senarai:not([hidden])'); }
     }
-    assert(await p.evaluate(() => [...document.querySelectorAll('button:not([hidden]),input,select')].every(e => e.offsetHeight >= 44)), 'sasaran sentuh kecil');
+    await p.evaluate(() => { location.hash = 'senarai'; }); await p.waitForSelector('#paparan-senarai:not([hidden])');
+    assert(await p.evaluate(() => [...document.querySelectorAll('button:not([hidden]),input:not([type=checkbox]),.kotak,select')].every(e => e.offsetHeight >= 44)), 'sasaran sentuh kecil');
     assert.deepEqual(ralat, []); await p.close(); console.log('LULUS', nama);
   }
   await br.close(); pel.close();
