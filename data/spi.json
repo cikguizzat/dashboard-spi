@@ -1725,7 +1725,9 @@
   ],
   "kuatkuasa": "Serta-merta mulai tarikh SPI dikeluarkan",
   "batal": "SPI Bil. 8/2010: Garis Panduan Mencegah dan Menangani Perbuatan Buli dalam Kalangan Murid di Sekolah (29 Julai 2010) dibatalkan.",
-  "kaitan": [],
+  "kaitan": [
+   "spi-7-2003"
+  ],
   "nota": null,
   "portal": "https://www.moe.gov.my/spi-kpm-bilangan-12-tahun-2023-pelaksanaan-garis-p",
   "pdf": [
@@ -3286,7 +3288,9 @@
   ],
   "kuatkuasa": "17 Disember 2008 bagi pembatalan pekeliling terdahulu (serta-merta)",
   "batal": "SPI Bil. 13/2007 bertarikh 30 Oktober 2007 dan surat siaran bayaran tambahan bertarikh 7 Januari 2008 dibatalkan.",
-  "kaitan": [],
+  "kaitan": [
+   "spi-13-2007"
+  ],
   "nota": "Jenis bantuan dan bayaran mengikut keadaan tahun 2008.",
   "portal": "https://www.moe.gov.my/surat-pekeliling-ikhtisas-bilangan-7-tahun-2008-pe",
   "pdf": [
@@ -3345,6 +3349,214 @@
    {
     "nama": "PDF asal KPM",
     "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/Surat%20Pekeliling%20Ikhtisas%20Bilangan%20%206%20Tahun%202008.pdf"
+   }
+  ]
+ },
+ {
+  "id": "spi-13-2007",
+  "bil": 13,
+  "tahun": 2007,
+  "tajuk": "Pemansuhan Yuran Khas dan Garis Panduan Sistem Pakej Bayaran Tambahan kepada Perkhidmatan dan Kemudahan di Sekolah-Sekolah Kerajaan dan Sekolah Bantuan Kerajaan",
+  "tarikh": "2007-10-30",
+  "tarikhPortal": "2019-03-20",
+  "ruj": "KP(BS-DSR)8787/008/2/(21)",
+  "status": "penuh",
+  "halaman": 15,
+  "topik": [
+   "Bantuan & kewangan"
+  ],
+  "ringkasan": "Memansuhkan Yuran Khas mulai 2008 dan memperkenalkan tiga pakej Bayaran Tambahan. SPI ini kemudian dibatalkan oleh SPI Bil. 7/2008.",
+  "isi": [
+   {
+    "t": "Yuran Khas dimansuhkan",
+    "b": [
+     "RM4.50 (sekolah rendah) dan RM9.00 (sekolah menengah) tidak lagi dikutip."
+    ]
+   },
+   {
+    "t": "Kelulusan pakej",
+    "b": [
+     "Sekolah memilih Pakej A, B atau C mengikut sosioekonomi setempat, dengan pandangan guru dan persetujuan PIBG.",
+     "Permohonan dibuat kepada Pendaftar Negeri melalui PPD sebelum atau pada 30 September setiap tahun.",
+     "Yuran atau bayaran lain tidak boleh dipungut."
+    ]
+   },
+   {
+    "t": "Surat susulan 7 Januari 2008",
+    "b": [
+     "Amaun ialah had maksimum dan tiada paksaan. Ibu bapa boleh membayar beransur-ansur atau memohon pengecualian."
+    ]
+   }
+  ],
+  "jadual": [
+   {
+    "tajuk": "Pakej sekolah rendah (RM)",
+    "lajur": [
+     "Bayaran",
+     "A",
+     "B",
+     "C"
+    ],
+    "baris": [
+     [
+      "Kokurikulum",
+      "5.00",
+      "3.00",
+      "2.00"
+     ],
+     [
+      "Kertas ujian dalaman",
+      "10.00",
+      "8.00",
+      "6.00"
+     ],
+     [
+      "Sukan tahunan",
+      "10.00",
+      "8.00",
+      "6.00"
+     ],
+     [
+      "Kegiatan Pendidikan Islam atau Moral",
+      "10.00",
+      "8.00",
+      "6.00"
+     ],
+     [
+      "Skim perlindungan diri",
+      "1.50",
+      "1.50",
+      "1.50"
+     ],
+     [
+      "MSSM",
+      "2.00",
+      "2.00",
+      "2.00"
+     ],
+     [
+      "Jumlah",
+      "38.50",
+      "30.50",
+      "23.50"
+     ]
+    ]
+   },
+   {
+    "tajuk": "Pakej sekolah menengah (RM)",
+    "lajur": [
+     "Bayaran",
+     "A",
+     "B",
+     "C"
+    ],
+    "baris": [
+     [
+      "Kokurikulum",
+      "10.00",
+      "8.00",
+      "6.00"
+     ],
+     [
+      "Kertas ujian dalaman",
+      "20.00",
+      "15.00",
+      "10.00"
+     ],
+     [
+      "Sukan tahunan",
+      "10.00",
+      "8.00",
+      "6.00"
+     ],
+     [
+      "Kegiatan Pendidikan Islam atau Moral",
+      "10.00",
+      "8.00",
+      "6.00"
+     ],
+     [
+      "Skim perlindungan diri",
+      "1.50",
+      "1.50",
+      "1.50"
+     ],
+     [
+      "MSSM",
+      "4.00",
+      "4.00",
+      "4.00"
+     ],
+     [
+      "Jumlah",
+      "55.50",
+      "44.50",
+      "33.50"
+     ]
+    ]
+   }
+  ],
+  "guru": [
+   "Jangan paksa murid membuat bayaran."
+  ],
+  "sekolah": [
+   "Rujuk SPI Bil. 7/2008 yang menggantikan pekeliling ini."
+  ],
+  "kuatkuasa": "1 Januari 2008",
+  "batal": "Semua SPI dan surat siaran terdahulu berkaitan yuran, sebelum tarikh pekeliling ini, dibatalkan.",
+  "kaitan": [
+   "spi-7-2008"
+  ],
+  "nota": null,
+  "portal": "https://www.moe.gov.my/surat-pekeliling-ikhtisas-bilangan-13-tahun-2007-p",
+  "pdf": [
+   {
+    "nama": "PDF asal KPM",
+    "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/Surat%20Pekeliling%20Ikhtisas%20Bilangan%2013%20Tahun%202007%20-%20Pemansuhan%20Yuran%20Khas%20dan%20Garis%20Panduan%20Sistem%20Pakej%20Bayaran%20Tambahan%20kepada%20Perkhidmatan%20dan%20Kemudan%20di%20Sekolah-sekolah%20Kerajaan%20dan%20Sekolah%20Bant.pdf"
+   }
+  ]
+ },
+ {
+  "id": "spi-11-2007",
+  "bil": 11,
+  "tahun": 2007,
+  "tajuk": "Pindaan Syarat Kelayakan Meminjam Buku Teks di bawah Skim Pinjaman Buku Teks Kementerian Pelajaran Malaysia",
+  "tarikh": "2007-09-26",
+  "tarikhPortal": "2019-03-20",
+  "ruj": "KP(BS-DSR)8787/002/1/Jld.2(19)",
+  "status": "penuh",
+  "halaman": 2,
+  "topik": [
+   "Bantuan & kewangan"
+  ],
+  "ringkasan": "Skim Pinjaman Buku Teks diperluaskan kepada semua murid warganegara tanpa mengira pendapatan keluarga.",
+  "isi": [
+   {
+    "t": "Kelayakan",
+    "b": [
+     "Semua murid warganegara Malaysia, tanpa mengira pendapatan isi rumah atau bilangan anak.",
+     "Meliputi sekolah kerajaan, sekolah bantuan kerajaan dan Sekolah Menengah Agama Rakyat."
+    ]
+   }
+  ],
+  "jadual": [],
+  "guru": [
+   "Pastikan murid warganegara menerima buku teks pinjaman."
+  ],
+  "sekolah": [
+   "Laksanakan pinjaman kepada semua murid yang layak."
+  ],
+  "kuatkuasa": "1 Januari 2008",
+  "batal": "SPI Bil. 7/2005 bertarikh 30 November 2005 dimansuhkan (dibatalkan).",
+  "kaitan": [
+   "spi-2-2003"
+  ],
+  "nota": null,
+  "portal": "https://www.moe.gov.my/surat-pekeliling-ikhtisas-bilangan-11-tahun-2007-p",
+  "pdf": [
+   {
+    "nama": "PDF asal KPM",
+    "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/Surat%20Pekeliling%20Ikhtisas%20Bilangan%2011%20Tahun%202007%20-%20Pindaan%20Syarat%20Kelayakan%20Meminjam%20Buku%20Teks%20Di%20Bawah%20Skim%20Pinjaman%20Buku%20Teks%20Kementerian%20Pelajaran%20Malaysia.pdf"
    }
   ]
  },
@@ -3476,6 +3688,58 @@
   ]
  },
  {
+  "id": "spi-3-2005",
+  "bil": 3,
+  "tahun": 2005,
+  "tajuk": "Penyelarasan Waktu Mengajar bagi Guru Penyelaras Bestari serta Guru Perpustakaan dan Media Sekolah (Guru Penyelaras Pusat Sumber Sekolah)",
+  "tarikh": "2005-07-18",
+  "tarikhPortal": "2019-03-20",
+  "ruj": "KP(BS-DSR)8787/008/2(10)",
+  "status": "penuh",
+  "halaman": 9,
+  "topik": [
+   "Pengurusan guru",
+   "Teknologi & AI"
+  ],
+  "ringkasan": "Guru Penyelaras Bestari dan Guru Perpustakaan dan Media mengajar 6 hingga 8 waktu seminggu, dengan senarai tugas yang dipinda.",
+  "isi": [
+   {
+    "t": "Guru Perpustakaan dan Media",
+    "b": [
+     "Merancang program, belanjawan, koleksi dan promosi Pusat Sumber Sekolah serta program NILAM.",
+     "Mengurus stok dan inventori, melatih staf dan menghantar laporan PSS dan NILAM pada Oktober setiap tahun.",
+     "Syarat lantikan: disahkan dalam jawatan, mengajar sekurang-kurangnya 3 tahun, dan mempunyai kelayakan, kursus atau pengalaman yang disenaraikan."
+    ]
+   },
+   {
+    "t": "Guru Penyelaras Bestari",
+    "b": [
+     "Menyenggara kemudahan ICT, rangkaian, e-mel dan laman web sekolah.",
+     "Melatih guru dan staf menggunakan ICT.",
+     "Menjaga keselamatan data, termasuk salinan sandaran dan perlindungan virus."
+    ]
+   }
+  ],
+  "jadual": [],
+  "guru": [
+   "Guru berkenaan: laksanakan senarai tugas dalam Lampiran 1 atau 2."
+  ],
+  "sekolah": [
+   "Tetapkan 6 hingga 8 waktu mengajar seminggu dan sesuaikan waktu bertugas bagi sekolah dua sesi."
+  ],
+  "kuatkuasa": "Tidak dinyatakan",
+  "batal": "Senarai tugas Guru Penyelaras Bestari bertarikh 8 Julai 2002 dan Guru Perpustakaan dan Media bertarikh 6 Julai 2004 terbatal.",
+  "kaitan": [],
+  "nota": null,
+  "portal": "https://www.moe.gov.my/surat-pekeliling-ikhtisas-bilangan-3-tahun-2005-pe",
+  "pdf": [
+   {
+    "nama": "PDF asal KPM",
+    "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/Surat%20Pekeliling%20Ikhtisas%20Bilangan%203%20Tahun%202005%20-%20Penyelarasan%20Waktu%20Mengajar%20Bagi%20Guru%20Penyelaras%20Bestari%20Serta%20Guru%20Perpustakaan%20dan%20Media%20Sekolah%20(Guru%20Penyelaras%20Pusat%20Sumber%20Sekolah).pdf"
+   }
+  ]
+ },
+ {
   "id": "spi-2-2005",
   "bil": 2,
   "tahun": 2005,
@@ -3532,6 +3796,468 @@
    {
     "nama": "PDF asal KPM",
     "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/Surat%20Pekeliling%20Ikhtisas%20Bil.%202%202005%20Garis%20Panduan%20Memproses%20Permohonan%20Pengecualian%20Daripada%20Mengikuti%20Pendidikan%20Wajib%20Di%20Peringkat%20Rendah.pdf"
+   }
+  ]
+ },
+ {
+  "id": "spi-8-2003",
+  "bil": 8,
+  "tahun": 2003,
+  "tajuk": "Penggunaan Buku Log bagi Tujuan Memantau Laku Musnah (Vandalism) di Kalangan Murid-Murid Sekolah",
+  "tarikh": "2003-10-29",
+  "tarikhPortal": "2019-03-20",
+  "ruj": "KP(BS)8591/Jld.XVIII(8)",
+  "status": "penuh",
+  "halaman": 4,
+  "topik": [
+   "Disiplin",
+   "Kesihatan & kaunseling"
+  ],
+  "ringkasan": "Sekolah perlu menyediakan Buku Log Laku Musnah untuk merekod dan memantau vandalisme.",
+  "isi": [
+   {
+    "t": "Buku log",
+    "b": [
+     "Merekod tarikh, masa, nama dan kelas murid, kekerapan kesalahan, pelapor, jenis laku musnah dan tindakan disiplin.",
+     "Data digunakan untuk merancang pencegahan. Format ada dalam Lampiran LM (sulit)."
+    ]
+   },
+   {
+    "t": "Kaunseling",
+    "b": [
+     "Guru bimbingan mengadakan sesi kaunseling untuk murid yang terlibat."
+    ]
+   }
+  ],
+  "jadual": [],
+  "guru": [
+   "Laporkan kejadian laku musnah.",
+   "Guru bimbingan: beri kaunseling kepada murid terlibat."
+  ],
+  "sekolah": [
+   "Sediakan dan kemas kini buku log."
+  ],
+  "kuatkuasa": "Tidak dinyatakan",
+  "batal": null,
+  "kaitan": [],
+  "nota": null,
+  "portal": "https://www.moe.gov.my/surat-pekeliling-ikhtisas-bilangan-8-tahun-2003-pe",
+  "pdf": [
+   {
+    "nama": "PDF asal KPM",
+    "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/Surat%20Pekeliling%20Ikhtisas%20Bilangan%208%20Tahun%202003%20-%20Penggunaan%20Buku%20Log%20bagi%20Tujuan%20Memantau%20Laku%20Musnah%20(Vandalism)%20di%20Kalangan%20Murid-Murid%20Sekolah.pdf"
+   }
+  ]
+ },
+ {
+  "id": "spi-7-2003",
+  "bil": 7,
+  "tahun": 2003,
+  "tajuk": "Kuasa Guru Merotan Murid",
+  "tarikh": "2003-10-29",
+  "tarikhPortal": "2019-03-20",
+  "ruj": "KP(BS)8591/Jld.XVIII(7)",
+  "status": "penuh",
+  "halaman": 6,
+  "topik": [
+   "Disiplin"
+  ],
+  "ringkasan": "Merotan hanya boleh dilakukan oleh guru besar atau pengetua, atau guru yang diberi kuasa, dengan syarat yang ketat.",
+  "isi": [
+   {
+    "t": "Syarat",
+    "b": [
+     "Murid perempuan tidak boleh dirotan.",
+     "Murid lelaki: rotan ringan pada tapak tangan, atau punggung yang berlapik pakaian.",
+     "Rotan di khalayak, di perhimpunan atau dalam kelas yang sedang berjalan adalah dilarang.",
+     "Bukan atas rasa marah atau dendam, tetapi sebagai pengajaran."
+    ]
+   },
+   {
+    "t": "Penurunan kuasa",
+    "b": [
+     "Dibuat melalui surat pengetua atau guru besar bagi tempoh tertentu (contoh di Lampiran A)."
+    ]
+   },
+   {
+    "t": "Lampiran B",
+    "b": [
+     "Menyenaraikan contoh kesalahan bagi setiap kategori dalam jadual di bawah."
+    ]
+   }
+  ],
+  "jadual": [
+   {
+    "tajuk": "Hukuman mengikut kategori",
+    "lajur": [
+     "Kesalahan",
+     "Hukuman"
+    ],
+    "baris": [
+     [
+      "Berat",
+      "Rotan ringan di punggung berlapik pakaian, maksimum 3 sebatan"
+     ],
+     [
+      "Sederhana",
+      "Rotan ringan di tapak tangan, maksimum 3 sebatan"
+     ],
+     [
+      "Ringan",
+      "Amaran dan sesi kaunseling"
+     ]
+    ]
+   }
+  ],
+  "guru": [
+   "Jangan merotan tanpa surat penurunan kuasa."
+  ],
+  "sekolah": [
+   "Keluarkan surat penurunan kuasa dan pastikan syarat dipatuhi."
+  ],
+  "kuatkuasa": "Tidak dinyatakan",
+  "batal": null,
+  "kaitan": [
+   "spi-1-1972",
+   "spi-12-2023"
+  ],
+  "nota": "Rujuk Lampiran B dalam PDF untuk senarai kesalahan yang lengkap.",
+  "portal": "https://www.moe.gov.my/surat-pekeliling-ikhtisas-bilangan-7-tahun-2003-ku",
+  "pdf": [
+   {
+    "nama": "PDF asal KPM",
+    "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/Surat%20Pekeliling%20Ikhtisas%20Bilangan%207%20Tahun%202003%20-%20Kuasa%20Guru%20Merotan%20Murid.pdf"
+   }
+  ]
+ },
+ {
+  "id": "spi-5-2003",
+  "bil": 5,
+  "tahun": 2003,
+  "tajuk": "Pelaksanaan Kurikulum Semakan Pendidikan Islam dan Bahasa Arab",
+  "tarikh": "2003-07-28",
+  "tarikhPortal": "2019-03-20",
+  "ruj": "KP(BS)8591/Jld.XVIII(5)",
+  "status": "penuh",
+  "halaman": 4,
+  "topik": [
+   "Pendidikan Islam",
+   "Kurikulum",
+   "Bahasa"
+  ],
+  "ringkasan": "Jadual pelaksanaan kurikulum semakan Pendidikan Islam dan Bahasa Arab secara berperingkat mulai 2003.",
+  "isi": [
+   {
+    "t": "Pelaksanaan",
+    "b": [
+     "Sekolah menengah: Tingkatan 1 dan 4 pada 2003, Tingkatan 2 dan 5 pada 2004, Tingkatan 3 pada 2005.",
+     "Dinilai dalam SPM mulai 2004 dan PMR mulai 2005."
+    ]
+   },
+   {
+    "t": "Guru Pendidikan Islam",
+    "b": [
+     "Guna buku teks yang diperakukan, patuhi peraturan dan elakkan kesilapan fakta, pedagogi atau disiplin."
+    ]
+   }
+  ],
+  "jadual": [
+   {
+    "tajuk": "Tahun mula di sekolah rendah",
+    "lajur": [
+     "Tahun",
+     "Pendidikan Islam",
+     "Bahasa Arab Komunikasi"
+    ],
+    "baris": [
+     [
+      "1",
+      "2003",
+      "2003"
+     ],
+     [
+      "2",
+      "2004",
+      "2004"
+     ],
+     [
+      "3",
+      "2005",
+      "2005"
+     ],
+     [
+      "4",
+      "2003",
+      "2006"
+     ],
+     [
+      "5",
+      "2004",
+      "2007"
+     ],
+     [
+      "6",
+      "2005",
+      "2008"
+     ]
+    ]
+   }
+  ],
+  "guru": [
+   "Guna sukatan dan huraian sukatan yang disemak."
+  ],
+  "sekolah": [
+   "Laksanakan mengikut jadual tahun yang ditetapkan."
+  ],
+  "kuatkuasa": "Tahun 2003",
+  "batal": null,
+  "kaitan": [],
+  "nota": "Pekeliling ini tentang KBSM, yang telah digantikan oleh KSSM.",
+  "portal": "https://www.moe.gov.my/surat-pekeliling-ikhtisas-bilangan-5-tahun-2003-pe",
+  "pdf": [
+   {
+    "nama": "PDF asal KPM",
+    "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/Surat%20Pekeliling%20Ikhtisas%20Bilangan%205%20Tahun%202003%20-%20Pelaksanaan%20Kurikulum%20Semakan%20Pendidikan%20Islam%20dan%20Bahasa%20Arab.pdf"
+   }
+  ]
+ },
+ {
+  "id": "spi-2-2003",
+  "bil": 2,
+  "tahun": 2003,
+  "tajuk": "Pindaan Pelaksanaan Borang Penentuan Kelayakan Skim Pinjaman Buku Teks SPBT1 Kementerian Pendidikan",
+  "tarikh": "2003-07-28",
+  "tarikhPortal": "2019-03-20",
+  "ruj": "KP(BS)8591/Jld.XVIII(2)",
+  "status": "penuh",
+  "halaman": 2,
+  "topik": [
+   "Bantuan & kewangan"
+  ],
+  "ringkasan": "Borang SPBT1 tidak lagi diisi setiap tahun; hanya dua kali di sekolah rendah dan dua kali di sekolah menengah.",
+  "isi": [
+   {
+    "t": "Bila borang diisi",
+    "b": [
+     "Semasa memasuki Tahun 1, Tahun 4, Kelas Peralihan atau Tingkatan 1, dan Tingkatan 4."
+    ]
+   },
+   {
+    "t": "Semakan",
+    "b": [
+     "Sekolah memastikan butiran sahih dan dasar kelayakan dipatuhi."
+    ]
+   }
+  ],
+  "jadual": [],
+  "guru": [
+   "Semak kesahihan butiran borang."
+  ],
+  "sekolah": [
+   "Uruskan borang bagi tahun yang ditetapkan sahaja."
+  ],
+  "kuatkuasa": "Tahun 2003",
+  "batal": null,
+  "kaitan": [
+   "spi-11-2007"
+  ],
+  "nota": "Kelayakan SPBT kemudian diperluaskan kepada semua murid warganegara melalui SPI Bil. 11/2007.",
+  "portal": "https://www.moe.gov.my/surat-pekeliling-ikhtisas-bilangan-2-tahun-2003-pi",
+  "pdf": [
+   {
+    "nama": "PDF asal KPM",
+    "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/Surat%20Pekeliling%20Ikhtisas%20Bilangan%202%20Tahun%202003%20-%20Pindaan%20Pelaksanaan%20Borang%20Penentuan%20Kelayakan%20Skim%20Pinjaman%20Buku%20Teks%20SPBT1%20Kementerian%20Pendidikan.pdf"
+   }
+  ]
+ },
+ {
+  "id": "spi-1-2003",
+  "bil": 1,
+  "tahun": 2003,
+  "tajuk": "Status Pelaksanaan Mata Pelajaran Sains Tambahan Kurikulum Bersepadu Sekolah Menengah (KBSM)",
+  "tarikh": "2003-07-28",
+  "tarikhPortal": "2019-03-20",
+  "ruj": "KP(BS)8591/Jld.XVIII(1)",
+  "status": "penuh",
+  "halaman": 2,
+  "topik": [
+   "Kurikulum"
+  ],
+  "ringkasan": "Sains Tambahan Tingkatan 4 dan 5 terus menggunakan sukatan pelajaran edisi 1991 dan buku teks sedia ada.",
+  "isi": [
+   {
+    "t": "Ketetapan",
+    "b": [
+     "Elektif pilihan SPM yang mesti diambil bersama Sains Teras.",
+     "Sukatan 1991, huraian sukatan dan buku teks sedia ada digunakan sehingga diberitahu kelak."
+    ]
+   }
+  ],
+  "jadual": [],
+  "guru": [
+   "Guna bahan kurikulum sedia ada."
+  ],
+  "sekolah": [
+   "Pastikan murid Sains Tambahan turut mengambil Sains Teras."
+  ],
+  "kuatkuasa": "Tahun 2003",
+  "batal": null,
+  "kaitan": [],
+  "nota": "Pekeliling ini tentang KBSM, yang telah digantikan oleh KSSM.",
+  "portal": "https://www.moe.gov.my/surat-pekeliling-ikhtisas-bilangan-1-tahun-2003-st",
+  "pdf": [
+   {
+    "nama": "PDF asal KPM",
+    "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/Surat%20Pekeliling%20Ikhtisas%20Bilangan%201%20Tahun%202003%20-%20Status%20Pelaksanaan%20Mata%20Pelajaran%20Sains%20Tambahan%20Kurikulum%20Bersepadu%20Sekolah%20Menengah%20(KBSM).pdf"
+   }
+  ]
+ },
+ {
+  "id": "spi-7-2002",
+  "bil": 7,
+  "tahun": 2002,
+  "tajuk": "Pelaksanaan Mata Pelajaran English for Science and Technology (EST)",
+  "tarikh": "2002-10-01",
+  "tarikhPortal": "2019-03-20",
+  "ruj": "KP(BS)8591/Jld.XVIII(7)",
+  "status": "penuh",
+  "halaman": 2,
+  "topik": [
+   "Kurikulum",
+   "Bahasa"
+  ],
+  "ringkasan": "EST diperkenalkan pada 2003 sebagai elektif wajib murid Tingkatan 4 dan 5 aliran Sains dan Teknologi.",
+  "isi": [
+   {
+    "t": "Pelaksanaan",
+    "b": [
+     "Murid aliran lain boleh mengambilnya sebagai elektif pilihan.",
+     "3 waktu (120 minit) seminggu dalam jadual rasmi.",
+     "Ditawarkan dalam SPM 2004."
+    ]
+   }
+  ],
+  "jadual": [],
+  "guru": [
+   "Guna sukatan dan huraian sukatan Pusat Perkembangan Kurikulum."
+  ],
+  "sekolah": [
+   "Masukkan 120 minit seminggu dalam jadual waktu."
+  ],
+  "kuatkuasa": "Tahun 2003",
+  "batal": null,
+  "kaitan": [],
+  "nota": "Pekeliling ini tentang KBSM, yang telah digantikan oleh KSSM.",
+  "portal": "https://www.moe.gov.my/surat-pekeliling-ikhtisas-bil-72002-pelaksanaan-ma",
+  "pdf": [
+   {
+    "nama": "PDF asal KPM",
+    "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/Surat%20Pekeliling%20Ikhtisas%20Bilangan%207%20Tahun%202002%20-%20Pelaksanaan%20Mata%20Pelajaran%20English%20For%20Science%20and%20Technology%20%28EST%29.pdf"
+   }
+  ]
+ },
+ {
+  "id": "spi-6-2002",
+  "bil": 6,
+  "tahun": 2002,
+  "tajuk": "Penggunaan Kalkulator Saintifik di Sekolah Menengah untuk Pengajaran dan Pembelajaran serta Peperiksaan Kebangsaan",
+  "tarikh": "2002-09-16",
+  "tarikhPortal": "2019-03-20",
+  "ruj": "KP(BS)8591/Jld.XVIII(6)",
+  "status": "penuh",
+  "halaman": 3,
+  "topik": [
+   "Kurikulum",
+   "Pentaksiran & peperiksaan"
+  ],
+  "ringkasan": "Kalkulator saintifik digunakan dalam Matematik dan Matematik Tambahan, serta dibenarkan dalam PMR dan SPM dengan syarat.",
+  "isi": [
+   {
+    "t": "Penggunaan dalam kelas",
+    "b": [
+     "Matematik dan Matematik Tambahan Tingkatan 4 mulai 2002; Matematik Tingkatan 2 mulai 2003. Tidak digunakan di Tingkatan 1."
+    ]
+   },
+   {
+    "t": "Peperiksaan",
+    "b": [
+     "SPM mulai 2003: semua kertas kecuali yang dinyatakan kemudian.",
+     "PMR mulai 2004: semua kertas kecuali Matematik Kertas 2 dan kertas yang dinyatakan kemudian.",
+     "Markah berdasarkan kerja calon. Buku sifir masih dibekalkan."
+    ]
+   },
+   {
+    "t": "Spesifikasi",
+    "b": [
+     "Paparan sekurang-kurangnya 8 digit dengan 2 digit eksponen, dan tidak boleh diprogramkan.",
+     "Boleh menukar darjah dan radian, pecahan dan perpuluhan, serta mempunyai memori."
+    ]
+   }
+  ],
+  "jadual": [],
+  "guru": [
+   "Ajar penggunaan kalkulator mengikut tingkatan yang ditetapkan."
+  ],
+  "sekolah": [
+   "Pastikan setiap murid mempunyai kalkulator mengikut spesifikasi."
+  ],
+  "kuatkuasa": "Berperingkat mulai tahun 2002",
+  "batal": "Pekeliling KP(BS)8591/Jld.XVIII(3) bertarikh 24 Januari 2002, serta dua pekeliling Lembaga Peperiksaan bertarikh 21 Mei 2002 (SPM) dan 18 Jun 2002 (PMR) terbatal.",
+  "kaitan": [],
+  "nota": "PMR telah dimansuhkan. Semak arahan semasa Lembaga Peperiksaan tentang kalkulator.",
+  "portal": "https://www.moe.gov.my/surat-pekeliling-ikhtisas-bil-62002-penggunaan",
+  "pdf": [
+   {
+    "nama": "PDF asal KPM",
+    "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/Surat%20Pekeliling%20Ikhtisas%20Bilangan%206%20Tahun%202002%20-%20Penggunaan%20Kalkulator%20Saintifik%20Di%20Sekolah%20Menengah%20Untuk%20Pengajaran%20dan%20Pembelajaran%20Serta%20Peperiksaan%20Kebangsaan.pdf"
+   }
+  ]
+ },
+ {
+  "id": "spi-2-2002",
+  "bil": 2,
+  "tahun": 2002,
+  "tajuk": "Pelaksanaan Sukatan Pelajaran yang Disemak Semula bagi KBSR dan KBSM",
+  "tarikh": "2002-01-14",
+  "tarikhPortal": "2019-03-20",
+  "ruj": "KP(BS)8591/Jld.XVIII(2)",
+  "status": "penuh",
+  "halaman": 2,
+  "topik": [
+   "Kurikulum"
+  ],
+  "ringkasan": "Sukatan pelajaran KBSR dan KBSM yang disemak semula dilaksanakan berperingkat pada 2002 dan 2003.",
+  "isi": [
+   {
+    "t": "Jadual",
+    "b": [
+     "2002: Sains dan Matematik Teras Tingkatan 1 dan 4; Fizik, Kimia, Biologi dan Matematik Tambahan Tingkatan 4.",
+     "2003: KBSR Tahun 1 dan 4, serta mata pelajaran KBSM lain bagi Tingkatan 1 dan 4."
+    ]
+   },
+   {
+    "t": "Bahan",
+    "b": [
+     "Sukatan pelajaran edisi 2000 dan huraian sukatan edisi 2002."
+    ]
+   }
+  ],
+  "jadual": [],
+  "guru": [
+   "Guna edisi sukatan yang ditetapkan."
+  ],
+  "sekolah": [
+   "Laksanakan mengikut peringkat."
+  ],
+  "kuatkuasa": "Tahun 2002, secara berperingkat",
+  "batal": null,
+  "kaitan": [],
+  "nota": "KBSR dan KBSM telah digantikan oleh KSSR dan KSSM.",
+  "portal": "https://www.moe.gov.my/spi-bil-2-tahun-2002-pelaksanaan-sukatan-pelajaran-bagi-kbsr-kbsm",
+  "pdf": [
+   {
+    "nama": "PDF asal KPM",
+    "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/Surat%20Pekeliling%20Ikhtisas%20Bilangan%202%20Tahun%202002%20-%20Pelaksanaan%20Sukatan%20Pelajaran%20Yang%20Disemak%20Semula%20Bagi%20Kurikulum%20Bersepadu%20Sekolah%20Rendah%20%28KBSR%29%20dan%20Kurikulum%20Bersepadu%20Sekolah%20Menengah%20%28KB.pdf"
    }
   ]
  },
@@ -4642,7 +5368,9 @@
   ],
   "kuatkuasa": "Tidak dinyatakan",
   "batal": null,
-  "kaitan": [],
+  "kaitan": [
+   "spi-7-2003"
+  ],
   "nota": "Semak juga SPI Bil. 7/2003: Kuasa Guru Merotan Murid, yang dikeluarkan kemudian.",
   "portal": "https://www.moe.gov.my/surat-pekeliling-ikhtisas-bilangan-1-tahun-1972-pe",
   "pdf": [
