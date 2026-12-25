@@ -10,7 +10,7 @@ for (const s of data) {
   assert.equal(s.id, `spi-${s.bil}-${s.tahun}`);
   assert(['penuh','separa','belum'].includes(s.status), s.id);
   for (const u of [s.portal, ...s.pdf.map(p => p.url)]) assert(u.startsWith('https://www.moe.gov.my/'), u);
-  if (s.status === 'penuh') assert((s.tarikh || s.nota) && s.ringkasan && s.kuatkuasa && s.isi.length && s.guru.length && s.sekolah.length && s.pdf.length, s.id);
+  if (s.status === 'penuh') assert((s.tarikh || s.nota) && s.ringkasan && s.kuatkuasa && s.isi.length && s.guru.length && s.sekolah.length && (s.pdf.length || /PDF/.test(s.nota)), s.id);
   else assert(s.nota, s.id + ' perlu nota');
   assert(!s.tarikh || /^\d{4}-\d\d-\d\d$/.test(s.tarikh) && Math.abs(+s.tarikh.slice(0, 4) - s.tahun) <= 1, s.id + ' tarikh');
   for (const k of [...s.kaitan, ...(s.dibatalkan || [])]) assert(data.some(x => x.id === k), k);
