@@ -20,7 +20,8 @@ p{margin:0}
 header{background:var(--ungu);padding-block:26px 24px;text-align:center}
 header h1{font-size:clamp(25px,4.4vw,40px);font-weight:800}
 header h1 a{color:var(--ink);text-decoration:none}
-.sinopsis{margin-top:10px;line-height:1.55}
+.petak-sinopsis{margin-top:16px;padding:18px 24px;background:var(--bg);border-radius:12px}
+.sinopsis{font-size:17px;line-height:1.55;text-wrap:balance}
 #liputan{font-size:15px;color:var(--lembut);margin-top:4px;min-height:1.55em}
 
 .cari-jalur{background:var(--hijau-muda);padding-block:22px 18px}
@@ -99,13 +100,20 @@ caption{text-align:start;font-weight:600;font-size:18px;padding-bottom:4px}
 th,td{text-align:start;padding:9px 12px 9px 0;border-bottom:1px solid var(--garis);vertical-align:top}
 th{font-size:14px;color:var(--lembut);font-weight:600}
 tr.jumlah td{font-weight:800}
-.cadang{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px 18px;max-width:none;margin-bottom:18px}
 .cadang a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;background:var(--hijau-tua);color:#fff;font-weight:700;font-size:16px;border-radius:6px;text-decoration:none}
 .cadang a:hover{text-decoration:underline}
-footer{background:var(--hijau);padding-block:26px;font-size:15px;text-align:center}
-footer p:not(.cadang){max-width:72ch;margin:0 auto 8px;text-wrap:balance}#pelawat{font-weight:600}footer p:not(.cadang) a{color:var(--hijau-tua)}
+footer{background:var(--hijau);padding-block:30px 26px;font-size:15px;text-align:center}
+.petak-kaki{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.petak-kaki section{display:flex;flex-direction:column;align-items:center;gap:10px;background:var(--hijau-muda);border-radius:12px;padding:22px 24px}
+.petak-kaki h2{font-size:18px;font-weight:700}
+.petak-kaki p{max-width:52ch;text-wrap:balance}
+.petak-kaki p:last-child{margin-top:auto;min-height:44px;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:0 5px}
+.petak-kaki p:not(.cadang) a{color:var(--hijau-tua);font-weight:600}
+#pelawat{font-weight:600;margin-top:18px}
 @media(max-width:640px){
 #senarai-spi{grid-template-columns:minmax(0,1fr);gap:14px}
+.petak-kaki{grid-template-columns:minmax(0,1fr);gap:14px}.petak-kaki section{padding:18px 16px}
+.petak-sinopsis{padding:14px 16px}.sinopsis{font-size:16px}
 .cip{flex-wrap:nowrap;overflow-x:auto;margin-inline:-16px;padding:4px 16px;scrollbar-width:none}.cip button{flex:none}
 header{padding-block:20px 18px}.cari-jalur{padding-block:16px 12px}
 #kosong{width:104px;padding:0 8px;font-size:15px;line-height:1.25}
@@ -113,4 +121,4 @@ header{padding-block:20px 18px}.cari-jalur{padding-block:16px 12px}
 .halaman{gap:10px;justify-content:space-between}.halaman button{padding:0 14px}.halaman span{font-size:15px;text-align:center}
 .ringkas{font-size:18px}.pdf a{width:100%;justify-content:center}
 td,th{padding-inline-end:8px;font-size:15px}}
-@media print{header,footer a,.balik,.pdf,.cari-jalur,.halaman{display:none}}
+@media print{header,.petak-kaki section:first-child,footer a,.balik,.pdf,.cari-jalur,.halaman{display:none}}
