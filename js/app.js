@@ -59,6 +59,9 @@ const poin = a => `<ul>${a.map(x => `<li>${esc(x)}</li>`).join('')}</ul>`;
 const jadual = j => `<div class="jadual"><table><caption>${esc(j.tajuk)}</caption><thead><tr>${j.lajur.map(x => `<th scope="col">${esc(x)}</th>`).join('')}</tr></thead><tbody>${
   j.baris.map(b => `<tr${b[0] === 'Jumlah' ? ' class="jumlah"' : ''}>${b.map(x => `<td>${esc(x)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
 
+const ikon = d => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
+const IKON = {pdf: ikon('<path d="M14 3H6v18h12V7zM14 3v4h4M9 12h6M9 16h6"/>'), portal: ikon('<path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"/>')};
+
 function butiran(s) {
   const belum = s.status === 'belum', semak = s.status !== 'penuh' ? 'Belum disemak' : 'Tidak dinyatakan';
   const kait = s.kaitan.map(id => data.find(x => x.id === id)).filter(Boolean);
@@ -71,8 +74,8 @@ function butiran(s) {
   ${s.ringkasan ? `<p class="ringkas">${esc(s.ringkasan)}</p>` : ''}
   <dl>${fakta.map(([a, b]) => `<div><dt>${a}</dt><dd>${esc(b)}</dd></div>`).join('')}
   ${kait.length ? `<div><dt>SPI berkaitan</dt><dd>${kait.map(k => `<a href="#${esc(k.id)}">SPI ${nombor(k)}</a>`).join(', ')}</dd></div>` : ''}</dl>
-  <div class="pdf">${s.pdf.map((p, i) => `<a ${i ? '' : 'class="utama" '}href="${pautan(p.url)}" ${LUAR}>Buka ${esc(p.nama)}</a>`).join('')}
-  <a ${s.pdf.length ? '' : 'class="utama" '}href="${pautan(s.portal)}" ${LUAR}>Halaman di portal KPM</a></div>
+  <div class="pdf">${s.pdf.map((p, i) => `<a ${i ? '' : 'class="utama" '}href="${pautan(p.url)}" ${LUAR}>${IKON.pdf}Buka ${esc(p.nama)}</a>`).join('')}
+  <a ${s.pdf.length ? '' : 'class="utama" '}href="${pautan(s.portal)}" ${LUAR}>${IKON.portal}Halaman di portal KPM</a></div>
   <p class="kecil">Ringkasan ini rujukan sahaja. PDF asal KPM kekal muktamad.${s.halaman ? ` Dokumen asal: ${s.halaman} halaman.` : ''}</p>
   ${belum ? '' : `<div class="buat"><section><h3>Tindakan guru</h3>${poin(s.guru)}</section><section><h3>Tindakan sekolah</h3>${poin(s.sekolah)}</section></div>
   <section class="isi"><h3>Isi penting</h3>${s.isi.map(i => `<h4>${esc(i.t)}</h4>${poin(i.b)}`).join('')}${(s.jadual || []).map(jadual).join('')}</section>`}`;

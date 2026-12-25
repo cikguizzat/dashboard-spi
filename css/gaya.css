@@ -20,7 +20,7 @@ p{margin:0}
 header{background:var(--ungu);padding-block:26px 24px;text-align:center}
 header h1{font-size:clamp(25px,4.4vw,40px);font-weight:800}
 header h1 a{color:var(--ink);text-decoration:none}
-.sinopsis{margin:10px auto 0;max-width:68ch;line-height:1.55;text-wrap:balance}
+.sinopsis{margin-top:10px;line-height:1.55}
 #liputan{font-size:15px;color:var(--lembut);margin-top:4px;min-height:1.55em}
 
 .cari-jalur{background:var(--hijau-muda);padding-block:22px 18px}
@@ -78,9 +78,14 @@ mark{background:var(--serlah);color:var(--ink);border-radius:2px;padding-inline:
 .ringkas{font-size:19px;line-height:1.5;max-width:62ch;margin-bottom:24px}
 dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px 28px;margin:0 0 24px;padding-block:18px;border-block:1px solid var(--garis)}
 dt{font-size:14px;color:var(--lembut)}dd{margin:0;font-weight:600;overflow-wrap:break-word}
-.pdf{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:12px}
-.pdf a{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:8px;border:1.5px solid var(--ungu-tua);font-weight:600;text-decoration:none}
-.pdf a.utama{background:var(--ungu);color:var(--ink)}
+/* Butang sumber: satu-satunya butang pekat dan timbul; butang lain kekal pastel dan rata */
+.pdf{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:16px}
+.pdf a{--b:var(--hijau-tua);--t:#234a36;display:inline-flex;align-items:center;gap:10px;min-height:56px;padding:0 24px;border-radius:12px;background:var(--b);color:#fff;font-size:17px;font-weight:700;text-decoration:none;box-shadow:0 5px 0 var(--t),0 10px 18px #463d5c40;transition:transform .12s,box-shadow .12s}
+.pdf a.utama{--b:var(--ungu-tua);--t:#43345f}
+.pdf a svg{width:22px;height:22px;flex:none}
+.pdf a:hover{transform:translateY(-2px);box-shadow:0 7px 0 var(--t),0 14px 22px #463d5c4d}
+.pdf a:active{transform:translateY(4px);box-shadow:0 1px 0 var(--t),0 3px 6px #463d5c40}
+@media(prefers-reduced-motion:reduce){.pdf a{transition:none}}
 .kecil{font-size:14px;color:var(--lembut);max-width:68ch}
 .buat{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px;margin-block:28px}
 .buat section{background:var(--ungu-muda);border-radius:10px;padding:20px}.buat section+section{background:var(--hijau-muda)}.buat section+section h3{color:var(--hijau-tua)}.buat section+section li::marker{color:var(--hijau-tua)}.buat h3{color:var(--ungu-tua)}
@@ -94,8 +99,11 @@ caption{text-align:start;font-weight:600;font-size:18px;padding-bottom:4px}
 th,td{text-align:start;padding:9px 12px 9px 0;border-bottom:1px solid var(--garis);vertical-align:top}
 th{font-size:14px;color:var(--lembut);font-weight:600}
 tr.jumlah td{font-weight:800}
+.cadang{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px 18px;max-width:none;margin-bottom:18px}
+.cadang a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;background:var(--hijau-tua);color:#fff;font-weight:700;font-size:16px;border-radius:6px;text-decoration:none}
+.cadang a:hover{text-decoration:underline}
 footer{background:var(--hijau);padding-block:26px;font-size:15px;text-align:center}
-footer p{max-width:72ch;margin:0 auto 8px;text-wrap:balance}#pelawat{font-weight:600}footer a{color:var(--hijau-tua)}
+footer p:not(.cadang){max-width:72ch;margin:0 auto 8px;text-wrap:balance}#pelawat{font-weight:600}footer p:not(.cadang) a{color:var(--hijau-tua)}
 @media(max-width:640px){
 #senarai-spi{grid-template-columns:minmax(0,1fr);gap:14px}
 .cip{flex-wrap:nowrap;overflow-x:auto;margin-inline:-16px;padding:4px 16px;scrollbar-width:none}.cip button{flex:none}
