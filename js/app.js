@@ -14,7 +14,7 @@ const WARNA = {'Kurikulum':'ungu','Bahasa':'ungu','Pentaksiran & peperiksaan':'u
   'Pendidikan khas':'ros','Pendidikan Islam':'ros','Prasekolah':'ros'};
 const warna = t => 'w-' + (WARNA[t] || 'biru');
 const TAJUK = document.title, SEHALAMAN = 10;
-let data = [], topikAktif = '', skrol = 0, halaman = 1;
+let data = [], topikAktif = '', skrol = 0, halaman = 1, rakDitatal = false;
 
 // Teks penuh setiap SPI, dipecahkan ikut ayat supaya petikan carian boleh ditunjuk
 const ayat = s => [s.tajuk, s.ringkasan, s.nota, s.ruj, s.batal, ...s.topik,
@@ -33,14 +33,15 @@ const mati = s => (s.dibatalkan || []).map(id => data.find(x => x.id === id)).fi
 
 function senarai() {
   const q = perkataan(), th = $('tahun').value;
-  const padan = data.filter(s => (!th || s.tahun === +th) && (!$('sorok').checked || !mati(s).length) &&
+  const semuaTahun = data.filter(s => (!$('sorok').checked || !mati(s).length) &&
     q.every(p => /^\d+\/\d{4}$/.test(p) ? nombor(s) === p : s.cari.includes(p)));
-  const jumpa = topikAktif ? padan.filter(s => s.topik.includes(topikAktif)) : padan;
+  const ikutTopik = a => topikAktif ? a.filter(s => s.topik.includes(topikAktif)) : a;
+  const padan = th ? semuaTahun.filter(s => s.tahun === +th) : semuaTahun, jumpa = ikutTopik([...padan]);
   if ($('susun').value === 'lama') jumpa.reverse();
   const had = Math.max(1, Math.ceil(jumpa.length / SEHALAMAN)); halaman = Math.min(halaman, had);
   const mula = (halaman - 1) * SEHALAMAN, muka = jumpa.slice(mula, mula + SEHALAMAN);
   $('bilangan').textContent = jumpa.length ? `SPI ${mula + 1} hingga ${mula + muka.length} daripada ${jumpa.length}${jumpa.length < data.length ? ' yang sepadan' : ''}` : 'Tiada SPI yang sepadan';
-  lukisTopik(padan); lukisTapis();
+  lukisTopik(padan); lukisTapis(); lukisRak(ikutTopik(semuaTahun), th);
   $('halaman').hidden = had < 2; $('no-halaman').textContent = `Halaman ${halaman} daripada ${had}`;
   $('sebelum').disabled = halaman === 1; $('seterus').disabled = halaman === had;
   $('senarai-spi').innerHTML = muka.map(s => {
@@ -87,8 +88,12 @@ function laluan() {
   if (s && !$('paparan-senarai').hidden) skrol = scrollY;
   $('paparan-senarai').hidden = !!s; $('paparan-butiran').hidden = !s;
   document.title = s ? `SPI ${nombor(s)} – Dashboard SPI` : TAJUK;
+  $('rak').hidden = $('liputan').hidden = !!s;
   if (s) { butiran(s); scrollTo(0, 0); $('paparan-butiran').querySelector('h2').focus({preventScroll:true}); }
-  else { anakPanah(); scrollTo(0, skrol); }
+  else {
+    anakPanah(); scrollTo(0, skrol);
+    if (!rakDitatal) { rakDitatal = true; $('rak').scrollLeft = 1e4; } // telefon: mula dari tahun terbaharu
+  }
 }
 function binaTopik() {
   const kira = {};
@@ -109,6 +114,20 @@ function anakPanah() { // butang kiri dan kanan apabila topik tidak muat sebaris
   const k = $('topik');
   $('topik-kiri').hidden = k.scrollLeft < 4;
   $('topik-kanan').hidden = k.scrollLeft > k.scrollWidth - k.clientWidth - 4;
+}
+// Timbunan surat mengikut tahun: setiap jalur ialah satu SPI, berwarna mengikut topik
+function binaRak() {
+  const tahun = [...new Set(data.map(s => s.tahun))].reverse();
+  $('rak').innerHTML = tahun.map((t, i) => `<button type="button" data-t="${t}" style="--i:${i}"><span class="timbun">${
+    data.filter(s => s.tahun === t).sort((a, b) => warna(a.topik[0]).localeCompare(warna(b.topik[0]))).map(s => `<i class="${warna(s.topik[0])}" data-id="${esc(s.id)}"></i>`).join('')}</span><span class="thn">${t}</span></button>`).join('');
+}
+function lukisRak(padan, th) { // jalur yang tidak sepadan dimalapkan
+  const ada = new Set(padan.map(s => s.id));
+  for (const b of $('rak').children) {
+    let n = 0;
+    for (const j of b.firstElementChild.children) { const ya = ada.has(j.dataset.id); n += ya; j.classList.toggle('malap', !ya); }
+    b.setAttribute('aria-pressed', b.dataset.t === th); b.setAttribute('aria-label', `${b.dataset.t}: ${n} SPI`); b.title = `${n} SPI`;
+  }
 }
 function lukisTapis() {
   const n = [$('susun').value, $('tahun').value, $('sorok').checked].filter(Boolean).length;
@@ -170,6 +189,10 @@ $('kosong').addEventListener('click', () => { // kembali kepada paparan asal
   // Di telefon, jangan buka papan kekunci: fokus pada butang Tapis
   $(matchMedia('(hover:hover)').matches ? 'cari' : 'tapis').focus({preventScroll:true}); $('sejarah').hidden = true;
 });
+$('rak').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  $('tahun').value = $('tahun').value === b.dataset.t ? '' : b.dataset.t; semula();
+});
 $('tapis').addEventListener('click', () => {
   const buka = $('menu-tapis').hidden;
   $('menu-tapis').hidden = !buka; $('tapis').setAttribute('aria-expanded', buka);
@@ -185,7 +208,7 @@ fetch('data/spi.json').then(r => { if (!r.ok) throw Error(r.status); return r.js
   data = d.sort((a, b) => b.tahun - a.tahun || b.bil - a.bil);
   data.forEach(s => { s.ayat = ayat(s); s.cari = [nombor(s), 'spi', ...s.ayat].join(' ').toLowerCase(); });
   $('tahun').insertAdjacentHTML('beforeend', [...new Set(data.map(s => s.tahun))].map(t => `<option>${t}</option>`).join(''));
-  $('liputan').textContent = `${data.length} SPI dari ${data[data.length - 1].tahun} hingga ${data[0].tahun}`;
-  binaTopik(); senarai(); laluan();
+  $('liputan').textContent = `${data.length} SPI dari ${data[data.length - 1].tahun} hingga ${data[0].tahun}. Setiap jalur ialah satu SPI. Tekan tahun untuk melihat SPI tahun itu.`;
+  binaTopik(); binaRak(); senarai(); laluan();
 }).catch(() => { $('bilangan').textContent = 'Senarai tidak dapat dimuatkan. Muat semula halaman ini.'; });
 }

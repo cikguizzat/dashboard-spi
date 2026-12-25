@@ -36,7 +36,7 @@ assert.equal(jumlah('spi-7-2026', 1, 1, m => !/Moral|Arab|tambahan/.test(m)), 48
     await p.route(/fonts\.g/, r => r.abort());
     p.on('pageerror', e => ralat.push(e.message));
     await p.goto(url); await p.waitForSelector('#senarai-spi li a');
-    assert.equal(await p.evaluate(() => { document.documentElement.dataset.theme = matchMedia('(prefers-color-scheme:dark)').matches ? 'dark' : 'light'; return getComputedStyle(document.body).backgroundColor; }), 'rgb(250, 248, 253)', 'tema mesti kekal cerah');
+    assert.equal(await p.evaluate(() => { document.documentElement.dataset.theme = matchMedia('(prefers-color-scheme:dark)').matches ? 'dark' : 'light'; return getComputedStyle(document.body).backgroundColor; }), 'rgb(250, 249, 252)', 'tema mesti kekal cerah');
     const n = () => p.locator('#senarai-spi li a').count(), had = x => Math.min(10, x), jumpa = async () => +(await p.textContent('#bilangan')).match(/daripada (\d+)/)[1];
     const muat = async m => assert(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `${nama} ${m}: terlebih lebar`);
     assert.equal(await n(), 10); assert.equal(await jumpa(), data.length); await muat('senarai');
@@ -68,6 +68,15 @@ assert.equal(jumlah('spi-7-2026', 1, 1, m => !/Moral|Arab|tambahan/.test(m)), 48
     assert.equal(+await p.textContent('#topik .semua span'), await jumpa()); await p.click('#kosong'); assert.equal(await p.inputValue('#tahun'), ''); await p.click('#topik button[data-t="Kurikulum"]'); assert.equal(+await p.textContent('#topik [data-t="Kurikulum"] span'), await jumpa()); assert.equal(+await p.textContent('#topik .semua span'), data.length); await p.click('#topik .semua'); assert.equal(await jumpa(), data.length); await p.click('#topik button[data-t="Kurikulum"]'); assert.equal(await jumpa(), data.filter(s => s.topik.includes('Kurikulum')).length); assert.equal(await n(), had(await jumpa()));
     await p.click('#kosong');
     await p.check('#sorok'); assert.equal(await jumpa(), data.filter(s => !(s.dibatalkan || []).length).length); assert.equal(await n(), had(await jumpa())); await p.click('#kosong');
+    // Timbunan tahun: satu jalur bagi setiap SPI, tekan untuk menapis, tekan lagi untuk batal
+    assert.equal(await p.locator('#rak i').count(), data.length); assert.equal(await p.locator('#rak i.malap').count(), 0);
+    if (w > 1100) for (const lebar of [1366, 1920, w]) { // semua tahun mesti muat tanpa perlu ditatal
+      await p.setViewportSize({width:lebar, height:h});
+      assert(await p.evaluate(() => { const r = document.querySelector('#rak'), k = r.getBoundingClientRect(); r.scrollLeft = 0; return r.lastElementChild.getBoundingClientRect().right <= k.right + 1; }), `tahun terpotong pada ${lebar}`);
+    }
+    await p.click('#rak [data-t="2023"]'); assert.equal(await p.inputValue('#tahun'), '2023'); assert.equal(await jumpa(), data.filter(s => s.tahun === 2023).length);
+    await p.click('#rak [data-t="2023"]'); assert.equal(await jumpa(), data.length);
+    await p.fill('#cari', 'kalkulator'); assert.equal(await p.locator('#rak i:not(.malap)').count(), await jumpa()); await p.click('#kosong');
     // Tapisan dari tengah senarai kembali ke hasil pertama (bar melekat pada skrin lebar)
     if (w > 640) {
       await p.locator('#senarai-spi li').last().scrollIntoViewIfNeeded(); await p.click('#topik button[data-t="Kurikulum"]');
