@@ -4,4 +4,5 @@ Dashboard rujukan tidak rasmi bagi Surat Pekeliling Ikhtisas (SPI). Ringkasan ia
 
 - `data/spi.json`: satu rekod bagi setiap SPI. `status`: `penuh`, `separa` atau `belum` (belum dapat dibaca).
 - `node ujian/semak.js`: semak data dan paparan telefon serta desktop (perlu Playwright).
+- `python3 -I ujian/semak_portal.py`: banding senarai dengan portal KPM dan pilih tiga SPI untuk disemak semula hari itu.
 - Buka secara setempat: `python3 -m http.server`, kemudian http://localhost:8000
