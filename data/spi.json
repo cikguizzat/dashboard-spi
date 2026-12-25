@@ -5215,7 +5215,7 @@
     "b": [
      "Mod 1: kolej Tingkatan Enam dengan pentadbiran sendiri, sekurang-kurangnya 12 kelas.",
      "Mod 2: di sekolah sedia ada, blok berasingan, di bawah pentadbiran pengetua sedia ada, sekurang-kurangnya 12 kelas.",
-     "Mod 3: kurang daripada 12 kelas."
+     "Mod 3: di sekolah sedia ada, di bawah pentadbiran pengetua sedia ada, kurang daripada 12 kelas."
     ]
    },
    {
@@ -10529,7 +10529,7 @@
   ],
   "jadual": [],
   "guru": [
-   "Maklumkan kejadian tidak diingini kepada pentadbir dengan segera."
+   "Tiada tindakan khusus untuk guru biasa dinyatakan. Tugas melapor diberi kepada pengetua, guru besar atau guru penolong kanan."
   ],
   "sekolah": [
    "Laporkan kejadian serta-merta kepada PPD, JPN dan KPM."
