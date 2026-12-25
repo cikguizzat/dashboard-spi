@@ -701,12 +701,12 @@
   "bil": 2,
   "tahun": 2026,
   "tajuk": "Panduan Literasi Kecerdasan Buatan (AI) Kementerian Pendidikan",
-  "tarikh": null,
+  "tarikh": "2026-05-08",
   "tarikhPortal": "2026-05-13",
-  "ruj": null,
-  "status": "separa",
+  "ruj": "KPM.100-1/3/1 JLD10(97)",
+  "status": "penuh",
   "halaman": 86,
-  "nota": "Surat SPI belum dapat dimuat turun kerana portal KPM menyekat permintaan automatik. Ringkasan ini dibuat daripada buku panduannya sahaja (86 halaman). Tarikh surat, nombor rujukan, tarikh kuat kuasa dan pembatalan belum disemak.",
+  "nota": "Surat SPI 4 halaman, buku panduan 86 halaman. Panduan diluluskan dalam Mesyuarat Profesional KPM Bil. 2/2026 pada 26 Februari 2026. Surat ini tidak menyatakan SPI yang dibatalkan.",
   "topik": [
    "Teknologi & AI"
   ],
@@ -718,6 +718,16 @@
      "Terpakai kepada semua institusi pendidikan KPM; institusi swasta digalakkan.",
      "Empat domain: Tadbir Urus AI, Pengajaran dan Pembelajaran, Pembelajaran Sepanjang Hayat, Etika AI.",
      "Enam amalan: memahami, menilai secara kritis, menggunakan alatan, mengurus aliran kerja, mencipta dan berinovasi."
+    ]
+   },
+   {
+    "t": "Peranan setiap pihak",
+    "b": [
+     "Pemimpin: pastikan pematuhan dan bina kapasiti.",
+     "Pendidik: gunakan AI sebagai alat bantu, bukan pengganti tugas hakiki guru.",
+     "Murid: gunakan AI secara beretika dan jujur dalam kerja akademik.",
+     "Ibu bapa dan komuniti: pantau penggunaan dan lindungi data.",
+     "Pegawai KPM, JPN dan PPD: selaraskan dasar dan beri sokongan."
     ]
    },
    {
@@ -769,8 +779,8 @@
    "Patuhi PDPA dan Polisi Keselamatan Siber; kedua-duanya mandatori.",
    "Pantau keselamatan alatan AI dan urus sumber bersama Jawatankuasa Sumber dan Teknologi Pendidikan."
   ],
-  "kuatkuasa": "Belum disemak",
-  "batal": "Belum disemak",
+  "kuatkuasa": "Serta-merta mulai tarikh surat (8 Mei 2026).",
+  "batal": null,
   "kaitan": [],
   "portal": "https://www.moe.gov.my/surat-pekeliling-ikhtisas-kpm-ai",
   "pdf": [
@@ -782,7 +792,8 @@
     "nama": "PDF buku panduan",
     "url": "https://www.moe.gov.my/storage/files/shares/pengumuman/2026/BUKU%20PANDUAN%20LITERASI%20KECERDASAN%20BUATAN%20AI%209.6.26.pdf"
    }
-  ]
+  ],
+  "jadual": []
  },
  {
   "id": "spi-1-2026",
@@ -1277,9 +1288,14 @@
   "kuatkuasa": "Serta-merta mulai tarikh SPI dikeluarkan",
   "batal": "SPI Bil. 4/2018: Garis Panduan Mengurus Murid Berisiko Cicir di Sekolah (31 Mei 2018) dibatalkan.",
   "kaitan": [],
-  "nota": "Diringkaskan daripada PDF yang dimuat turun terus dari portal KPM. Hari pada tarikh surat ditulis tangan dan kurang jelas; dibaca sebagai 24 Mac 2025.",
+  "nota": "Hari pada tarikh surat ditulis tangan dan kurang jelas; dibaca sebagai 24 Mac 2025.",
   "portal": "https://www.moe.gov.my/surat-pekeliling-ikhtisas-kpm-bil4-tahun-2025",
-  "pdf": []
+  "pdf": [
+   {
+    "nama": "PDF asal KPM",
+    "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/ikhtisas/2025/SPI%20KPM%20BIL.%204%20Tahun%202025%20GARIS%20PANDUAN%20SiPKPM%20DAN%20MENGURUS%20MURID%20BERISIKO%20CICIR%20DAN%20MURID%20CICIR%20DI%20SEKOLAH%20(1)%20(1).pdf"
+   }
+  ]
  },
  {
   "id": "spi-3-2025",
@@ -2532,9 +2548,14 @@
    "spi-5-2002",
    "spi-12-2000"
   ],
-  "nota": "Diringkaskan daripada PDF yang dimuat turun terus dari portal KPM. Buka halaman portal untuk mendapatkan PDF asal.",
+  "nota": null,
   "portal": "https://www.moe.gov.my/spi-kpm-bil-9-tahun-2023-garis-panduan-lawata",
-  "pdf": []
+  "pdf": [
+   {
+    "nama": "PDF asal KPM",
+    "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/ikhtisas/2023/SPI%20KPM%20Bilangan%209%20Tahun%202023%20Garis%20Panduan%20Lawatan%20Murid%20Sekolah%20Bawah%20Kementerian%20Pendidikan%20Malaysia%20Mulai%20Tahun%202023.pdf"
+   }
+  ]
  },
  {
   "id": "spi-8-2023",
@@ -3044,46 +3065,85 @@
   "kuatkuasa": "Serta-merta mulai tarikh surat (9 Januari 2023).",
   "batal": null,
   "kaitan": [],
-  "nota": "Portal KPM menyekat muat turun automatik. Ringkasan ini dibuat daripada salinan surat asal di laman SK Kangkong, bukan portal KPM.",
+  "nota": "Belum disahkan dengan PDF KPM. Pautan PDF di portal KPM rosak (disemak 25 Disember 2026). Ringkasan ini dibuat daripada salinan surat di laman sebuah sekolah.",
   "portal": "https://www.moe.gov.my/spi-kpm-bil1-tahun-2023-pelaksanaan-kerangka-kurik",
-  "pdf": [
-   {
-    "nama": "salinan surat di Google Drive",
-    "url": "https://drive.google.com/file/d/1hkZFEJzFCp8bXccpt5u_bSQKPYuH77J-/view"
-   },
-   {
-    "nama": "PDF asal KPM",
-    "url": "https://www.moe.gov.my/storage/files/shares/tmp/SPI%20Bilangan%201%20Tahun%202023%20Pelaksanaan%20Kerangka%20Kurikulum%20Bi%20Lepas%20Menengah%20Di%20Institusi%20Lepas%20Menengah%20KPM%20Mulai%20Tahun%202023.pdf?_t=1686283972"
-   }
-  ]
+  "pdf": [],
+  "belumSah": true
  },
  {
   "id": "spi-7-2022",
   "bil": 7,
   "tahun": 2022,
   "tajuk": "Penggunaan Kod Baharu Penulisan Al-Quran Braille Standard Malaysia bagi MBPK Ketidakupayaan Penglihatan Secara Berperingkat Mulai Tahun 2023",
-  "tarikh": null,
+  "tarikh": "2022-12-09",
   "tarikhPortal": "2022-12-22",
-  "ruj": null,
-  "status": "belum",
-  "halaman": null,
+  "ruj": "KPM.100-1/3/1 Jld. 8 (13)",
+  "status": "penuh",
+  "halaman": 4,
   "topik": [
    "Pendidikan khas",
    "Pendidikan Islam"
   ],
-  "ringkasan": "SPI ini belum dapat dibaca kerana PDF tidak dapat dimuat turun.",
-  "isi": [],
-  "jadual": [],
-  "guru": [],
-  "sekolah": [],
-  "kuatkuasa": null,
+  "ringkasan": "Kod baharu penulisan Al-Quran Braille Standard Malaysia (AQSM) digunakan secara berperingkat dalam PdP, pentaksiran dan peperiksaan awam bagi murid ketidakupayaan penglihatan.",
+  "isi": [
+   {
+    "t": "Kod baharu",
+    "b": [
+     "10 kod tambahan tanda baca dan 5 penambahbaikan kod.",
+     "Dibangunkan bersama PERTIS dan Kementerian Dalam Negeri (KDN).",
+     "Diluluskan dalam Mesyuarat Profesional KPM Bil. 15/2022 pada 10 Mei 2022."
+    ]
+   },
+   {
+    "t": "Penggunaan",
+    "b": [
+     "Untuk PdP, pentaksiran dan peperiksaan awam.",
+     "Dibaca bersama Garis Panduan Penulisan Al-Quran Braille Standard Malaysia terbitan KDN."
+    ]
+   }
+  ],
+  "jadual": [
+   {
+    "tajuk": "Pelaksanaan berperingkat",
+    "lajur": [
+     "Tahun",
+     "Kumpulan murid"
+    ],
+    "baris": [
+     [
+      "2023",
+      "Tahun 1 hingga 3, Tingkatan 1 dan 4"
+     ],
+     [
+      "2024",
+      "Tahun 1 hingga 4, Tingkatan 1, 2, 4 dan 5, serta calon SPM"
+     ],
+     [
+      "2025",
+      "Tahun 1 hingga 5, Tingkatan 1 hingga 6 (Semester 1)"
+     ],
+     [
+      "2026",
+      "Tahun 1 hingga 6, Tingkatan 1 hingga 6 (Semester 1, 2 dan 3), serta STAM dan STPM"
+     ]
+    ]
+   }
+  ],
+  "guru": [
+   "Guna kod baharu semasa mengajar dan mentaksir murid ketidakupayaan penglihatan, mengikut jadual pelaksanaan."
+  ],
+  "sekolah": [
+   "Laksanakan kod baharu mengikut tahun dan tingkatan dalam jadual.",
+   "Rujuk garis panduan KDN bersama surat ini."
+  ],
+  "kuatkuasa": "Hari pertama Kalendar Akademik 2023/2024.",
   "batal": null,
   "kaitan": [],
-  "nota": "Portal KPM menyekat muat turun automatik bagi SPI ini selepas dua cubaan, jadi isinya belum dibaca. Buka halaman KPM untuk membaca PDF asal.",
+  "nota": null,
   "portal": "https://www.moe.gov.my/spi-kpm-bil-7-tahun-2022-penggunaan-kod-baharu-pen",
   "pdf": [
    {
-    "nama": "Pautan PDF",
+    "nama": "PDF asal KPM",
     "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/ikhtisas/2022/SPI%20KPM%20Bil.%207%20Tahun%202022%20Penggunaan%20Kod%20Baharu%20Penulisan%20Al-Quran%20Braille%20Standard%20Malaysia%20Bagi%20MBPK%20Ketidakupayaan%20Penglihatan%20Secara%20Berperingkat%20Mulai%20Tahun%202023.pdf"
    }
   ]
@@ -3218,12 +3278,12 @@
    "spi-2-2023",
    "spi-5-2025"
   ],
-  "nota": "Portal KPM menyekat muat turun automatik. Ringkasan ini dibuat daripada salinan surat asal di laman SK Kulai 1, bukan portal KPM.",
+  "nota": null,
   "portal": "https://www.moe.gov.my/spi-kpm-bil5-tahun-2022-pelaksanaan-penandaan-opsy",
   "pdf": [
    {
-    "nama": "salinan surat di Google Drive",
-    "url": "https://drive.google.com/file/d/1ViTXMMWMEhNimP2s6g-qFUFuaPC0glqp/view"
+    "nama": "PDF asal KPM",
+    "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/ikhtisas/2022/SPI%20Bil.%205%20Tahun%202022%20Pelaksanaan%20Penandaan%20Opsyen%20Mata%20Pelajaran%20Guru%20Bagi%20Sekolah%20Bawah%20KPM.pdf"
    }
   ]
  },
@@ -3413,12 +3473,12 @@
   "kuatkuasa": "Serta-merta mulai tarikh surat (14 Mac 2022). Peraturan pindaan, P.U.(A) 417/2021, berkuat kuasa mulai 18 Mac 2020.",
   "batal": null,
   "kaitan": [],
-  "nota": "Portal KPM menyekat muat turun automatik. Ringkasan ini dibuat daripada salinan surat asal di laman SK Kulai 1, bukan portal KPM. Surat ini tidak menyatakan SPI yang dibatalkan.",
+  "nota": "Surat ini tidak menyatakan SPI yang dibatalkan.",
   "portal": "https://www.moe.gov.my/spi-kpm-bil-2-tahun-2022-garis-panduan-pelaksanaan",
   "pdf": [
    {
-    "nama": "salinan surat di Google Drive",
-    "url": "https://drive.google.com/file/d/16Db3p3JF7J-OtyoX6whEaDBbYvIWKFYI/view"
+    "nama": "PDF asal KPM",
+    "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/ikhtisas/2022/SPI%20KPM%20Bil.%202%20Tahun%202022%20Garis%20Panduan%20Pelaksanaan%20Peraturan-Peraturan%20Pendidikan%20%28Penggal%2C%20Hari%20Dan%20Cuti%20Sekolah%29%201998%20%28Pindaan%29%202021%20%281%29.pdf"
    }
   ]
  },
@@ -3625,25 +3685,69 @@
   "bil": 8,
   "tahun": 2021,
   "tajuk": "Peralihan Penggunaan Kod British Braille Primer kepada Kod Unified English Braille bagi MBK Kurang Upaya Penglihatan",
-  "tarikh": null,
+  "tarikh": "2021-11-12",
   "tarikhPortal": "2021-11-12",
-  "ruj": null,
-  "status": "belum",
-  "halaman": null,
+  "ruj": "KPM.100-1/3/1 Jld. 6 (92)",
+  "status": "penuh",
+  "halaman": 4,
   "topik": [
    "Pendidikan khas"
   ],
-  "ringkasan": "SPI ini belum dapat dibaca kerana PDF tidak dapat dimuat turun.",
-  "isi": [],
-  "jadual": [],
-  "guru": [],
-  "sekolah": [],
-  "kuatkuasa": null,
+  "ringkasan": "Kod British Braille Primer (BBP) digantikan secara berperingkat dengan kod Unified English Braille (UEB) mulai 2022.",
+  "isi": [
+   {
+    "t": "Peralihan kod",
+    "b": [
+     "UEB menggantikan BBP bagi murid kurang upaya penglihatan.",
+     "Diluluskan dalam Mesyuarat Profesional KPM Bil. 20/2021 pada 1 Jun 2021.",
+     "Rujukan: Guidelines for Technical Material 2014 oleh International Council on English Braille (ICEB)."
+    ]
+   }
+  ],
+  "jadual": [
+   {
+    "tajuk": "Pelaksanaan berperingkat",
+    "lajur": [
+     "Tahun",
+     "Kumpulan murid"
+    ],
+    "baris": [
+     [
+      "2022",
+      "Tahun 1 hingga 6 dan Tingkatan 1 hingga 3"
+     ],
+     [
+      "2023",
+      "Tingkatan 4"
+     ],
+     [
+      "2024",
+      "Tingkatan 5 dan calon SPM"
+     ],
+     [
+      "2026",
+      "Tingkatan 6 mulai Semester 1 dan calon STPM"
+     ]
+    ]
+   }
+  ],
+  "guru": [
+   "Guna kod UEB dalam PdP mengikut jadual peralihan."
+  ],
+  "sekolah": [
+   "Laksanakan peralihan kepada UEB mengikut tahun dan tingkatan dalam jadual."
+  ],
+  "kuatkuasa": "Hari pertama takwim persekolahan 2022.",
   "batal": null,
   "kaitan": [],
-  "nota": "Portal KPM menyekat muat turun automatik bagi SPI ini selepas dua cubaan, jadi isinya belum dibaca. Buka halaman KPM untuk membaca PDF asal.",
+  "nota": null,
   "portal": "https://www.moe.gov.my/spi-kpm-bil8-tahun-2021-peralihan-penggunaan-kod-b",
-  "pdf": []
+  "pdf": [
+   {
+    "nama": "PDF asal KPM",
+    "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/ikhtisas/2021/SPI%20Bilangan%208%20Tahun%202021%20Peralihan%20Penggunaan%20Kod%20British%20Braille%20Primer%20Kepada%20Kod%20Unified%20English%20Braille%20Bagi%20MBK%20Kurang%20Upaya%20Penglihatan.pdf"
+   }
+  ]
  },
  {
   "id": "spi-7-2021",
@@ -3739,7 +3843,7 @@
   "kuatkuasa": "1 Januari 2022.",
   "batal": "SPI Bil. 3/1975: Panduan Bagi Pertukaran Guru-Guru (9 Mei 1975) dan SPI Bil. 1/1978: Tarikh Bagi Pertukaran Guru-Guru (21 Mac 1978) dibatalkan.",
   "kaitan": [],
-  "nota": "Portal KPM menyekat muat turun automatik. Ringkasan ini dibuat daripada salinan surat asal di Scribd, bukan portal KPM. Salinan itu ialah teks imbasan. Hari pada tarikh surat ditulis tangan dan dibaca daripada surat iringan JPN Sabah serta tarikh portal (23 September 2021). Semak PDF asal KPM sebelum membuat permohonan.",
+  "nota": null,
   "portal": "https://www.moe.gov.my/spi-kpm-bil7-tahun-2021-pelaksanaan-permohonan-per",
   "pdf": [
    {
@@ -3859,13 +3963,9 @@
   "kuatkuasa": "Serta-merta mulai tarikh surat (21 Julai 2021).",
   "batal": "Surat Siaran KPM Bil. 9/2015: Pengisian Data Menerusi Instrumen SKPK Tahun 2015 (1 Julai 2015) dibatalkan.",
   "kaitan": [],
-  "nota": "Portal KPM menyekat muat turun automatik. Ringkasan ini dibuat daripada salinan surat asal di laman Unit Prasekolah JPN Perak, bukan portal KPM.",
+  "nota": null,
   "portal": "https://www.moe.gov.my/spi-kpm-bil5-tahun-2021-pelaksanaan-standard-kuali",
   "pdf": [
-   {
-    "nama": "salinan surat di Google Drive",
-    "url": "https://drive.google.com/file/d/1PybunF3PvpmwicffLnqxbMZ7ZUMsZMun/view"
-   },
    {
     "nama": "PDF asal KPM",
     "url": "https://www.moe.gov.my/storage/files/shares/SPI%20Bil%205%202021%20Garis%20Panduan%20Pelaksanaan%20Standard%20Kualiti%20Prasekolah%202.0.pdf"
@@ -4009,27 +4109,113 @@
   "bil": 2,
   "tahun": 2021,
   "tajuk": "Panduan Pelaksanaan Program Pembangunan Guru Baharu 2.0",
-  "tarikh": null,
+  "tarikh": "2021-05-31",
   "tarikhPortal": "2021-05-31",
-  "ruj": null,
-  "status": "belum",
-  "halaman": null,
+  "ruj": "KPM.100-1/3/1 Jld. 6 (14)",
+  "status": "penuh",
+  "halaman": 77,
   "topik": [
    "Pembangunan guru"
   ],
-  "ringkasan": "SPI ini belum dapat dibaca kerana PDF tidak dapat dimuat turun.",
-  "isi": [],
-  "jadual": [],
-  "guru": [],
-  "sekolah": [],
-  "kuatkuasa": null,
-  "batal": null,
+  "ringkasan": "Program Pembangunan Guru Baharu (PPGB) 2.0 wajib diikuti semua guru baharu, termasuk guru interim dan kontrak. Tempohnya satu tahun, dengan bimbingan mentor.",
+  "isi": [
+   {
+    "t": "Tiga fasa",
+    "b": [
+     "Orientasi: bulan 1 hingga 3.",
+     "Pembangunan Profesionalisme: bulan 4 hingga 6.",
+     "Pengembangan: bulan 7 hingga 12.",
+     "Jika belum mencapai tahap, tempoh boleh disambung enam bulan hingga dua tahun. Tempoh maksimum tiga tahun."
+    ]
+   },
+   {
+    "t": "Mentor",
+    "b": [
+     "Dilantik secara bertulis. Surat dikeluarkan sekurang-kurangnya satu minggu selepas guru lapor diri.",
+     "Satu mentor bagi seorang guru baharu, dengan pengalaman melebihi lima tahun.",
+     "Pementoran sekurang-kurangnya dua waktu seminggu, direkod dalam buku log.",
+     "Penilaian dibuat pada bulan ke-6 dan ke-12."
+    ]
+   },
+   {
+    "t": "Penilaian",
+    "b": [
+     "Pengetahuan 30%, kemahiran 30% dan nilai profesional 40%.",
+     "Guru yang selesai menerima sijil dan 10 mata kredit MyPPB."
+    ]
+   },
+   {
+    "t": "Portfolio",
+    "b": [
+     "Wajib, mengandungi tujuh bahagian. Salinan digital dibenarkan.",
+     "Bahagian 1, 2, 4 dan 5 siap pada bulan ke-3. Bahagian 3, 6 dan 7 siap pada bulan ke-12."
+    ]
+   },
+   {
+    "t": "Soalan lazim",
+    "b": [
+     "Tiada tindakan tatatertib jika portfolio tidak siap.",
+     "Bukan syarat pengesahan jawatan, tetapi menjadi eviden utama.",
+     "Cuti sakit atau bersalin: program boleh disambung.",
+     "Tiada tuntutan perbelanjaan, dan dokumen tidak perlu dihantar ke PPD atau JPN."
+    ]
+   },
+   {
+    "t": "Pemantauan",
+    "b": [
+     "PPD atau JPN memantau sekurang-kurangnya dua kali setahun, dengan kunjung bantu tiga kali mengikut fasa."
+    ]
+   }
+  ],
+  "jadual": [
+   {
+    "tajuk": "Tahap pencapaian",
+    "lajur": [
+     "Markah",
+     "Tahap"
+    ],
+    "baris": [
+     [
+      "90 hingga 100",
+      "Cemerlang"
+     ],
+     [
+      "80 hingga 89.9",
+      "Baik"
+     ],
+     [
+      "60 hingga 79.9",
+      "Sederhana"
+     ],
+     [
+      "50 hingga 59.9",
+      "Kurang Memuaskan"
+     ],
+     [
+      "49.9 ke bawah",
+      "Lemah"
+     ]
+    ]
+   }
+  ],
+  "guru": [
+   "Guru baharu: sediakan portfolio dan serahkan kepada pentadbir pada bulan ke-12.",
+   "Guru baharu: buat penilaian kendiri menggunakan SGM 2.0 dan SKPM.",
+   "Mentor: bimbing guru baharu, termasuk kajian tindakan, dan isi buku log."
+  ],
+  "sekolah": [
+   "Bentuk jawatankuasa dan lantik mentor secara bertulis.",
+   "Pantau PdP guru baharu.",
+   "Buat perakuan pengesahan jawatan kepada SPP."
+  ],
+  "kuatkuasa": "Serta-merta mulai tarikh surat (31 Mei 2021).",
+  "batal": "Surat Siaran KPM Bil. 21/2012 (21 Jun 2012) dibatalkan.",
   "kaitan": [],
-  "nota": "Portal KPM menyekat muat turun automatik bagi SPI ini selepas dua cubaan, jadi isinya belum dibaca. Buka halaman KPM untuk membaca PDF asal.",
+  "nota": "Diluluskan dalam Mesyuarat Profesional KPM Bil. 10/2021 pada 16 Mac 2021. Muka surat 54 hingga 62 buku panduan (contoh sijil, bibliografi dan senarai editor) tidak diringkaskan.",
   "portal": "https://www.moe.gov.my/spi-kpm-bil2-tahun-2021-panduan-pelaksanaan-progra",
   "pdf": [
    {
-    "nama": "Pautan PDF",
+    "nama": "PDF asal KPM",
     "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/ikhtisas/2021/SPI%20BILANGAN%202%20TAHUN%202021%20Panduan%20Pelaksanaan%20Program%20Pembangunan%20Guru%20Baharu%202.0.pdf"
    }
   ]
@@ -4211,13 +4397,9 @@
    "spi-8-2018",
    "spi-7-2019"
   ],
-  "nota": "Portal KPM menyekat muat turun automatik. Ringkasan ini dibuat daripada salinan surat asal di laman Google Sites Unit Kurikulum sebuah sekolah, bukan portal KPM.",
+  "nota": null,
   "portal": "https://www.moe.gov.my/spi-bil3-tahun-2020-penambahbaikan-garis-panduan-p",
   "pdf": [
-   {
-    "nama": "salinan surat di Google Drive",
-    "url": "https://drive.google.com/file/d/1M9mFryP5VHrGj4qtvOS5AYim0CrIFpeT/view"
-   },
    {
     "nama": "PDF asal KPM",
     "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/ikhtisas/2020/SPI%20BILANGAN%203%20TAHUN%202020%20PENAMBAHBAIKAN%20GARIS%20PANDUAN%20PELAKSANAAN%20DUAL%20LANGUAGE%20PROGRAMME%20KEMENTERIAN%20PENDIDIKAN%20MALAYSIA%20TAHUN%202021.pdf?_t=1686283890"
@@ -4998,12 +5180,12 @@
   "kuatkuasa": "Mulai tarikh surat (29 Mac 2018).",
   "batal": null,
   "kaitan": [],
-  "nota": "Portal KPM menyekat muat turun automatik. Ringkasan ini dibuat daripada salinan surat asal di laman Google Sites sebuah sekolah, bukan portal KPM. Perkara 10.0 hingga 11.5 garis panduan tiada dalam salinan yang disemak, jadi bahagian itu tidak diringkaskan. Surat ini tidak menyatakan SPI yang dibatalkan.",
+  "nota": "PDF rasmi KPM tidak mengandungi perkara 10.0 hingga 11.5 garis panduan, jadi bahagian itu tidak diringkaskan. Surat ini tidak menyatakan SPI yang dibatalkan.",
   "portal": "https://www.moe.gov.my/spi-kpm-bil2-tahun-2018-garis-panduan-pelaksanaan-",
   "pdf": [
    {
-    "nama": "salinan surat di Google Drive",
-    "url": "https://drive.google.com/file/d/1s_onxR30kdgCeCqmLkFAANoJFP1qjrFm/view"
+    "nama": "PDF asal KPM",
+    "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/ikhtisas/2018/SPI%20KPM%20BIL%202%202018.pdf"
    }
   ]
  },
@@ -5012,27 +5194,58 @@
   "bil": 7,
   "tahun": 2017,
   "tajuk": "Garis Panduan dan Prosedur Operasi Standard Pemusatan Tingkatan Enam",
-  "tarikh": null,
+  "tarikh": "2017-08-21",
   "tarikhPortal": "2017-08-21",
-  "ruj": null,
-  "status": "belum",
-  "halaman": null,
+  "ruj": "KPM.100-1/7/2 Jld. 4 (4)",
+  "status": "penuh",
+  "halaman": 31,
   "topik": [
    "Pengurusan sekolah"
   ],
-  "ringkasan": "SPI ini belum dapat dibaca kerana PDF tidak dapat dimuat turun.",
-  "isi": [],
+  "ringkasan": "Garis panduan dan prosedur memusatkan Tingkatan Enam ke dalam tiga mod, serta langkah yang perlu diambil sebelum dan selepas pemusatan.",
+  "isi": [
+   {
+    "t": "Tiga mod",
+    "b": [
+     "Mod 1: kolej Tingkatan Enam dengan pentadbiran sendiri, sekurang-kurangnya 12 kelas.",
+     "Mod 2: di sekolah sedia ada, blok berasingan, di bawah pentadbiran pengetua sedia ada, sekurang-kurangnya 12 kelas.",
+     "Mod 3: kurang daripada 12 kelas."
+    ]
+   },
+   {
+    "t": "Sebelum pemusatan",
+    "b": [
+     "Libat urus dengan ibu bapa, murid, PIBG, alumni dan komuniti.",
+     "Pakej mata pelajaran mengikut guru sedia ada.",
+     "Kelulusan di mesyuarat peringkat negeri, kemudian KPM.",
+     "Tukar guna premis mengikut Akta 550."
+    ]
+   },
+   {
+    "t": "Pelaksanaan",
+    "b": [
+     "JPN menyediakan pelan lima tahun dan membida peruntukan.",
+     "Urusan meliputi pertukaran guru dan murid, bantuan per kapita, aset dan pusat peperiksaan MPM.",
+     "Pemantauan berkala oleh BPSH, JPN dan PPD."
+    ]
+   }
+  ],
   "jadual": [],
-  "guru": [],
-  "sekolah": [],
-  "kuatkuasa": null,
+  "guru": [
+   "Guru Tingkatan Enam yang terlibat: surat arahan pertukaran diterima sebelum penempatan."
+  ],
+  "sekolah": [
+   "Jalankan libat urus dengan semua pihak sebelum pemusatan.",
+   "Uruskan pertukaran murid, aset dan pusat peperiksaan mengikut prosedur."
+  ],
+  "kuatkuasa": "Mulai tarikh surat (21 Ogos 2017).",
   "batal": null,
   "kaitan": [],
-  "nota": "Portal KPM menyekat muat turun automatik bagi SPI ini selepas dua cubaan, jadi isinya belum dibaca. Buka halaman KPM untuk membaca PDF asal.",
+  "nota": "Surat ini tidak menyatakan SPI yang dibatalkan.",
   "portal": "https://www.moe.gov.my/spi-kpm-bill-7-tahun-2017-garis-panduan-dan-prosed",
   "pdf": [
    {
-    "nama": "Pautan PDF",
+    "nama": "PDF asal KPM",
     "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/ikhtisas/2017/SPI_BIL_7.pdf?_t=1686283894"
    }
   ]
@@ -5178,12 +5391,12 @@
    "spi-4-2017",
    "spi-11-2007"
   ],
-  "nota": "Ringkasan ini dibuat daripada salinan imbasan surat asal di portal SPBT Kuala Lumpur (Google Sites moe.gov.my).",
+  "nota": null,
   "portal": "https://www.moe.gov.my/spi-kpm-bil5-tahun-2017-dasar-pinjaman-buku-teks-k",
   "pdf": [
    {
-    "nama": "salinan di portal SPBT Kuala Lumpur",
-    "url": "https://drive.google.com/file/d/1KWGcMHyoxWc0ZqpshjB2jORnHLQXy3yN/view"
+    "nama": "PDF asal KPM",
+    "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/ikhtisas/2017/SPI%20BIL%205-new.pdf"
    }
   ]
  },
@@ -5265,14 +5478,10 @@
   "kaitan": [
    "spi-5-2017"
   ],
-  "nota": "Pautan PDF pada portal KPM membuka dokumen lain. Ringkasan ini dibuat daripada salinan imbasan surat asal di portal SPBT Kuala Lumpur (Google Sites moe.gov.my).",
-  "portal": "https://www.moe.gov.my/spi-bil-4- tahun-2017",
-  "pdf": [
-   {
-    "nama": "salinan di portal SPBT Kuala Lumpur",
-    "url": "https://drive.google.com/file/d/1wZaT4WJdkvaBpjl50QoAr5AHrSNzGgKk/view"
-   }
-  ]
+  "nota": "Belum disahkan dengan PDF KPM. Halaman SPI ini di portal KPM rosak (disemak 25 Disember 2026), jadi pautan di bawah membuka senarai pekeliling KPM. Ringkasan ini dibuat daripada salinan surat di portal SPBT Kuala Lumpur.",
+  "portal": "https://www.moe.gov.my/pekeliling",
+  "pdf": [],
+  "belumSah": true
  },
  {
   "id": "spi-3-2017",
@@ -5394,14 +5603,10 @@
   "kuatkuasa": "Pada tarikh surat dikeluarkan (21 Februari 2017). Penggunaan kad dimansuhkan mulai 1 Januari 2017.",
   "batal": "SPI Bil. 9/1978: Kad Rekod Persekolahan (Pupil's Cumulative Record Card) (7 Julai 1978) dimansuhkan.",
   "kaitan": [],
-  "nota": "PDF pada portal KPM rosak. Ringkasan ini dibuat daripada gambar penuh surat asal (3 halaman) yang disiarkan di laman Cikgu Share, bukan laman rasmi KPM.",
+  "nota": "Belum disahkan dengan PDF KPM. Pautan PDF di portal KPM rosak (disemak 25 Disember 2026). Ringkasan ini dibuat daripada gambar surat di laman bukan KPM.",
   "portal": "https://www.moe.gov.my/spi-kpm-bil1-tahun-2017-pemansuhan-kad-rekod-perse",
-  "pdf": [
-   {
-    "nama": "salinan surat di Cikgu Share",
-    "url": "https://www.cikgushare.my/2017/02/kad-rekod-persekolahan-001r-kad-001m.html"
-   }
-  ]
+  "pdf": [],
+  "belumSah": true
  },
  {
   "id": "spi-5-2016",
@@ -5959,12 +6164,12 @@
    "spi-9-1991",
    "spi-3-1991"
   ],
-  "nota": "Portal KPM menyekat muat turun automatik. Ringkasan ini dibuat daripada salinan surat asal di Google Drive yang dikongsi laman sekolah, bukan portal KPM.",
+  "nota": null,
   "portal": "https://www.moe.gov.my/surat-pekeliling-ikhtisas-bilangan-3-tahun-2008-me",
   "pdf": [
    {
-    "nama": "salinan surat di Google Drive",
-    "url": "https://drive.google.com/file/d/1sND-CHy6lv4jM-x19fFhs9ofWiUcKz1P/view"
+    "nama": "PDF asal KPM",
+    "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/Surat%20Pekeliling%20Ikhtisas%20Bilangan%203%20Tahun%202008%20-%20Mengundang%20Orang-Orang%20Kenamaan%20ke%20Upacara%20Sekolah%20dan%20Penggunaan%20Premis%20Sekolah%20Oleh%20Pihak%20Luar.pdf"
    }
   ],
   "dibatalkan": [
@@ -5976,28 +6181,44 @@
   "bil": 2,
   "tahun": 2008,
   "tajuk": "Pertukaran Status Mata Pelajaran English for Science and Technology (EST)",
-  "tarikh": null,
+  "tarikh": "2008-01-07",
   "tarikhPortal": "2019-03-20",
-  "ruj": null,
-  "status": "belum",
-  "halaman": null,
+  "ruj": "KP(BS-DSR)8787/002/1/Jld.3(3)",
+  "status": "penuh",
+  "halaman": 2,
   "topik": [
    "Kurikulum",
    "Bahasa"
   ],
-  "ringkasan": "SPI ini belum dapat dibaca kerana PDF tidak dapat dimuat turun.",
-  "isi": [],
+  "ringkasan": "EST bertukar daripada elektif wajib kepada mata pelajaran elektif sahaja, mulai Tingkatan 4 pada 2008.",
+  "isi": [
+   {
+    "t": "Ketetapan",
+    "b": [
+     "Sekolah boleh memilih untuk menawarkan EST.",
+     "Jika ditawarkan, murid yang mengambilnya wajib menduduki kertas EST dalam SPM.",
+     "Jika murid berminat, sekolah menyediakan guru dan waktu mengajar."
+    ]
+   }
+  ],
   "jadual": [],
-  "guru": [],
-  "sekolah": [],
-  "kuatkuasa": null,
+  "guru": [
+   "Tiada tindakan khusus untuk guru dinyatakan."
+  ],
+  "sekolah": [
+   "Tentukan sama ada EST ditawarkan.",
+   "Sediakan guru dan waktu jika ada murid yang berminat."
+  ],
+  "kuatkuasa": "Tingkatan 4 mulai 2008.",
   "batal": null,
-  "kaitan": [],
-  "nota": "Portal KPM menyekat muat turun automatik bagi SPI ini selepas dua cubaan, jadi isinya belum dibaca. Buka halaman KPM untuk membaca PDF asal.",
+  "kaitan": [
+   "spi-7-2002"
+  ],
+  "nota": "Dibaca bersama SPI Bil. 7/2002 dan 6/2005. Pekeliling ini tentang KBSM, yang telah digantikan oleh KSSM.",
   "portal": "https://www.moe.gov.my/surat-pekeliling-ikhtisas-bilangan-2-tahun-2008-pe",
   "pdf": [
    {
-    "nama": "Pautan PDF",
+    "nama": "PDF asal KPM",
     "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/Surat%20Pekeliling%20Ikhtisas%20Bilangan%202%20Tahun%202008%20-%20Pertukaran%20Status%20Mata%20Pelajaran%20English%20for%20Science%20and%20Technology%20(EST).pdf"
    }
   ]
@@ -6046,13 +6267,9 @@
   "kaitan": [
    "spi-11-2002"
   ],
-  "nota": "Portal KPM menyekat muat turun automatik. Ringkasan ini dibuat daripada salinan surat asal di laman SMK Felda Tenggaroh, bukan portal KPM. Ayat pengenalan senarai UPSR (perenggan 2) tidak lengkap dalam salinan ini.",
+  "nota": null,
   "portal": "https://www.moe.gov.my/surat-pekeliling-ikhtisas-bilangan-1-tahun-2008-ke",
   "pdf": [
-   {
-    "nama": "salinan surat di Google Drive",
-    "url": "https://drive.google.com/file/d/1mBZpOLbWDi0ypMgcBObi4Xk7AH5MRYb2/view"
-   },
    {
     "nama": "PDF asal KPM",
     "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/Surat%20Pekeliling%20Ikhtisas%20Bilangan%201%20Tahun%202008%20-%20Kertas%20Soalan%20Peperiksaan%20Dwibahasa%20Bagi%20Mata%20Pelajaran%20Sains%20dan%20Matematik.pdf"
@@ -6742,12 +6959,12 @@
   "kuatkuasa": "Tidak dinyatakan. Surat bertarikh 28 Julai 2003.",
   "batal": null,
   "kaitan": [],
-  "nota": "Portal KPM menyekat muat turun automatik. Ringkasan ini dibuat daripada salinan surat asal di laman Kurikulum Pendidikan Khas Melaka, bukan portal KPM.",
+  "nota": null,
   "portal": "https://www.moe.gov.my/surat-pekeliling-ikhtisas-bilangan-6-tahun-2003-da",
   "pdf": [
    {
-    "nama": "salinan surat di Google Drive",
-    "url": "https://drive.google.com/file/d/1vdO3sesz-TJJSO0AaAlshfWa1j4e7OJN/view"
+    "nama": "PDF asal KPM",
+    "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/Surat%20Pekeliling%20Ikhtisas%20Bilangan%206%20Tahun%202003%20-%20Dasar%20Penggunaan%20Media%20dan%20Teknologi%20dalam%20Pengajaran%20dan%20Pembelajaran.pdf"
    }
   ]
  },
@@ -6847,50 +7064,92 @@
   "bil": 4,
   "tahun": 2003,
   "tajuk": "Penggunaan Buku Panduan Penilaian Pencapaian Al-Quran KBSR",
-  "tarikh": null,
+  "tarikh": "2003-07-28",
   "tarikhPortal": "2019-03-20",
-  "ruj": null,
-  "status": "belum",
-  "halaman": null,
+  "ruj": "KP(BS) 8591/Jld.XVIII (4)",
+  "status": "penuh",
+  "halaman": 2,
   "topik": [
    "Pendidikan Islam"
   ],
-  "ringkasan": "SPI ini belum dapat dibaca kerana PDF tidak dapat dimuat turun.",
-  "isi": [],
+  "ringkasan": "Buku Panduan Penilaian Pencapaian Al-Quran KBSR digunakan di SK dan SJK mulai 2003.",
+  "isi": [
+   {
+    "t": "Pelaksanaan",
+    "b": [
+     "Digunakan untuk menilai Asuhan Tilawah al-Quran.",
+     "Penilaian tilawah dan hafazan direkod dalam borang yang disediakan.",
+     "Borang dihantar kepada Bahagian Kurikulum Pendidikan Islam dan Moral."
+    ]
+   }
+  ],
   "jadual": [],
-  "guru": [],
-  "sekolah": [],
-  "kuatkuasa": null,
+  "guru": [
+   "Guru Pendidikan Islam: nilai tilawah dan hafazan murid menggunakan buku panduan dan borang."
+  ],
+  "sekolah": [
+   "SK dan SJK: pastikan buku panduan digunakan dan borang dihantar."
+  ],
+  "kuatkuasa": "Tahun 2003",
   "batal": null,
   "kaitan": [],
-  "nota": "Portal KPM menyekat muat turun automatik bagi SPI ini selepas dua cubaan, jadi isinya belum dibaca. Buka halaman KPM untuk membaca PDF asal.",
+  "nota": "Pekeliling ini tentang KBSR, yang telah digantikan oleh KSSR.",
   "portal": "https://www.moe.gov.my/surat-pekeliling-ikhtisas-bilangan-4-tahun-2003-pe",
-  "pdf": []
+  "pdf": [
+   {
+    "nama": "PDF asal KPM",
+    "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/Surat%20Pekeliling%20Ikhtisas%20Bilangan%204%20Tahun%202003%20-%20Penggunaan%20Buku%20Panduan%20Penilaian%20Pencapaian%20Al-Quran%20KBSR.pdf"
+   }
+  ]
  },
  {
   "id": "spi-3-2003",
   "bil": 3,
   "tahun": 2003,
   "tajuk": "Ke Arah Membudayakan Nilai Berterima Kasih",
-  "tarikh": null,
+  "tarikh": "2003-03-28",
   "tarikhPortal": "2019-03-20",
-  "ruj": null,
-  "status": "belum",
-  "halaman": null,
+  "ruj": "KP(BS) 8591/Jld.XVIII (3)",
+  "status": "penuh",
+  "halaman": 3,
   "topik": [
    "Disiplin"
   ],
-  "ringkasan": "SPI ini belum dapat dibaca kerana PDF tidak dapat dimuat turun.",
-  "isi": [],
+  "ringkasan": "Sekolah diminta membudayakan nilai berterima kasih melalui aktiviti harian, PdP dan sambutan sekolah.",
+  "isi": [
+   {
+    "t": "Cadangan aktiviti (Lampiran A)",
+    "b": [
+     "Perhimpunan pagi, teladan pemimpin, sesi suai kenal, ceramah, PdP dan kelab.",
+     "Majlis tahlil atau kesyukuran.",
+     "Sambutan Hari Kebangsaan, Hari Guru, Hari Pahlawan dan Hari Kanak-Kanak."
+    ]
+   },
+   {
+    "t": "Kempen Bulan Berterima Kasih",
+    "b": [
+     "Puisi, ziarah, anugerah, kad, kain rentang dan gotong-royong."
+    ]
+   }
+  ],
   "jadual": [],
-  "guru": [],
-  "sekolah": [],
-  "kuatkuasa": null,
+  "guru": [
+   "Terapkan nilai berterima kasih dalam PdP dan jadi teladan kepada murid."
+  ],
+  "sekolah": [
+   "Rancang aktiviti berpandukan Lampiran A."
+  ],
+  "kuatkuasa": "Tidak dinyatakan. Surat bertarikh 28 Mac 2003.",
   "batal": null,
   "kaitan": [],
-  "nota": "Portal KPM menyekat muat turun automatik bagi SPI ini selepas dua cubaan, jadi isinya belum dibaca. Buka halaman KPM untuk membaca PDF asal.",
+  "nota": null,
   "portal": "https://www.moe.gov.my/surat-pekeliling-ikhtisas-bilangan-3-tahun-2003-ke",
-  "pdf": []
+  "pdf": [
+   {
+    "nama": "PDF asal KPM",
+    "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/Surat%20Pekeliling%20Ikhtisas%20Bilangan%203%20Tahun%202003%20-%20Ke%20Arah%20Membudayakan%20Nilai%20Berterima%20Kasih.pdf"
+   }
+  ]
  },
  {
   "id": "spi-2-2003",
@@ -7091,12 +7350,12 @@
   "kuatkuasa": "Tidak dinyatakan. Surat bertarikh 3 Disember 2002.",
   "batal": null,
   "kaitan": [],
-  "nota": "Portal KPM menyekat muat turun automatik. Ringkasan ini dibuat daripada salinan surat asal di portal Pendidikan Khas Kubang Pasu, bukan portal KPM.",
+  "nota": null,
   "portal": "https://www.moe.gov.my/surat-pekeliling-ikhtisas-bil-162002-tatacara-pela",
   "pdf": [
    {
-    "nama": "salinan surat di Google Drive",
-    "url": "https://drive.google.com/file/d/1DOtjHgrhxMVl6Fl4FU0N9qcczKOCwiNJ/view"
+    "nama": "PDF asal KPM",
+    "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/Surat%20Pekeliling%20Ikhtisas%20Bilangan%2016%20Tahun%202002%20-%20Tatacara%20Pelaksanaan%20Tempoh%20Belajar%20Bagi%20Persekolahan%20Murid%20Berkeperluan%20Khas%20Pendidikan%20Khas%20Dan%20Program%20Integrasi%20Pendidikan%20Khas%20Selu%20%281%29.pdf"
    }
   ]
  },
@@ -7418,12 +7677,12 @@
    "spi-9-2023",
    "spi-12-2000"
   ],
-  "nota": "Portal KPM menyekat muat turun automatik. Ringkasan ini dibuat daripada salinan surat asal di Google Drive yang dikongsi laman sekolah, bukan portal KPM. Surat ini hendaklah dibaca bersama SPI Bil. 12/2000.",
+  "nota": "Surat ini hendaklah dibaca bersama SPI Bil. 12/2000.",
   "portal": "https://www.moe.gov.my/surat-pekeliling-ikhtisas-bil-52002-lawatan",
   "pdf": [
    {
-    "nama": "salinan surat di Google Drive",
-    "url": "https://drive.google.com/file/d/1mRm1Qhjl3HRkGM_15zd7Zo-obDWysXtI/view"
+    "nama": "PDF asal KPM",
+    "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/Surat%20Pekeliling%20Ikhtisas%20Bilangan%205%20Tahun%202002%20-%20Lawatan%20Sekolah%20Pada%20Hari%20Persekolahan.pdf"
    }
   ],
   "dibatalkan": [
@@ -7478,12 +7737,12 @@
    "spi-3-2026",
    "spi-8-2001"
   ],
-  "nota": "Portal KPM menyekat muat turun automatik. Ringkasan ini dibuat daripada salinan surat asal di laman Jemaah Nazir Negeri Sembilan, bukan portal KPM.",
+  "nota": null,
   "portal": "https://www.moe.gov.my/surat-pekeliling-ikhtisas-bil-42002-pelaksanaan",
   "pdf": [
    {
-    "nama": "salinan surat di Google Drive",
-    "url": "https://drive.google.com/file/d/1JfvnGNbZBR7CVQ-SvXQB4_h8oDz7v5_b/view"
+    "nama": "PDF asal KPM",
+    "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/Surat%20Pekeliling%20Ikhtisas%20Bilangan%204%20Tahun%202002%20-%20Pelaksanaan%20Program%20Sekolah%20Selamat.pdf"
    }
   ],
   "dibatalkan": [
@@ -7495,25 +7754,49 @@
   "bil": 3,
   "tahun": 2002,
   "tajuk": "Pelaksanaan Kalkulator Saintifik di Sekolah Menengah bagi Pengajaran dan Pembelajaran Mata Pelajaran Matematik dan Matematik Tambahan",
-  "tarikh": null,
+  "tarikh": "2002-01-24",
   "tarikhPortal": "2019-03-20",
-  "ruj": null,
-  "status": "belum",
-  "halaman": null,
+  "ruj": "KP(BS) 8591/Jld.XVIII (3)",
+  "status": "penuh",
+  "halaman": 3,
   "topik": [
    "Kurikulum"
   ],
-  "ringkasan": "SPI ini belum dapat dibaca kerana PDF tidak dapat dimuat turun.",
-  "isi": [],
+  "ringkasan": "Kalkulator saintifik digunakan dalam PdP Matematik Tingkatan 2 dan Matematik Tambahan Tingkatan 4 mulai 2002, menggantikan sifir empat angka dan kalkulator aritmetik.",
+  "isi": [
+   {
+    "t": "Spesifikasi kalkulator",
+    "b": [
+     "Sekurang-kurangnya 8 digit dan 2 digit eksponen.",
+     "Tidak boleh diprogramkan.",
+     "Boleh menukar darjah kepada radian dan pecahan kepada perpuluhan, serta mempunyai memori."
+    ]
+   },
+   {
+    "t": "Fungsi khusus",
+    "b": [
+     "16 fungsi, termasuk aritmetik, kurungan, salingan, punca dan kuasa, indeks, logaritma, trigonometri dan songsangannya, π, eksponen, statistik dan nombor bercampur."
+    ]
+   }
+  ],
   "jadual": [],
-  "guru": [],
-  "sekolah": [],
-  "kuatkuasa": null,
+  "guru": [
+   "Guru Matematik dan Matematik Tambahan: gunakan kalkulator saintifik dalam PdP."
+  ],
+  "sekolah": [
+   "Pastikan setiap murid yang terlibat mempunyai kalkulator saintifik yang menepati spesifikasi."
+  ],
+  "kuatkuasa": "Mulai 2002: Tingkatan 2 (Matematik) dan Tingkatan 4 (Matematik Tambahan).",
   "batal": null,
   "kaitan": [],
-  "nota": "Portal KPM menyekat muat turun automatik bagi SPI ini selepas dua cubaan, jadi isinya belum dibaca. Buka halaman KPM untuk membaca PDF asal.",
+  "nota": "Semak peraturan kalkulator semasa Lembaga Peperiksaan bagi peperiksaan awam.",
   "portal": "https://www.moe.gov.my/spi-bil-3-tahun-2002-pelaksanaan-kalkulator-saintifik",
-  "pdf": []
+  "pdf": [
+   {
+    "nama": "PDF asal KPM",
+    "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/Surat%20Pekeliling%20Ikhtisas%20Bilangan%203%20Tahun%202002%20-%20Pelaksanaan%20Kalkulator%20Saintifik%20di%20Sekolah%20Menengah%20Bagi%20Pengajaran%20dan%20Pembelajaran%20Mata-mata%20Pelajaran%20Matematik%20dan%20Matematik%20Tambahan.pdf"
+   }
+  ]
  },
  {
   "id": "spi-2-2002",
@@ -7568,25 +7851,52 @@
   "bil": 1,
   "tahun": 2002,
   "tajuk": "Pelaksanaan Mata Pelajaran Sains Sukan",
-  "tarikh": null,
+  "tarikh": "2002-01-04",
   "tarikhPortal": "2019-03-20",
-  "ruj": null,
-  "status": "belum",
-  "halaman": null,
+  "ruj": "KP(BS) 8591/Jld.XVIII (1)",
+  "status": "penuh",
+  "halaman": 2,
   "topik": [
    "Kurikulum"
   ],
-  "ringkasan": "SPI ini belum dapat dibaca kerana PDF tidak dapat dimuat turun.",
-  "isi": [],
+  "ringkasan": "Sains Sukan ditawarkan sebagai elektif teknologi Tingkatan 4 dan 5 mulai sesi 2002, dengan kelulusan Pengarah Pendidikan Negeri.",
+  "isi": [
+   {
+    "t": "Syarat menawarkan",
+    "b": [
+     "Kelulusan Pengarah Pendidikan Negeri.",
+     "Empat waktu seminggu.",
+     "Guru berijazah Pendidikan Jasmani atau setara.",
+     "Sekurang-kurangnya 15 murid.",
+     "Peralatan yang sesuai."
+    ]
+   },
+   {
+    "t": "Peperiksaan",
+    "b": [
+     "Mata pelajaran SPM, mengikut siaran Lembaga Peperiksaan bertarikh 11 November 2000."
+    ]
+   }
+  ],
   "jadual": [],
-  "guru": [],
-  "sekolah": [],
-  "kuatkuasa": null,
+  "guru": [
+   "Guru Sains Sukan perlu berijazah Pendidikan Jasmani atau setara."
+  ],
+  "sekolah": [
+   "Dapatkan kelulusan Pengarah Pendidikan Negeri sebelum menawarkan mata pelajaran ini.",
+   "Pastikan semua syarat dipenuhi."
+  ],
+  "kuatkuasa": "Sesi persekolahan 2002",
   "batal": null,
   "kaitan": [],
-  "nota": "Portal KPM menyekat muat turun automatik bagi SPI ini selepas dua cubaan, jadi isinya belum dibaca. Buka halaman KPM untuk membaca PDF asal.",
+  "nota": null,
   "portal": "https://www.moe.gov.my/spi-bil-1-tahun-2002-pelaksanaan-mata-pelajaran-sains-sukan",
-  "pdf": []
+  "pdf": [
+   {
+    "nama": "PDF asal KPM",
+    "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/Surat%20Pekeliling%20Ikhtisas%20Bilangan%201%20Tahun%202002%20-%20Pelaksanaan%20Mata%20Pelajaran%20Sains%20Sukan.pdf"
+   }
+  ]
  },
  {
   "id": "spi-11-2001",
@@ -7686,13 +7996,9 @@
    "spi-13-2023",
    "spi-8-2001"
   ],
-  "nota": "Portal KPM menyekat muat turun automatik. Ringkasan ini dibuat daripada salinan surat asal di laman Jemaah Nazir Negeri Sembilan, bukan portal KPM.",
+  "nota": null,
   "portal": "https://www.moe.gov.my/surat-pekeliling-ikhtisas-bil-102001-semua-guru-ad",
   "pdf": [
-   {
-    "nama": "salinan surat di Google Drive",
-    "url": "https://drive.google.com/file/d/1qMmANbJJr13OIH2lUoFvsORyUNKcfH0d/view"
-   },
    {
     "nama": "PDF asal KPM",
     "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/Surat%20Pekeliling%20Ikhtisas%20Bilangan%2010%20Tahun%202001%20-%20Semua%20Guru%20Adalah%20Guru%20Disiplin.pdf"
@@ -7766,13 +8072,9 @@
    "spi-10-2001",
    "spi-4-2002"
   ],
-  "nota": "Portal KPM menyekat muat turun automatik. Ringkasan ini dibuat daripada salinan surat asal di laman Jemaah Nazir Negeri Sembilan, bukan portal KPM.",
+  "nota": null,
   "portal": "https://www.moe.gov.my/surat-pekeliling-ikhtisas-bil-82001-pemantapan-pen",
   "pdf": [
-   {
-    "nama": "salinan surat di Google Drive",
-    "url": "https://drive.google.com/file/d/1ByoAIO3bSTVWrn80lztX2d3AtbmCu8Iu/view"
-   },
    {
     "nama": "PDF asal KPM",
     "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/Surat%20Pekeliling%20Ikhtisas%20Bilangan%208%20Tahun%202001%20-%20Pemantapan%20Pengurusan%20Disiplin%20Di%20Sekolah.pdf"
@@ -8120,25 +8422,42 @@
   "bil": 15,
   "tahun": 2000,
   "tajuk": "Peraturan Secara Pentadbiran supaya Ibu/Bapa/Penjaga Dibenarkan Menandatangani Borang Rasmi",
-  "tarikh": null,
+  "tarikh": "2000-09-25",
   "tarikhPortal": "2019-03-20",
-  "ruj": null,
-  "status": "belum",
-  "halaman": null,
+  "ruj": "KP (BS) 8591/Jld.XVI (15)",
+  "status": "penuh",
+  "halaman": 2,
   "topik": [
    "Data & pentadbiran"
   ],
-  "ringkasan": "SPI ini belum dapat dibaca kerana PDF tidak dapat dimuat turun.",
-  "isi": [],
+  "ringkasan": "Ruang tandatangan dalam borang rasmi hendaklah membenarkan ibu, bapa atau penjaga menandatanganinya.",
+  "isi": [
+   {
+    "t": "Ketetapan",
+    "b": [
+     "Terpakai bagi borang urusan persekolahan, biasiswa atau pinjaman, pasport dan lain-lain.",
+     "Peraturan ini bersifat pentadbiran dan tidak melibatkan hak penjagaan anak."
+    ]
+   }
+  ],
   "jadual": [],
-  "guru": [],
-  "sekolah": [],
-  "kuatkuasa": null,
+  "guru": [
+   "Terima borang yang ditandatangani oleh ibu, bapa atau penjaga."
+  ],
+  "sekolah": [
+   "Sediakan ruang tandatangan ibu, bapa atau penjaga dalam borang."
+  ],
+  "kuatkuasa": "Tidak dinyatakan. Surat bertarikh 25 September 2000.",
   "batal": null,
   "kaitan": [],
-  "nota": "Portal KPM menyekat muat turun automatik bagi SPI ini selepas dua cubaan, jadi isinya belum dibaca. Buka halaman KPM untuk membaca PDF asal.",
+  "nota": null,
   "portal": "https://www.moe.gov.my/surat-pekeliling-ikhtisas-bil152000-peraturan",
-  "pdf": []
+  "pdf": [
+   {
+    "nama": "PDF asal KPM",
+    "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/Surat%20Pekeliling%20Ikhtisas%20Bilangan%2015%20Tahun%202000%20-%20Peraturan%20Secara%20Pentadbiran%20Supaya%20lbu%2C%20Bapa%2C%20Penjaga%20Dibenar%20Menandatangani%20Borang%20Rasmi.pdf"
+   }
+  ]
  },
  {
   "id": "spi-14-2000",
@@ -8481,12 +8800,12 @@
   "kaitan": [
    "spi-6-1992"
   ],
-  "nota": "Portal KPM menyekat muat turun automatik. Ringkasan ini dibuat daripada salinan surat asal di laman Google Sites sebuah sekolah, bukan portal KPM.",
+  "nota": null,
   "portal": "https://www.moe.gov.my/surat-pekeliling-ikhtisas-bil82000-panduan-penubuh",
   "pdf": [
    {
-    "nama": "salinan surat di Google Drive",
-    "url": "https://drive.google.com/file/d/16jbbvRZbkJr_HM519jw8BethzzRxSry0/view"
+    "nama": "PDF asal KPM",
+    "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/Surat%20Pekeliling%20Ikhtisas%20Bilangan%208%20Tahun%202000%20-%20Panduan%20Penubuhan%20dan%20Pengurusan%20Kelab%20Komputer%2C%20Teknologi%20Maklumat%20Sekolah.pdf"
    }
   ]
  },
@@ -8650,12 +8969,12 @@
   "kuatkuasa": "Berperingkat mulai Mac 2000. Surat bertarikh 23 Februari 2000.",
   "batal": null,
   "kaitan": [],
-  "nota": "Portal KPM menyekat muat turun automatik. Ringkasan ini dibuat daripada salinan surat asal di laman Panitia Bahasa Melayu sebuah sekolah menengah, bukan portal KPM. Senarai teks dalam surat ini ialah senarai tahun 2000.",
+  "nota": "Senarai teks dalam surat ini ialah senarai tahun 2000.",
   "portal": "https://www.moe.gov.my/surat-pekeliling-ikhtisas-bil52000-pelaksanaan",
   "pdf": [
    {
-    "nama": "salinan surat di Google Drive",
-    "url": "https://drive.google.com/file/d/1VPmCIIuyKhrN4zaypKXmapm_RDSvS_3S/view"
+    "nama": "PDF asal KPM",
+    "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/Surat%20Pekeliling%20Ikhtisas%20Bilangan%205%20Tahun%202000%20-%20Pelaksanaan%20Komponen%20Kesusasteraan%20Melayu%20Dalam%20Mata%20Pelajaran%20Bahasa%20Melayu%20Sekolah%20Menengah.pdf"
    }
   ]
  },
@@ -8856,13 +9175,9 @@
    "spi-10-1991",
    "spi-3-2022"
   ],
-  "nota": "Portal KPM menyekat muat turun automatik. Ringkasan ini dibuat daripada salinan surat asal di laman Kurikulum Pendidikan Khas Melaka, bukan portal KPM.",
+  "nota": null,
   "portal": "https://www.moe.gov.my/surat-pekeliling-ikhtisas-bil12000-penggunaan-buku",
   "pdf": [
-   {
-    "nama": "salinan surat di Google Drive",
-    "url": "https://drive.google.com/file/d/1ue7wJk42G7THH6Uz5Kf4Lv2GciYUdKhl/view"
-   },
    {
     "nama": "PDF asal KPM",
     "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/Surat%20Pekeliling%20Ikhtisas%20Bilangan%201%20Tahun%202000%20-%20Penggunaan%20Buku%20Keria%20Di%20Sekolah%20Rendah.pdf"
@@ -8922,29 +9237,73 @@
   "bil": 4,
   "tahun": 1999,
   "tajuk": "Pindaan Syarat Kelayakan Meminjam Buku Teks Skim Pinjaman Buku Teks (SPBT) Kementerian Pendidikan",
-  "tarikh": null,
+  "tarikh": "1999-03-09",
   "tarikhPortal": "2019-03-20",
-  "ruj": null,
-  "status": "belum",
-  "halaman": null,
+  "ruj": "KP (BS) 8591/Jilid XV/ (4)",
+  "status": "penuh",
+  "halaman": 2,
   "topik": [
    "Bantuan & kewangan"
   ],
-  "ringkasan": "SPI ini belum dapat dibaca kerana PDF tidak dapat dimuat turun.",
-  "isi": [],
-  "jadual": [],
-  "guru": [],
-  "sekolah": [],
-  "kuatkuasa": null,
-  "batal": null,
+  "ringkasan": "Menetapkan had pendapatan ibu bapa bagi kelayakan meminjam buku teks SPBT mulai 1999.",
+  "isi": [
+   {
+    "t": "SK dan SMAR",
+    "b": [
+     "Pendapatan RM1,500 atau kurang layak, tanpa mengira bilangan anak."
+    ]
+   },
+   {
+    "t": "Syarat lain",
+    "b": [
+     "Hanya untuk warganegara Malaysia.",
+     "Bagi sekolah lain, pinjaman diberi kepada anak di darjah atau tingkatan yang lebih tinggi, selepas bilangan anak yang perlu membeli buku ditolak."
+    ]
+   }
+  ],
+  "jadual": [
+   {
+    "tajuk": "Sekolah selain SK dan SMAR",
+    "lajur": [
+     "Pendapatan ibu bapa",
+     "Kelayakan"
+    ],
+    "baris": [
+     [
+      "RM700 dan ke bawah",
+      "Semua anak layak meminjam"
+     ],
+     [
+      "RM701 hingga RM800",
+      "Beli untuk 1 anak, anak lain meminjam"
+     ],
+     [
+      "RM801 hingga RM900",
+      "Beli untuk 2 anak, anak lain meminjam"
+     ],
+     [
+      "RM901 hingga RM1,000",
+      "Beli untuk 3 anak, anak lain meminjam"
+     ]
+    ]
+   }
+  ],
+  "guru": [
+   "Tiada tindakan khusus untuk guru dinyatakan."
+  ],
+  "sekolah": [
+   "Tentukan kelayakan murid mengikut had pendapatan."
+  ],
+  "kuatkuasa": "1 Januari 1999",
+  "batal": "SPI Bil. 7/1998 (1 April 1998) dibatalkan.",
   "kaitan": [
    "spi-11-2001"
   ],
-  "nota": "Portal KPM menyekat muat turun automatik bagi SPI ini selepas dua cubaan, jadi isinya belum dibaca. Buka halaman KPM untuk membaca PDF asal.",
+  "nota": "Syarat ini dipinda kemudian, antaranya oleh SPI Bil. 11/2001. Semak syarat SPBT semasa.",
   "portal": "https://www.moe.gov.my/surat-pekeliling-ikhtisas-bil-41999-pindaan-syarat",
   "pdf": [
    {
-    "nama": "Pautan PDF",
+    "nama": "PDF asal KPM",
     "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/Surat%20Pekeliling%20Ikhtisas%20Bilangan%204%20Tahun%201999%20-%20Pindaan%20Syarat%20Kelayakan%20Meminjam%20Buku%20Teks%20Skim%20Pinjaman%20Buku%20Teks%20(SPBT)%20Kementerian%20Pendidikan.pdf"
    }
   ]
@@ -8992,13 +9351,9 @@
   "kuatkuasa": "Pada tarikh surat dikeluarkan (9 Mac 1999).",
   "batal": "Surat Pekeliling Kementerian Pendidikan 256: Buku Rekod Mengajar Guru (1 Julai 1963) dimansuhkan.",
   "kaitan": [],
-  "nota": "Portal KPM menyekat muat turun automatik. Ringkasan ini dibuat daripada salinan surat asal di laman Google Sites sebuah sekolah, bukan portal KPM.",
+  "nota": null,
   "portal": "https://www.moe.gov.my/surat-pekeliling-ikhtisas-bil-31999-penyediaan",
   "pdf": [
-   {
-    "nama": "salinan surat di Google Drive",
-    "url": "https://drive.google.com/file/d/1cohn7lMp6AY6B4v6zGrTigQYo-Gg96CV/view"
-   },
    {
     "nama": "PDF asal KPM",
     "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/Surat%20Pekeliling%20Ikhtisas%20Bilangan%203%20Tahun%201999%20-%20Penyediaan%20Rekod%20Pengajaran%20%26%20Pembelajaran.pdf"
@@ -9058,27 +9413,49 @@
   "bil": 1,
   "tahun": 1999,
   "tajuk": "Garis Panduan Pengendalian Aktiviti Sokongan Bahasa Inggeris di Sekolah",
-  "tarikh": null,
+  "tarikh": "1999-01-04",
   "tarikhPortal": "2019-03-20",
-  "ruj": null,
-  "status": "belum",
-  "halaman": null,
+  "ruj": "KP (BS) 8591/Jilid XV/ (1)",
+  "status": "penuh",
+  "halaman": 9,
   "topik": [
    "Bahasa"
   ],
-  "ringkasan": "SPI ini belum dapat dibaca kerana PDF tidak dapat dimuat turun.",
-  "isi": [],
+  "ringkasan": "Setiap sekolah menjalankan aktiviti sokongan Bahasa Inggeris sekurang-kurangnya satu jam seminggu di luar waktu persekolahan, dan semua murid wajib menyertainya.",
+  "isi": [
+   {
+    "t": "Pelaksanaan",
+    "b": [
+     "Dirancang oleh Jawatankuasa Kurikulum, Ketua Panitia dan guru Bahasa Inggeris, dengan sokongan JPN dan PPD.",
+     "Dipantau oleh Panitia dan Teacher Support Team.",
+     "Insentif atau sijil boleh diberi kepada murid."
+    ]
+   },
+   {
+    "t": "Contoh aktiviti",
+    "b": [
+     "Papan buletin, choral reading, drama, English Day atau English Week.",
+     "Spelling Bee, debat, kuiz dan permainan bahasa.",
+     "Drop Everything and Read (DEAR) 20 hingga 30 minit seminggu dan Readathon."
+    ]
+   }
+  ],
   "jadual": [],
-  "guru": [],
-  "sekolah": [],
-  "kuatkuasa": null,
+  "guru": [
+   "Guru Bahasa Inggeris: rancang dan kendalikan aktiviti sokongan bersama panitia."
+  ],
+  "sekolah": [
+   "Peruntukkan sekurang-kurangnya satu jam seminggu di luar waktu persekolahan.",
+   "Pastikan semua murid terlibat dan aktiviti dipantau."
+  ],
+  "kuatkuasa": "Tidak dinyatakan. Surat bertarikh 4 Januari 1999.",
   "batal": null,
   "kaitan": [],
-  "nota": "Portal KPM menyekat muat turun automatik bagi SPI ini selepas dua cubaan, jadi isinya belum dibaca. Buka halaman KPM untuk membaca PDF asal.",
+  "nota": null,
   "portal": "https://www.moe.gov.my/surat-pekeliling-ikhtisas-bil-11999-garis-panduan-",
   "pdf": [
    {
-    "nama": "Pautan PDF",
+    "nama": "PDF asal KPM",
     "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/Surat%20Pekeliling%20Ikhtisas%20Bilangan%201%20Tahun%201999%20-%20Garis%20Panduan%20Pengendalian%20Aktiviti%20Sokongan%20Bahasa%20Inggeris%20di%20Sekolah.pdf"
    }
   ]
@@ -9134,50 +9511,114 @@
   "bil": 9,
   "tahun": 1993,
   "tajuk": "Kerja Kursus untuk Penilaian Menengah Rendah",
-  "tarikh": null,
+  "tarikh": "1993-12-26",
   "tarikhPortal": "2019-03-21",
-  "ruj": null,
-  "status": "belum",
-  "halaman": null,
+  "ruj": "KP(BS)8591/Jld.VIII / (55)",
+  "status": "penuh",
+  "halaman": 2,
   "topik": [
    "Pentaksiran & peperiksaan"
   ],
-  "ringkasan": "SPI ini belum dapat dibaca kerana PDF tidak dapat dimuat turun.",
-  "isi": [],
+  "ringkasan": "Panduan agihan guru dan perancangan takwim bagi kerja kursus PMR Sejarah, Geografi dan Kemahiran Hidup.",
+  "isi": [
+   {
+    "t": "Agihan guru",
+    "b": [
+     "Guru terlatih mengajar mengikut opsyen.",
+     "Seorang guru tidak dibebankan dengan banyak kelas Tingkatan 3.",
+     "Guru digilirkan."
+    ]
+   },
+   {
+    "t": "Perancangan",
+    "b": [
+     "Kerja kursus diambil kira dalam takwim sekolah."
+    ]
+   }
+  ],
   "jadual": [],
-  "guru": [],
-  "sekolah": [],
-  "kuatkuasa": null,
+  "guru": [
+   "Guru Sejarah, Geografi dan Kemahiran Hidup: laksanakan kerja kursus mengikut takwim sekolah."
+  ],
+  "sekolah": [
+   "Agihkan kelas Tingkatan 3 secara seimbang dan gilirkan guru.",
+   "Masukkan kerja kursus dalam takwim."
+  ],
+  "kuatkuasa": "Tidak dinyatakan. Surat bertarikh 26 Disember 1993.",
   "batal": null,
   "kaitan": [],
-  "nota": "Portal KPM menyekat muat turun automatik bagi SPI ini selepas dua cubaan, jadi isinya belum dibaca. Buka halaman KPM untuk membaca PDF asal.",
+  "nota": "PMR telah dimansuhkan. Gunakan untuk rujukan sejarah sahaja.",
   "portal": "https://www.moe.gov.my/surat-pekeliling-ikhtisas-bilangan-9-tahun-1993",
-  "pdf": []
+  "pdf": [
+   {
+    "nama": "PDF asal KPM",
+    "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/Surat%20Pekeliling%20Ikhtisas%20Bilangan%209%20Tahun%201993%20-%20Kerja%20Kursus%20Untuk%20Penilaian%20Menengah%20Rendah.pdf"
+   }
+  ]
  },
  {
   "id": "spi-7-1993",
   "bil": 7,
   "tahun": 1993,
   "tajuk": "Pengumuman Penyeragaman Bentuk Huruf Bahasa Tamil dalam Pengajaran dan Pembelajaran Bahasa Tamil Mulai Tahun Akademik 1993/1994",
-  "tarikh": null,
+  "tarikh": "1993-06-02",
   "tarikhPortal": "2019-03-21",
-  "ruj": null,
-  "status": "belum",
-  "halaman": null,
+  "ruj": "KP(PPK)018/4/Jld.8/ (25)",
+  "status": "penuh",
+  "halaman": 3,
   "topik": [
    "Bahasa"
   ],
-  "ringkasan": "SPI ini belum dapat dibaca kerana PDF tidak dapat dimuat turun.",
-  "isi": [],
-  "jadual": [],
-  "guru": [],
-  "sekolah": [],
-  "kuatkuasa": null,
+  "ringkasan": "Bentuk huruf Bahasa Tamil diseragamkan dalam PdP, buku dan peperiksaan secara berperingkat mulai sesi 1993/1994.",
+  "isi": [
+   {
+    "t": "Peperiksaan",
+    "b": [
+     "PMR, SPM dan STPM: mulai sesi 1995/1996.",
+     "UPSR: mulai sesi 1996/1997."
+    ]
+   }
+  ],
+  "jadual": [
+   {
+    "tajuk": "Penggunaan dalam buku",
+    "lajur": [
+     "Sesi",
+     "Tahun atau tingkatan"
+    ],
+    "baris": [
+     [
+      "1994/1995",
+      "Tahun 1 hingga 3 (buku kerja), Tahun 4, Peralihan dan Tingkatan 1"
+     ],
+     [
+      "1995/1996",
+      "Tahun 5, Tingkatan 2 dan 3"
+     ],
+     [
+      "1996/1997",
+      "Tahun 6, Tingkatan 4 dan 5"
+     ]
+    ]
+   }
+  ],
+  "guru": [
+   "Guru Bahasa Tamil: guna bentuk huruf yang diseragamkan dalam PdP."
+  ],
+  "sekolah": [
+   "Pastikan bentuk huruf seragam digunakan mengikut jadual."
+  ],
+  "kuatkuasa": "Tahun akademik 1993/1994",
   "batal": null,
   "kaitan": [],
-  "nota": "Portal KPM menyekat muat turun automatik bagi SPI ini selepas dua cubaan, jadi isinya belum dibaca. Buka halaman KPM untuk membaca PDF asal.",
+  "nota": null,
   "portal": "https://www.moe.gov.my/surat-pekeliling-ikhtisas-bilangan-7-tahun-1993",
-  "pdf": []
+  "pdf": [
+   {
+    "nama": "PDF asal KPM",
+    "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/Surat%20Pekeliling%20Ikhtisas%20Bilangan%207%20Tahun%201993%20-%20Pengumuman%20Penyeragaman%20Bentuk%20Huruf%20Bahasa%20Tamil%20Dalam%20Pengajaran%20dan%20Pembelajaran%20Bahasa%20Tamil%20Mulai%20Tahun%20Akademik%201993-1994.pdf"
+   }
+  ]
  },
  {
   "id": "spi-5-1993",
@@ -9270,30 +9711,42 @@
   "bil": 6,
   "tahun": 1992,
   "tajuk": "Penerimaan Hadiah dan Sumbangan daripada Pertubuhan, Institusi, Syarikat dan Kerajaan Negara Luar",
-  "tarikh": null,
+  "tarikh": "1992-04-28",
   "tarikhPortal": "2019-03-21",
-  "ruj": null,
-  "status": "belum",
-  "halaman": null,
+  "ruj": "KP(BS)8591/Jld.VI / (110)",
+  "status": "penuh",
+  "halaman": 5,
   "topik": [
    "Bantuan & kewangan"
   ],
-  "ringkasan": "SPI ini belum dapat dibaca kerana PDF tidak dapat dimuat turun.",
-  "isi": [],
+  "ringkasan": "Sekolah mesti memaklumkan KPM dahulu tentang tawaran hadiah atau sumbangan dari luar negara, dan dilarang berhubung terus dengan pihak itu.",
+  "isi": [
+   {
+    "t": "Ketetapan",
+    "b": [
+     "Maklumkan KPM dahulu tentang apa-apa tawaran hadiah atau sumbangan.",
+     "Dilarang menerima terus atau berhubung terus dengan pihak luar negara."
+    ]
+   }
+  ],
   "jadual": [],
-  "guru": [],
-  "sekolah": [],
-  "kuatkuasa": null,
+  "guru": [
+   "Jangan terima hadiah atau sumbangan dari luar negara secara terus. Maklumkan kepada pentadbir."
+  ],
+  "sekolah": [
+   "Rujuk SPI Bil. 3/2018 bagi peraturan semasa."
+  ],
+  "kuatkuasa": "Tidak dinyatakan. Surat bertarikh 28 April 1992.",
   "batal": null,
   "kaitan": [
    "spi-3-2018",
    "spi-8-2000"
   ],
-  "nota": "Portal KPM menyekat muat turun automatik bagi SPI ini selepas dua cubaan, jadi isinya belum dibaca. Buka halaman KPM untuk membaca PDF asal.",
+  "nota": "Halaman 3 hingga 5 dalam PDF KPM mengandungi Panduan Persatuan Silat Sekolah, yang nampaknya milik SPI Bil. 4/1992, jadi tidak diringkaskan di sini.",
   "portal": "https://www.moe.gov.my/surat-pekeliling-ikhtisas-bilangan-6-tahun-1992-pe",
   "pdf": [
    {
-    "nama": "Pautan PDF",
+    "nama": "PDF asal KPM",
     "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/Surat%20Pekeliling%20Ikhtisas%20Bilangan%206%20Tahun%201992%20-%20Penerimaan%20Hadiah%20Dan%20Sumbangan%20daripada%20Pertubuhan,%20Institusi,%20Syarikat%20dan%20Kerajaan%20Negara%20Luar.pdf"
    }
   ],
@@ -9498,13 +9951,9 @@
   "kuatkuasa": "Tidak dinyatakan dengan tarikh khusus. Surat bertarikh 17 Februari 1992, dan Tingkatan II bermula pada 1993.",
   "batal": null,
   "kaitan": [],
-  "nota": "Portal KPM menyekat muat turun automatik. Ringkasan ini dibuat daripada salinan surat asal di laman Kurikulum Pendidikan Khas Melaka, bukan portal KPM.",
+  "nota": null,
   "portal": "https://www.moe.gov.my/surat-pekeliling-ikhtisas-bilangan-2-tahun-1992",
   "pdf": [
-   {
-    "nama": "salinan surat di Google Drive",
-    "url": "https://drive.google.com/file/d/1CsRHU7LrmNTDTssyvuCXlPAGfgJSWyGO/view"
-   },
    {
     "nama": "PDF asal KPM",
     "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/Surat%20Pekeliling%20Ikhtisas%20Bilangan%202%20Tahun%201992%20-%20Pelaksanaan%20Mata%20Pelajaran%20Literasi%20Komputer%20Bagi%20Tingkatan%20I%20dan%20Tingkatan%20II%20Fasa%20I%20Projek%20KDP%20di%2060%20Buah%20Sekolah.pdf"
@@ -9605,25 +10054,77 @@
   "bil": 12,
   "tahun": 1991,
   "tajuk": "Buku Teks Mata Pelajaran Elektif Kesusasteraan Melayu Tingkatan IV dan V KBSM 1992",
-  "tarikh": null,
+  "tarikh": "1991-10-29",
   "tarikhPortal": "2019-03-21",
-  "ruj": null,
-  "status": "belum",
-  "halaman": null,
+  "ruj": "KP(BS)8591/Jld.VI / (60); KP(PPK)018/4/Jld.VI (21)",
+  "status": "penuh",
+  "halaman": 3,
   "topik": [
    "Kurikulum"
   ],
-  "ringkasan": "SPI ini belum dapat dibaca kerana PDF tidak dapat dimuat turun.",
-  "isi": [],
-  "jadual": [],
-  "guru": [],
-  "sekolah": [],
-  "kuatkuasa": null,
+  "ringkasan": "Senarai lima teks wajib Kesusasteraan Melayu Tingkatan 4 dan 5 KBSM bagi sesi 1992.",
+  "isi": [
+   {
+    "t": "Sesi",
+    "b": [
+     "Sesi persekolahan 1992 bermula pada Disember 1991."
+    ]
+   }
+  ],
+  "jadual": [
+   {
+    "tajuk": "Teks wajib",
+    "lajur": [
+     "Genre",
+     "Judul",
+     "Penerbit"
+    ],
+    "baris": [
+     [
+      "Novel",
+      "Mereka Yang Tertewas",
+      "Dewan Bahasa dan Pustaka, 1991"
+     ],
+     [
+      "Cerpen",
+      "Kelapa Nan Sebatang",
+      "Masa Enterprise, 1991"
+     ],
+     [
+      "Drama",
+      "Keris Laksamana Bentan",
+      "Fajar Bakti, 1984"
+     ],
+     [
+      "Prosa klasik",
+      "Rampaisari Prosa Warisan",
+      "Fajar Bakti, 1992"
+     ],
+     [
+      "Puisi",
+      "Lukisan Zaman",
+      "Marwilis, 1991"
+     ]
+    ]
+   }
+  ],
+  "guru": [
+   "Guru Kesusasteraan Melayu: guna lima teks wajib yang disenaraikan."
+  ],
+  "sekolah": [
+   "Pastikan teks yang betul digunakan."
+  ],
+  "kuatkuasa": "Sesi persekolahan 1992",
   "batal": null,
   "kaitan": [],
-  "nota": "Portal KPM menyekat muat turun automatik bagi SPI ini selepas dua cubaan, jadi isinya belum dibaca. Buka halaman KPM untuk membaca PDF asal.",
+  "nota": "Senarai teks ini untuk 1992 sahaja. Gunakan untuk rujukan sejarah.",
   "portal": "https://www.moe.gov.my/surat-pekeliling-ikhtisas-bilangan-12-tahun-1991-b",
-  "pdf": []
+  "pdf": [
+   {
+    "nama": "PDF asal KPM",
+    "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/Surat%20Pekeliling%20Ikhtisas%20Bilangan%2012%20Tahun%201991%20-%20Buku%20Teks%20Mata%20Pelajaran%20Elektif%20Kesusasteraan%20Melayu%20Tingkatan%20IV%20dan%20V%20KBSM%201992.pdf"
+   }
+  ]
  },
  {
   "id": "spi-11-1991",
@@ -9793,25 +10294,41 @@
   "bil": 8,
   "tahun": 1991,
   "tajuk": "Perjumpaan Pengarah Pendidikan Negeri dengan Kesatuan-Kesatuan Guru",
-  "tarikh": null,
+  "tarikh": "1991-09-12",
   "tarikhPortal": "2019-03-21",
-  "ruj": null,
-  "status": "belum",
-  "halaman": null,
+  "ruj": "KP(BS)8591/Jld.VI/ (30)",
+  "status": "penuh",
+  "halaman": 2,
   "topik": [
    "Pengurusan guru"
   ],
-  "ringkasan": "SPI ini belum dapat dibaca kerana PDF tidak dapat dimuat turun.",
-  "isi": [],
+  "ringkasan": "Pengarah Pendidikan Negeri hendaklah berjumpa kesatuan guru sekurang-kurangnya dua kali setahun.",
+  "isi": [
+   {
+    "t": "Perjumpaan",
+    "b": [
+     "Tarikh dan agenda ditetapkan mengikut budi bicara Pengarah Pendidikan Negeri."
+    ]
+   }
+  ],
   "jadual": [],
-  "guru": [],
-  "sekolah": [],
-  "kuatkuasa": null,
+  "guru": [
+   "Tiada tindakan khusus untuk guru dinyatakan."
+  ],
+  "sekolah": [
+   "Tiada tindakan khusus untuk sekolah. Arahan ini untuk Pengarah Pendidikan Negeri."
+  ],
+  "kuatkuasa": "Tidak dinyatakan. Surat bertarikh 12 September 1991.",
   "batal": null,
   "kaitan": [],
-  "nota": "Portal KPM menyekat muat turun automatik bagi SPI ini selepas dua cubaan, jadi isinya belum dibaca. Buka halaman KPM untuk membaca PDF asal.",
+  "nota": null,
   "portal": "https://www.moe.gov.my/surat-pekeliling-ikhtisas-bilangan-8-tahun-1991-pe",
-  "pdf": []
+  "pdf": [
+   {
+    "nama": "PDF asal KPM",
+    "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/Surat%20Pekeliling%20Ikhtisas%20Bilangan%208%20Tahun%201991%20-%20Perjumpaan%20Pengarah%20Pendidikan%20Negeri%20dengan%20Kesatuan-Kesatuan%20Guru.pdf"
+   }
+  ]
  },
  {
   "id": "spi-7-1991",
@@ -9972,29 +10489,40 @@
   "bil": 4,
   "tahun": 1991,
   "tajuk": "Pelaporan Kejadian Tidak Diingini di Sekolah",
-  "tarikh": null,
+  "tarikh": "1991-05-16",
   "tarikhPortal": "2019-03-21",
-  "ruj": null,
-  "status": "belum",
-  "halaman": null,
+  "ruj": "KP(BS)8591/Jld.V/ (96)",
+  "status": "penuh",
+  "halaman": 2,
   "topik": [
    "Keselamatan & perlindungan murid"
   ],
-  "ringkasan": "SPI ini belum dapat dibaca kerana PDF tidak dapat dimuat turun.",
-  "isi": [],
+  "ringkasan": "Pengetua, guru besar atau guru penolong kanan mesti melaporkan segala kejadian tidak diingini di sekolah kepada KPM dengan serta-merta.",
+  "isi": [
+   {
+    "t": "Pelaporan",
+    "b": [
+     "Laporan dibuat serta-merta kepada KPM, di samping PPD dan JPN."
+    ]
+   }
+  ],
   "jadual": [],
-  "guru": [],
-  "sekolah": [],
-  "kuatkuasa": null,
+  "guru": [
+   "Maklumkan kejadian tidak diingini kepada pentadbir dengan segera."
+  ],
+  "sekolah": [
+   "Laporkan kejadian serta-merta kepada PPD, JPN dan KPM."
+  ],
+  "kuatkuasa": "Tidak dinyatakan. Surat bertarikh 16 Mei 1991.",
   "batal": null,
   "kaitan": [
    "spi-6-2000"
   ],
-  "nota": "Portal KPM menyekat muat turun automatik bagi SPI ini selepas dua cubaan, jadi isinya belum dibaca. Buka halaman KPM untuk membaca PDF asal.",
+  "nota": "Nombor telefon dalam surat 1991 ini tidak dipaparkan kerana sudah lama. Guna saluran pelaporan semasa.",
   "portal": "https://www.moe.gov.my/surat-pekeliling-ikhtisas-bilangan-4-tahun-1991-pe",
   "pdf": [
    {
-    "nama": "Pautan PDF",
+    "nama": "PDF asal KPM",
     "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/Surat%20Pekeliling%20Ikhtisas%20Bilangan%204%20Tahun%201991%20-%20Pelaporan%20Kejadian%20Tidak%20Diingini%20di%20Sekolah.pdf"
    }
   ]
@@ -10037,13 +10565,9 @@
    "spi-9-1991",
    "spi-3-2008"
   ],
-  "nota": "Portal KPM menyekat muat turun automatik. Ringkasan ini dibuat daripada salinan surat asal di Google Drive yang dikongsi laman sekolah, bukan portal KPM. Perenggan 2 surat ini kemudian dipinda oleh SPI Bil. 9/1991.",
+  "nota": "Perenggan 2 surat ini kemudian dipinda oleh SPI Bil. 9/1991.",
   "portal": "https://www.moe.gov.my/surat-pekeliling-ikhtisas-bilangan-3-tahun-1991-me",
   "pdf": [
-   {
-    "nama": "salinan surat di Google Drive",
-    "url": "https://drive.google.com/file/d/1sMQbH86c1h19FVhWyvxzKF60EzgKQpwY/view"
-   },
    {
     "nama": "PDF asal KPM",
     "url": "https://www.moe.gov.my/storage/files/shares/pekeliling_dan_garis_panduan/Surat%20Pekeliling%20Ikhtisas%20Bilangan%203%20Tahun%201991%20-%20Mengundang%20Orang-Orang%20Kenamaan%20ke%20Upacara%20Sekolah%20atau%20Institusi%20Pendidikan.pdf"

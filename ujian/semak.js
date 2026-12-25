@@ -10,8 +10,9 @@ for (const s of data) {
   assert.equal(s.id, `spi-${s.bil}-${s.tahun}`);
   assert(['penuh','separa','belum'].includes(s.status), s.id);
   assert(s.portal.startsWith('https://www.moe.gov.my/'), s.portal);
-  // Salinan di luar portal KPM mesti dilabel "salinan" dan dijelaskan dalam nota
-  for (const p of s.pdf) assert(p.url.startsWith('https://www.moe.gov.my/') || (/^https:\/\/(drive\.google\.com|www\.cikgushare\.my)\//.test(p.url) && /^salinan/.test(p.nama) && /salinan|gambar/.test(s.nota)), p.url);
+  // Semua pautan mesti ke portal KPM; ringkasan daripada salinan lain mesti berlabel
+  for (const p of s.pdf) assert(p.url.startsWith('https://www.moe.gov.my/'), p.url);
+  if (s.belumSah) assert(/^Belum disahkan dengan PDF KPM\./.test(s.nota), s.id + ' perlu label');
   if (s.status === 'penuh') assert((s.tarikh || s.nota) && s.ringkasan && s.kuatkuasa && s.isi.length && s.guru.length && s.sekolah.length && (s.pdf.length || /PDF/.test(s.nota)), s.id);
   else assert(s.nota, s.id + ' perlu nota');
   assert(!s.tarikh || /^\d{4}-\d\d-\d\d$/.test(s.tarikh) && Math.abs(+s.tarikh.slice(0, 4) - s.tahun) <= 1, s.id + ' tarikh');

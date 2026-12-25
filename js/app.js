@@ -51,7 +51,7 @@ function senarai() {
                   tersembunyi && s.ayat.find(a => huruf.some(p => a.toLowerCase().includes(p) && !(s.tajuk + asas).toLowerCase().includes(p)));
     return `<li class="${warna(s.topik[0])}"><a href="#${esc(s.id)}"><div class="blok"><span class="no">${s.bil}/${s.tahun}</span><span>${esc(s.topik[0])}</span></div><div class="badan">
       <h2>${serlah(s.tajuk, q)}</h2><p>${serlah(petik || asas, q)}</p>
-      <p class="meta">${mati(s).length ? '<span class="tanda mati">Dibatalkan</span> ' : ''}${TANDA[s.status] ? `<span class="tanda">${TANDA[s.status]}</span> ` : ''}${tarikhTeks(s)}</p></div></a></li>`;
+      <p class="meta">${mati(s).length ? '<span class="tanda mati">Dibatalkan</span> ' : ''}${TANDA[s.status] ? `<span class="tanda">${TANDA[s.status]}</span> ` : ''}${s.belumSah ? '<span class="tanda">Belum disahkan dengan PDF KPM</span> ' : ''}${tarikhTeks(s)}</p></div></a></li>`;
   }).join('') || '<li class="tiada">Cuba kata kunci yang lebih pendek atau kosongkan tapisan.</li>';
 }
 
