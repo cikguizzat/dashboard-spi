@@ -34,7 +34,7 @@ let ok = 0; for (let i = 0; i < 300; i++) ok += pos({a: 'lawat'}).ok; assert(ok 
     r.fulfill({body: t, contentType: jenis[f.split('.').pop()]});
   });
   const p = await c.newPage(); await p.goto(URL_LAMAN); await p.waitForSelector('#pelawat:not([hidden])');
-  assert.equal(await p.textContent('#pelawat'), 'Pelawat hari ini: 5. Jumlah keseluruhan: 1,234.'); assert(await p.isVisible('#nota-rekod'));
+  assert.equal(await p.textContent('#pelawat'), 'Pelawat hari ini: 5. Jumlah keseluruhan: 1,234.');
   await p.fill('#cari', 'rotan'); await p.waitForTimeout(2800); await p.fill('#cari', '012-3456789'); await p.waitForTimeout(2800);
   await p.reload(); await p.waitForSelector('#pelawat:not([hidden])');
   assert.equal(dapat[0], '{"a":"lawat"}'); const j = JSON.parse(dapat[1]); assert(j.a === 'cari' && j.q === 'rotan' && j.n > 0 && j.n < 163); assert.equal(dapat[2], null); assert.equal(dapat.length, 3);

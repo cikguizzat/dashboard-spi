@@ -35,7 +35,6 @@ function rekod() {
   }, 2500);
 }
 if (aktif) {
-  el('nota-rekod').hidden = false;
   for (const e of ['input', 'carian']) el('cari').addEventListener(e, rekod);
   lawat(); document.addEventListener('visibilitychange', () => { if (!document.hidden) lawat(); });
 }
