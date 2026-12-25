@@ -41,8 +41,7 @@ assert.equal(jumlah('spi-7-2026', 1, 1, m => !/Moral|Arab|tambahan/.test(m)), 48
     const muat = async m => assert(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `${nama} ${m}: terlebih lebar`);
     assert.equal(await n(), 10); assert.equal(await jumpa(), data.length); await muat('senarai');
     assert.equal(await p.textContent('header h1'), 'Dashboard Surat Pekeliling Ikhtisas (SPI)'); assert(/Himpunan SPI/.test(await p.textContent('header .sinopsis'))); assert(!/Penafian/.test(await p.textContent('header'))); assert(/bukan laman rasmi/.test(await p.textContent('footer')));
-    // Butang borang hanya dipaparkan apabila pautan Google Form sudah ada
-    if (await p.isVisible('.cadang')) assert(/^https:\/\/(docs\.google\.com\/forms\/d\/e\/|forms\.gle\/)/.test(await p.getAttribute('.cadang a', 'href')), 'pautan borang');
+    assert(await p.isVisible('.cadang a'), 'butang borang'); assert(/^https:\/\/(docs\.google\.com\/forms\/d\/e\/|forms\.gle\/)/.test(await p.getAttribute('.cadang a', 'href')), 'pautan borang');
     // Dua kotak sebaris pada skrin lebar, satu pada telefon
     assert.equal(await p.evaluate(() => { const y = [...document.querySelectorAll('#senarai-spi li')].map(e => e.offsetTop); return y.filter(x => x === y[0]).length; }), w > 640 ? 2 : 1);
     // Setiap SPI muncul tepat sekali apabila semua halaman dibuka, dalam kedua-dua susunan
