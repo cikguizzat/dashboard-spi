@@ -15,7 +15,7 @@ p{margin:0}
 
 header{background:var(--ungu);color:#fff}
 header .in{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:56px}
-.jenama{color:#fff;font-weight:800;font-size:18px;text-decoration:none;padding-block:12px;white-space:nowrap}
+.jenama{color:#fff;font-weight:800;font-size:18px;text-decoration:none;padding-block:12px;white-space:nowrap;flex:none}
 #liputan{font-size:14px;color:#ecd9ee;text-align:end}
 
 .cari-jalur{background:var(--ungu);color:#fff;padding-block:20px 24px}
